@@ -811,3 +811,6 @@ body [style*="244, 129, 32"] {
   color: #111111 !important;
   border-color: #111111 !important;
 }
+
+body :is(h1,h2,h3,h4,h5,h6) em { color: #111111 !important; }
+body svg { color: #111111 !important; }
