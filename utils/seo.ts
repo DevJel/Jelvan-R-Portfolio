@@ -21,7 +21,7 @@ export const SITE = {
   owner: 'Mr. Jelvan B. Ricolcol, CHRA, MHR, MBAI',
   credit:
     'This website is owned, customized and maintained by Mr. Jelvan B. Ricolcol, CHRA, MHR, MBAI.',
-  themeColor: '#f48120',
+  themeColor: '#ffffff',
   keywords: [
     'Jelvan Ricolcol',
     'Jelvan Baloaloa Ricolcol',
