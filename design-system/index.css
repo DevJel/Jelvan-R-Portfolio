@@ -666,3 +666,127 @@ img {
     transition: none !important;
   }
 }
+
+
+/* -------------------------------------------------------------------------- */
+/* V3 monochrome system — orange is reserved for animated sparkle stars only. */
+/* -------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+  --portfolio-black: #111111;
+  --portfolio-white: #ffffff;
+  --portfolio-gray-50: #fafafa;
+  --portfolio-gray-100: #f2f2f2;
+  --portfolio-gray-200: #e5e5e5;
+  --portfolio-gray-400: #a3a3a3;
+  --portfolio-gray-600: #666666;
+  --portfolio-gray-800: #262626;
+  --portfolio-star-orange: #f48120;
+}
+html, body {
+  background: #ffffff !important;
+  color: #111111;
+}
+body {
+  background-image: none !important;
+}
+::selection {
+  background: #111111;
+  color: #ffffff;
+}
+a { text-decoration-color: currentColor; }
+a:hover { color: #555555; }
+
+/* Project detail routes: text-led, image-free hero and grayscale surfaces. */
+.project-detail-shell {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+.project-detail-hero {
+  display: block;
+  background: #ffffff !important;
+  border: 1px solid #dddddd !important;
+  border-radius: 18px;
+  box-shadow: none !important;
+}
+.project-detail-hero__content { max-width: 1040px; }
+.project-detail-back,
+.project-detail-footer a,
+.project-detail-eyebrow,
+.project-detail-card h3,
+.project-detail-number,
+.repo-explorer__repo-meta a,
+.repo-explorer__file-actions a {
+  color: #222222 !important;
+}
+.project-detail-title,
+.project-detail-section h2,
+.repo-explorer__heading h2,
+.repo-explorer__repo-meta strong {
+  color: #111111 !important;
+}
+.project-detail-summary,
+.project-detail-intro,
+.project-detail-card p,
+.project-detail-card li,
+.project-detail-release p,
+.repo-explorer__heading p,
+.repo-explorer__note {
+  color: #555555 !important;
+}
+.project-detail-status,
+.project-detail-release,
+.project-detail-tag,
+.project-detail-tag--orange,
+.project-detail-card,
+.repo-explorer,
+.repo-explorer__tree-panel,
+.repo-explorer__tabs button,
+.repo-explorer__summary span,
+.repo-explorer__tree-label,
+.repo-explorer__tree-toolbar label {
+  background: #ffffff !important;
+  color: #222222 !important;
+  border-color: #dddddd !important;
+  box-shadow: none !important;
+}
+.project-detail-section { border-color: #e5e5e5 !important; }
+.project-detail-action {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border-color: #111111 !important;
+  box-shadow: none !important;
+}
+.project-detail-action:hover {
+  background: #444444 !important;
+  color: #ffffff !important;
+}
+.repo-explorer__tabs button.is-active,
+.repo-explorer__tree-row:hover,
+.repo-explorer__tree-row--file.is-selected {
+  background: #eeeeee !important;
+  color: #111111 !important;
+  border-color: #bbbbbb !important;
+}
+.repo-explorer__tree-row,
+.repo-explorer__tree-row svg,
+.repo-explorer__tree-row small,
+.repo-explorer__tree-toolbar > span,
+.repo-explorer__tree-footer {
+  color: #555555 !important;
+}
+.repo-explorer__viewer { background: #171717 !important; color: #f5f5f5 !important; }
+.repo-explorer__viewer-toolbar { background: #222222 !important; border-color: #444444 !important; }
+.repo-explorer__file-heading small,
+.repo-explorer__file-actions a { color: #f5f5f5 !important; }
+.repo-explorer__file-actions button { background: #333333 !important; border-color: #555555 !important; color: #ffffff !important; }
+.repo-explorer__code { color: #eeeeee !important; }
+.repo-explorer__line-number { color: #999999 !important; }
+.repo-explorer__file-status { color: #cccccc !important; }
+.repo-explorer__empty-state,
+.repo-explorer__empty-state svg,
+.repo-explorer__empty-state a { color: #eeeeee !important; }
+@media (max-width: 850px) {
+  .project-detail-hero { display: block; }
+  .project-detail-hero__content { max-width: none; }
+}
