@@ -790,3 +790,24 @@ a:hover { color: #555555; }
   .project-detail-hero { display: block; }
   .project-detail-hero__content { max-width: none; }
 }
+
+
+/* Shared V3 pages: neutralize non-star accent treatments. */
+body :is(h1,h2,h3,h4,h5,h6) {
+  color: #111111 !important;
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body :is(a, button, [role="button"]) {
+  text-decoration-color: currentColor;
+}
+body :is(a, button):focus-visible,
+body [role="button"]:focus-visible {
+  outline-color: #111111 !important;
+}
+body [style*="#f48120"],
+body [style*="#F48120"],
+body [style*="244, 129, 32"] {
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
