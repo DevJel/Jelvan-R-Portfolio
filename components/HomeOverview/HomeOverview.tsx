@@ -4,17 +4,17 @@ import styled from 'styled-components';
 import { keyHighlights } from '../Resume/Resume.config';
 
 const Section = styled.section`
-  background: linear-gradient(150deg, #fffaf4 0%, #ffffff 62%, #fff0e2 100%);
+  background: linear-gradient(150deg, #ffffff 0%, #ffffff 62%, #f2f2f2 100%);
   color: #17181d;
   padding: clamp(4rem, 9vw, 8rem) clamp(1.4rem, 6vw, 7rem);
-  border-top: 1px solid rgba(244, 129, 32, 0.12);
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
 `;
 const Inner = styled.div`
   max-width: 1140px;
   margin: 0 auto;
 `;
 const Eyebrow = styled.p`
-  color: #d96514;
+  color: #333333;
   font: 700 0.8rem/1.5 'Poppins', sans-serif;
   letter-spacing: 0.17em;
   text-transform: uppercase;
@@ -25,7 +25,7 @@ const Heading = styled.h2`
   max-width: 820px;
   font: 700 clamp(2.25rem, 5.6vw, 5rem)/1.1 'Poppins', sans-serif;
   letter-spacing: -0.055em;
-  em { color: #f48120; font-style: normal; }
+  em { color: #171717; font-style: normal; }
 `;
 const Summary = styled.p`
   max-width: 800px;
@@ -50,7 +50,7 @@ const Metrics = styled.div`
 `;
 const Metric = styled.div`
   padding: 1.5rem;
-  border: 1px solid #e9ddcf;
+  border: 1px solid #dddddd;
   border-radius: 16px;
   background: rgba(255,255,255,0.8);
   strong { display: block; color: #172b4d; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.1; }
@@ -74,7 +74,7 @@ const Links = styled.nav`
     transition: background .2s, color .2s;
   }
   a:first-child, a:hover, a:focus-visible { background: #172b4d; color: white; }
-  a:focus-visible { outline: 3px solid #f48120; outline-offset: 3px; }
+  a:focus-visible { outline: 3px solid #171717; outline-offset: 3px; }
 `;
 
 /** Home-only summary. Detailed content belongs on dedicated portfolio routes. */
