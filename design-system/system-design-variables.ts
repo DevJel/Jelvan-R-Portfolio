@@ -75,56 +75,56 @@ export type IPrimaryColors = typeof darkPrimaryColors;
 
 const darkGrayColors = {
   dark: 'rgba(23, 24, 29, 0.72)',
-  light: '#f48120',
-  lightest: '#fff7f0',
+  light: '#171717',
+  lightest: '#f5f5f5',
 };
 
 const lightGrayColors: IGrayColors = {
   dark: 'rgba(23, 24, 29, 0.72)',
-  light: '#f48120',
-  lightest: '#fff7f0',
+  light: '#171717',
+  lightest: '#f5f5f5',
 };
 export type IGrayColors = typeof darkGrayColors;
 
 const darkUtilityColors = {
   appCenter: {
     bg: 'rgba(255, 255, 255, 0.92)',
-    searchBarBg: '#fff7f0',
+    searchBarBg: '#f5f5f5',
   },
   systemTray: { bg: 'rgba(255, 255, 255, 0.85)' },
   gray: {
     dark: 'rgba(23, 24, 29, 0.72)',
     light: '#545c6a',
     lightest: '#8c939e',
-    invisible: 'rgba(244, 129, 32, 0.08)',
+    invisible: 'rgba(0, 0, 0, 0.05)',
   },
-  red: { danger: '#d96514', lightDanger: '#d96514' },
+  red: { danger: '#171717', lightDanger: '#171717' },
   blue: {
-    icon: '#f48120',
-    border: '#f48120',
-    activeBlue: '#f48120',
-    brandColor: '#f48120',
+    icon: '#171717',
+    border: '#171717',
+    activeBlue: '#171717',
+    brandColor: '#171717',
   },
   modals: { widgetModalBg: 'rgba(255, 255, 255, 0.9)' },
   cards: {
-    widgetBg: 'rgba(255, 247, 240, 0.9)',
+    widgetBg: 'rgba(245, 245, 245, 0.9)',
   },
   windows: {
-    bg: 'rgba(255, 247, 240, 0.6)',
+    bg: 'rgba(245, 245, 245, 0.6)',
     navBg: 'rgba(255, 255, 255, 0.95)',
   },
 
   buttons: {
-    simpleButtonBg: '#fff7f0',
+    simpleButtonBg: '#f5f5f5',
     settingsButton: {
-      bg: '#fff7f0',
-      activeBg: '#f48120',
+      bg: '#f5f5f5',
+      activeBg: '#171717',
       activeColor: '#ffffff',
     },
     desktopButton: {
-      hover: 'rgba(244, 129, 32, 0.16)',
-      systemTrayHover: 'rgba(244, 129, 32, 0.12)',
-      pinnedAppHover: 'rgba(244, 129, 32, 0.12)',
+      hover: 'rgba(0, 0, 0, 0.08)',
+      systemTrayHover: 'rgba(0, 0, 0, 0.06)',
+      pinnedAppHover: 'rgba(0, 0, 0, 0.06)',
     },
   },
 };
@@ -134,41 +134,41 @@ export type IUtilityColors = typeof darkUtilityColors;
 const lightUtilityColors: IUtilityColors = {
   appCenter: {
     bg: 'rgba(255, 255, 255, 0.92)',
-    searchBarBg: '#fff7f0',
+    searchBarBg: '#f5f5f5',
   },
   systemTray: { bg: 'rgba(255, 255, 255, 0.85)' },
   gray: {
     dark: 'rgba(23, 24, 29, 0.72)',
     light: '#545c6a',
     lightest: '#8c939e',
-    invisible: 'rgba(244, 129, 32, 0.08)',
+    invisible: 'rgba(0, 0, 0, 0.05)',
   },
-  red: { danger: '#d96514', lightDanger: '#d96514' },
+  red: { danger: '#171717', lightDanger: '#171717' },
   blue: {
-    icon: '#f48120',
-    border: '#f48120',
-    activeBlue: '#f48120',
-    brandColor: '#f48120',
+    icon: '#171717',
+    border: '#171717',
+    activeBlue: '#171717',
+    brandColor: '#171717',
   },
   modals: { widgetModalBg: 'rgba(255, 255, 255, 0.9)' },
   cards: {
-    widgetBg: 'rgba(255, 247, 240, 0.9)',
+    widgetBg: 'rgba(245, 245, 245, 0.9)',
   },
   windows: {
-    bg: 'rgba(255, 247, 240, 0.6)',
+    bg: 'rgba(245, 245, 245, 0.6)',
     navBg: 'rgba(255, 255, 255, 0.95)',
   },
   buttons: {
-    simpleButtonBg: '#fff7f0',
+    simpleButtonBg: '#f5f5f5',
     settingsButton: {
-      bg: '#fff7f0',
-      activeBg: '#f48120',
+      bg: '#f5f5f5',
+      activeBg: '#171717',
       activeColor: '#ffffff',
     },
     desktopButton: {
-      hover: 'rgba(244, 129, 32, 0.16)',
-      systemTrayHover: 'rgba(244, 129, 32, 0.12)',
-      pinnedAppHover: 'rgba(244, 129, 32, 0.12)',
+      hover: 'rgba(0, 0, 0, 0.08)',
+      systemTrayHover: 'rgba(0, 0, 0, 0.06)',
+      pinnedAppHover: 'rgba(0, 0, 0, 0.06)',
     },
   },
 };
@@ -179,21 +179,8 @@ const lightUtilityColors: IUtilityColors = {
 =                  Gradients                  =
 =============================================*/
 const allGradients = {
-  portfolioGreen: `linear-gradient(
-      45deg,
-      #d96514 0%,
-      #f48120 52%,
-      #faad3f 90%
-    );`,
-  rainbow: `linear-gradient(
-      45deg,
-      #d96514,
-      #f48120,
-      #faad3f,
-      #ffb86c,
-      #f48120,
-      #d96514
-    );`,
+  portfolioGreen: `linear-gradient(45deg, #171717 0%, #555555 52%, #999999 90%);`,
+  rainbow: `linear-gradient(45deg, #171717, #444444, #777777, #aaaaaa, #777777, #171717);`,
   lightGrayGradient: `radial-gradient(
     circle farthest-corner at 10% 20%,
     rgba(255, 255, 255, 0.98) 0%,
@@ -297,13 +284,13 @@ export type IZindexes = typeof zIndexes;
 
 const portfolioStyles = {
   bgColor: '#ffffff',
-  secondaryBg: { purple: '#fff7f0' },
-  primaryColor: { dark: '#d96514', light: '#f48120' },
+  secondaryBg: { purple: '#f5f5f5' },
+  primaryColor: { dark: '#171717', light: '#555555' },
   text: { light: '#17181d', dark: '#17181d' },
   resumeColors: {
-    accentColor: '#f48120',
+    accentColor: '#171717',
     darkText: '#17181d',
-    bgColor: '#fffaf5',
+    bgColor: '#ffffff',
     lightText: '#545c6a',
   },
 };
