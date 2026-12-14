@@ -48,7 +48,7 @@ export const ThirdSlide = styled.div`
     min-width: 40%;
     padding: 2rem;
     border-radius: ${({ theme }) => theme.borderRadius};
-    box-shadow: 0 15px 35px rgba(244, 129, 32, 0.12);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
     background-color: rgba(255, 255, 255, 0.85);
     border: 1px solid rgba(244, 129, 32, 0.22);
     backdrop-filter: blur(10px);
@@ -75,7 +75,7 @@ export const ThirdSlide = styled.div`
     right: 55%;
     width: 700px;
     height: 700px;
-    background: #fff7f0;
+    background: #f5f5f5;
     background: linear-gradient(40deg, #ffffff 33%, #ffe0bb 69%);
     border-radius: 50%;
     animation: ${rollInLeft} 2s cubic-bezier(0.23, 1, 0.32, 1) both;
@@ -88,8 +88,8 @@ export const ThirdSlide = styled.div`
     left: 55%;
     width: 700px;
     height: 700px;
-    background: #f48120;
-    background: linear-gradient(40deg, #f48120 22%, #ffaf5f 70%, #fff7f0 89%);
+    background: #171717;
+    background: linear-gradient(40deg, #171717 22%, #aaaaaa 70%, #f5f5f5 89%);
     border-radius: 50%;
     animation: ${rollInRight} 2s cubic-bezier(0.23, 1, 0.32, 1) both;
   }
