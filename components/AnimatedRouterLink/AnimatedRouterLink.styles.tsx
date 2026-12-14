@@ -8,14 +8,14 @@ const standardStyles = css`
   color: ${({ theme }) => theme.portfolio.text.dark};
 `;
 const highlightStyles = css`
-  color: #f48120;
+  color: #171717;
 
   :hover {
     background-image: linear-gradient(
       45deg,
-      #d96514 0%,
-      #f48120 52%,
-      #faad3f 92%
+      #333333 0%,
+      #171717 52%,
+      #777777 92%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -37,9 +37,9 @@ export const A = styled.a<LinkProps>`
     letter-spacing: -2px;
     background-image: linear-gradient(
       45deg,
-      #d96514 0%,
-      #f48120 52%,
-      #faad3f 90%
+      #333333 0%,
+      #171717 52%,
+      #777777 90%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
