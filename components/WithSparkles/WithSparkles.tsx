@@ -27,7 +27,7 @@ const WithSparkles: FC<Props> = ({ color, children }): JSX.Element => {
 
   useRandomInterval(
     () => {
-      const sparkle = generateSparkle(color);
+      const sparkle = generateSparkle('#f48120');
       const now = Date.now();
 
       const nextSparkles = sparkles.filter((sparkle) => {
