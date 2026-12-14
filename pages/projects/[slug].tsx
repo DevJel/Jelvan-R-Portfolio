@@ -3,7 +3,6 @@ import type { GetStaticPaths, GetStaticProps, NextPage } from 'next';
 import Link from 'next/link';
 import PortfolioLayout from '../../components/PortfolioLayout/PortfolioLayout';
 import { PAGES } from '../../utils/seo';
-import Image from 'next/legacy/image';
 import Navbar from '../../components/Navbar/Navbar';
 import ProjectRepositoryExplorer from '../../components/ProjectRepositoryExplorer/ProjectRepositoryExplorer';
 import { getProjectRepositories } from '../../components/ProjectRepositoryExplorer/projectRepositoryData';
@@ -218,18 +217,6 @@ const ProjectDetailPage: NextPage<{
         <Link href="/projects" className="project-detail-back">← Back to all projects</Link>
 
         <header className="project-detail-hero">
-          <div className="project-detail-hero__media">
-            <Image
-              src={showcase.cover}
-              height={900}
-              width={1440}
-              layout="responsive"
-              quality={95}
-              objectFit="contain"
-              alt={project.title + ' project preview'}
-              priority
-            />
-          </div>
           <div className="project-detail-hero__content">
             <span className="project-detail-eyebrow">
               PROJECT {project.number} / DETAIL & ENGINEERING GUIDE

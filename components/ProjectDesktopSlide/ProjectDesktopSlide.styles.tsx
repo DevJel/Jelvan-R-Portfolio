@@ -112,9 +112,9 @@ export const SampleLink = styled.a`
   justify-content: center;
   min-height: 2.65rem;
   padding: .65rem 1.15rem;
-  border: 1px solid #f48120;
+  border: 1px solid #171717;
   border-radius: 999px;
-  background: #f48120;
+  background: #171717;
   color: #17181d;
   font-size: .92rem;
   font-weight: 750;
@@ -123,13 +123,13 @@ export const SampleLink = styled.a`
   transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
 
   &:hover {
-    background: #df6f14;
-    box-shadow: 0 8px 22px rgba(244, 129, 32, .24);
+    background: #333333;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .08);
     transform: translateY(-2px);
   }
 
   &:focus-visible {
-    outline: 3px solid rgba(244, 129, 32, .35);
+    outline: 3px solid rgba(0, 0, 0, .18);
     outline-offset: 3px;
   }
 `;

@@ -47,9 +47,9 @@ export const Title = styled.h2`
   font-size: 1.25rem;
   background-image: linear-gradient(
     45deg,
-    #d96514 0%,
-    #f48120 52%,
-    #faad3f 90%
+    #333333 0%,
+    #171717 52%,
+    #777777 90%
   );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

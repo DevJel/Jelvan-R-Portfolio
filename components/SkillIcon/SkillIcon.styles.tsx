@@ -40,7 +40,7 @@ export const IconLink = styled.a`
   outline-offset: 4px;
 
   &:focus-visible {
-    outline: 2px solid #f48120;
+    outline: 2px solid #171717;
   }
 `;
 
@@ -55,7 +55,7 @@ export const ReferenceTextLink = styled.a`
 
   &:hover,
   &:focus-visible {
-    color: #f48120;
+    color: #171717;
     text-decoration: underline;
   }
 `;

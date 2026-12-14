@@ -18,7 +18,7 @@ interface Props {
  *@param {string} color - specifies color of sparkles
  *@returns {JSX.Element} - Rendered WithSparkles component
  */
-const WithSparkles: FC<Props> = ({ color, children }): JSX.Element => {
+const WithSparkles: FC<Props> = ({ children }): JSX.Element => {
   const [sparkles, setSparkles] = useState<ISparkle[]>(() => {
     return range(3, 3, 1).map(() => generateSparkle('#f48120'));
   });
@@ -27,7 +27,7 @@ const WithSparkles: FC<Props> = ({ color, children }): JSX.Element => {
 
   useRandomInterval(
     () => {
-      const sparkle = generateSparkle(color);
+      const sparkle = generateSparkle('#f48120');
       const now = Date.now();
 
       const nextSparkles = sparkles.filter((sparkle) => {
