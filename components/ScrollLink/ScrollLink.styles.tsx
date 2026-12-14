@@ -14,7 +14,7 @@ export const LIcontainer = styled.li<Props>`
 
   a {
     position: absolute;
-    color: #f48120;
+    color: #171717;
     left: ${({ isHovering }) => (isHovering ? '5px' : '')};
     text-align: center;
     font-weight: 900;
