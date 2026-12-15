@@ -1,94 +1,84 @@
 const CHECK = '/assets/portfolio/check.svg';
 const COMPANY_ICON = '/assets/portfolio/briefcase.svg';
 
-/**
- * CORE COMPETENCIES & TECHNICAL SKILLS (left column)
- */
+/** CORE COMPETENCIES & TECHNICAL SKILLS */
 export const strategicHrSkills: { text: string; iconUrl: string }[] = [
   { text: 'Strategic Workforce Planning', iconUrl: CHECK },
-  { text: 'Recruitment & Talent Acquisition', iconUrl: CHECK },
-  { text: 'Employee Relations & Engagement', iconUrl: CHECK },
-  { text: 'Policy & Documentation Drafting', iconUrl: CHECK },
-  { text: 'Performance & Offboarding Management', iconUrl: CHECK },
-  { text: 'HR Compliance (Global & Local)', iconUrl: CHECK },
+  { text: 'End-to-End Talent Acquisition', iconUrl: CHECK },
+  { text: 'Employee Relations & Onboarding', iconUrl: CHECK },
+  { text: 'HR Compliance & Policy Documentation', iconUrl: CHECK },
+  { text: 'Payroll Coordination & Employee Records', iconUrl: CHECK },
+  { text: 'HRIS & ATS Administration', iconUrl: CHECK },
 ];
 
 export const digitalStrategySkills: { text: string; iconUrl: string }[] = [
-  { text: 'Web Layout & Design', iconUrl: CHECK },
-  { text: 'Digital Branding', iconUrl: CHECK },
-  { text: 'Domain Administration', iconUrl: CHECK },
-  { text: 'Internal Communications Styling', iconUrl: CHECK },
-  { text: 'Digital Campaign Strategy', iconUrl: CHECK },
-  { text: 'HRIS & CRM Administration', iconUrl: CHECK },
+  { text: 'Meta Developer Products & Platform Support', iconUrl: CHECK },
+  { text: 'API Troubleshooting & Application Configuration', iconUrl: CHECK },
+  { text: 'Facebook Pixel & Content-Sharing Workflows', iconUrl: CHECK },
+  { text: 'Digital Campaign & Platform Strategy', iconUrl: CHECK },
+  { text: 'Website & Domain Management', iconUrl: CHECK },
+  { text: 'Client Advisory & Technical Support', iconUrl: CHECK },
 ];
 
 export const aiAutomationSkills: { text: string; iconUrl: string }[] = [
-  { text: 'Automated Workflows', iconUrl: CHECK },
-  { text: 'Business Automation', iconUrl: CHECK },
-  { text: 'Process Mapping (Lean Six Sigma)', iconUrl: CHECK },
-  { text: 'Business Intelligence', iconUrl: CHECK },
-  { text: 'Strategic Planning Models', iconUrl: CHECK },
-  { text: 'Organizational Scaling', iconUrl: CHECK },
+  { text: 'AI-Powered Applications & Assistants', iconUrl: CHECK },
+  { text: 'Full-Stack Development (Frontend & Backend)', iconUrl: CHECK },
+  { text: 'System Architecture & Database Management', iconUrl: CHECK },
+  { text: 'API Development & Secure Integrations', iconUrl: CHECK },
+  { text: 'Cloud Infrastructure & Deployment', iconUrl: CHECK },
+  { text: 'Workflow Automation & Model Context Protocol (MCP)', iconUrl: CHECK },
 ];
 
-/**
- * KEY HIGHLIGHTS
- */
+/** KEY HIGHLIGHTS */
 export const keyHighlights: { value: string; label: string }[] = [
   { value: '30K+', label: 'Employees Supported' },
-  { value: '6+ Years', label: 'International Experience' },
+  { value: '6+', label: 'Years International Experience' },
   { value: '30+', label: 'Projects Completed' },
   { value: '100%', label: 'Compliance Rate' },
 ];
 
-/**
- * PROFESSIONAL EXPERIENCE
- */
+/** PROFESSIONAL EXPERIENCE */
 export const professionalExperience: IProfessionalExperience[] = [
   {
     variant: 'withResponsibilities',
-    company: 'Freelance & Consulting | Remote Globally',
+    company: 'Freelance / Independent Contractor | Remote Globally',
     companyImg: COMPANY_ICON,
-    role: 'Web Developer (Contractual / Project Base)',
+    role: 'Web Developer & AI Solutions Consultant',
     shortSummary:
-      'Built responsive websites, client portfolios, email marketing systems, and interactive support tools for international clients.',
+      'Delivering project-based web development, AI consulting, and digital solutions for international clients.',
     timeFrame: 'November 2021 - Present',
     responsibilities: [
-      {
-        text: 'Introduced single-agent and multi-agent AI assistants to organize inquiries, repetitive activities, and connected business workflows.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Integrated tools with Model Context Protocol (MCP), secure APIs, and controlled access tokens.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Applied permissions and human oversight to support dependable, efficient operations.',
-        iconUrl: CHECK,
-      },
+      { text: 'Built responsive websites, client portfolios, email marketing systems, and interactive support tools for international clients.', iconUrl: CHECK },
+      { text: 'Developed AI assistants and automation workflows for inquiries, repetitive support, and connected business processes.', iconUrl: CHECK },
+      { text: 'Integrated Model Context Protocol (MCP), secure APIs, access controls, and human oversight into practical business workflows.', iconUrl: CHECK },
     ],
   },
   {
     variant: 'withResponsibilities',
-    company: 'Concentrix Malaysia | Kuala Lumpur, Malaysia',
+    company: 'Operava | Contract | Remote, Philippines',
     companyImg: COMPANY_ICON,
-    role: 'English Global Advertising Expert / Meta Pro',
+    role: 'AI Engineer / Full Stack Software Developer Lead',
     shortSummary:
-      'Optimized Meta advertising campaigns across Facebook and Instagram for global brands by refining audience targeting, ad creatives, and bidding strategies to maximize ROI and maintain compliance.',
-    timeFrame: 'July 2024 - October 7, 2026',
+      'Led the design and implementation of AI-powered applications, full-stack software solutions, and scalable digital platforms.',
+    timeFrame: 'August 2025 - October 2026',
     responsibilities: [
-      {
-        text: 'Provided expert consulting and troubleshooting for a worldwide client base.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Resolved restricted accounts, billing disputes, and campaign delivery issues.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Analyzed performance datasets to generate actionable strategic insights.',
-        iconUrl: CHECK,
-      },
+      { text: 'Translated business requirements into functional systems and led end-to-end software delivery.', iconUrl: CHECK },
+      { text: 'Integrated modern AI technologies, APIs, cloud infrastructure, and workflow automation.', iconUrl: CHECK },
+      { text: 'Worked across frontend and backend engineering, database architecture, API development, deployment, and technical leadership.', iconUrl: CHECK },
+    ],
+  },
+  {
+    variant: 'withResponsibilities',
+    company: 'Concentrix Malaysia | Full-time | Hybrid, Malaysia',
+    companyImg: COMPANY_ICON,
+    role: 'Meta Developers Support / English Advisor',
+    shortSummary:
+      'Provided technical support for Meta Developer products and platform integrations, with a focus on troubleshooting and client guidance.',
+    timeFrame: 'July 2024 - October 2026',
+    responsibilities: [
+      { text: 'Supported Meta Developer products and integrations, including API troubleshooting and application configuration.', iconUrl: CHECK },
+      { text: 'Assisted with Facebook Pixel and content-sharing workflows across Meta platform services.', iconUrl: CHECK },
+      { text: 'Applied clear English advisory and client communication to support platform functionality.', iconUrl: CHECK },
     ],
   },
   {
@@ -97,51 +87,30 @@ export const professionalExperience: IProfessionalExperience[] = [
     companyImg: COMPANY_ICON,
     role: 'Offshore, Shared Services HR Specialist',
     shortSummary:
-      'Managed the end-to-end employee lifecycle for a 30,000+ global workforce.',
-    timeFrame: 'January 10, 2022 - May 20, 2024',
+      'Supported HR operations and employee service delivery for a global workforce of more than 30,000 employees.',
+    timeFrame: 'January 2022 - May 2024',
     responsibilities: [
-      {
-        text: 'Executed high-volume onboarding of 70+ agents weekly.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Processed critical compliance documentation with a perfect 100% audit record.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Administered cross-functional tickets for payroll, recruiting, and operations.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Streamlined ticketing system workflows and onboarding protocols to substantially improve service quality.',
-        iconUrl: CHECK,
-      },
+      { text: 'Managed end-to-end employee tickets supporting a 30,000+ global workforce.', iconUrl: CHECK },
+      { text: 'Coordinated high-volume onboarding of 70+ agents weekly and maintained a 100% audit record.', iconUrl: CHECK },
+      { text: 'Administered employee service requests for payroll, recruiting, and operations while improving ticketing and onboarding workflows.', iconUrl: CHECK },
     ],
   },
   {
     variant: 'withResponsibilities',
-    company: 'Alorica Philippines (Amazon US/UK Account) | Manila, Philippines',
+    company: 'Alorica Performance | Amazon US/UK Account | Manila, Philippines',
     companyImg: COMPANY_ICON,
     role: 'Customer Experience Agent',
     shortSummary:
-      'Resolved customer issues, order placements, modifications, billing, and cancellations for Amazon US/UK campaigns under strict SLA limits.',
-    timeFrame: 'July 29, 2019 - October 18, 2021',
+      'Delivered customer support for Amazon US and UK campaigns under strict service-level requirements.',
+    timeFrame: 'July 2019 - October 2021',
     responsibilities: [
-      {
-        text: 'Handled complex disputes and tracked fulfillment delays across multiple live channels.',
-        iconUrl: CHECK,
-      },
-      {
-        text: 'Consistently maintained high satisfaction metrics.',
-        iconUrl: CHECK,
-      },
+      { text: 'Resolved customer concerns involving orders, modifications, billing, cancellations, disputes, and fulfillment delays.', iconUrl: CHECK },
+      { text: 'Handled customer cases in line with campaign service-level requirements.', iconUrl: CHECK },
     ],
   },
 ];
 
-/**
- * EDUCATION & PROFESSIONAL DEVELOPMENT
- */
+/** EDUCATION */
 export const education: {
   degree: string;
   timeFrame: string;
@@ -149,120 +118,57 @@ export const education: {
   description: string;
 }[] = [
   {
-    degree:
-      'Master in Artificial Intelligence for Business & in Human Resource and Talent Management',
-    timeFrame: '2024 - 2025',
-    school: 'Universidad Internacional Isabel 1 de Castilla',
+    degree: 'Master in Artificial Intelligence',
+    timeFrame: 'January 2024 - 2026',
+    school: 'Universidad Isabel I',
     description:
-      'Completed dual-specialization graduate program studies; mastering strategic talent recruitment pipelines, corporate performance matrices, and international labor compliance for HR operations, paired with Python software scripting, predictive machine learning models, and automated SaaS pipelines in Artificial Intelligence.',
+      'Grade: 3.8. Specialization in Business and in Human Resources and Talent Management.',
   },
   {
-    degree:
-      'BS in Business Administration, Major in Human Resources & Development Management',
+    degree: 'Master of Business Administration (MBA)',
+    timeFrame: 'October 2026 - 2028',
+    school: 'Currently enrolled',
+    description: 'Started October 2026; expected completion in 2028.',
+  },
+  {
+    degree: 'Bachelor of Science in Information Systems',
+    timeFrame: 'March 2019 - March 2021',
+    school: 'Institute of Creative Computer Technology (ICCT Colleges)',
+    description: 'Undergraduate degree in Information Systems.',
+  },
+  {
+    degree: 'Bachelor of Business Administration, Human Resources Development',
     timeFrame: '2014 - 2018',
     school: 'University of Northern Philippines',
-    description:
-      'Completed a comprehensive program covering core business operations, organizational behavior, HR planning, recruitment, labor relations, compensation, and performance management. Developed strong foundational skills in people management, policy implementation, and administrative leadership essential for modern business environments.',
+    description: 'Undergraduate degree focused on Human Resources Development.',
+  },
+  {
+    degree: 'Full Stack Software Developer Professional Certificate',
+    timeFrame: 'Latest',
+    school: 'IBM Course Series | 18 ACE US Semester Credits',
+    description: 'Professional certificate in full-stack software development.',
   },
 ];
 
-/**
- * PROFESSIONAL CERTIFICATIONS
- */
+/** PROFESSIONAL CERTIFICATIONS & DEVELOPMENT */
 export const certifications: { title: string; issuer: string }[] = [
-  {
-    title: 'Full Stack Software Developer Professional Certificate',
-    issuer: 'IBM Course Series | 18 ACE US Semester Credits',
-  },
-  {
-    title: 'Full Stack Application Development Capstone V2',
-    issuer: 'IBM Certification Platform',
-  },
-  {
-    title: 'Full Stack Software Developer Assessment V2',
-    issuer: 'IBM Verified Practical Excellence',
-  },
-  {
-    title: 'Getting Started as a Full-Stack Web Developer',
-    issuer: 'LinkedIn Learning Hub',
-  },
-  {
-    title: 'Corporate Recruiting Professional Certificate',
-    issuer: 'American Staffing Association (ASA)',
-  },
-  {
-    title: 'Plan & Prepare to Build AI Solutions on Azure',
-    issuer: 'Microsoft Certified Core System',
-  },
-  {
-    title: 'AWS Certified Artificial Intelligence Practitioner',
-    issuer: 'Amazon Web Services (AWS)',
-  },
-  { title: 'Generative AI Primer', issuer: 'Vanderbilt University Program' },
-  {
-    title: 'AI Applications in Marketing & Finance',
-    issuer: 'The Wharton School (Wharton Online)',
-  },
-  {
-    title: 'AI Fundamentals for Non-Data Scientists',
-    issuer: 'The Wharton School (Wharton Online)',
-  },
-  {
-    title: 'Generative AI for HR Professionals',
-    issuer: 'Vanderbilt University Program',
-  },
-  {
-    title: 'Responsible AI in a Global Context',
-    issuer: 'United Nations System Staff College (UNSSC)',
-  },
-  {
-    title: 'Certified Human Resource Associate (CHRA)',
-    issuer: 'Human Resources Educators Association of the Philippines',
-  },
-  {
-    title: 'Six Sigma: Black Belt Certification',
-    issuer: 'NASBA CPE Accredited License',
-  },
-  {
-    title: 'Certified Lean Six Sigma White Belt',
-    issuer: 'International Society of Six Sigma Professionals',
-  },
-  {
-    title: 'Program Management for IT Professionals',
-    issuer: 'SHRM Verified Practitioner',
-  },
-  {
-    title: 'Strategy and Operations Expert',
-    issuer: 'International Business Management Institute (IBMI)',
-  },
-  {
-    title: 'Succeeding as a First-Time Tech Manager',
-    issuer: 'Project Management Institute (PMI)',
-  },
-  {
-    title: 'Innovative Customer Service Techniques',
-    issuer: 'Project Management Institute (PMI)',
-  },
-  {
-    title: 'Master Class on Leadership Excellence',
-    issuer: 'World Academy for Research & Development (WARD)',
-  },
-  {
-    title: 'Master Class on Essentials of Kaizen',
-    issuer: 'World Academy for Research & Development (WARD)',
-  },
-  {
-    title: 'Creating an Employee Handbook',
-    issuer: 'SHRM Verified Practitioner',
-  },
-  {
-    title: 'Certificate in Teaching English to Speakers of Other Languages',
-    issuer: 'HAIENGLISH | TESOL Pedagogy | 120 hr',
-  },
-  {
-    title: 'Certificate in Teaching English as a Foreign Language',
-    issuer: 'HAIENGLISH | TEFL Applied Linguistics | 120 hr',
-  },
+  { title: 'Full Stack Software Developer Professional Certificate', issuer: 'IBM' },
+  { title: 'AWS Certified Artificial Intelligence Practitioner', issuer: 'AWS' },
+  { title: 'AI Fundamentals for Non-Data Scientists', issuer: 'IBM' },
+  { title: 'Certified Human Resource Associate (CHRA)', issuer: 'HREA Philippines' },
+  { title: 'Program Management for IT', issuer: 'SHRM Verified' },
+  { title: 'Corporate Recruiting Certificate', issuer: 'American Staffing Association (ASA)' },
+  { title: 'Generative AI Primer', issuer: 'SHRM Verified' },
+  { title: 'Generative AI for HR Professionals', issuer: 'SHRM Verified' },
+  { title: 'Six Sigma: Black Belt Certification', issuer: 'NASBA CPE' },
+  { title: 'Strategy and Operations Expert', issuer: 'IBM' },
+  { title: 'Full Stack Software Developer Assessment', issuer: 'IBM' },
+  { title: 'Plan & Prepare to Build AI Solutions on Azure', issuer: 'Microsoft' },
+  { title: 'Getting Started as a Full-Stack Web Developer', issuer: 'LinkedIn Learning' },
+  { title: 'Leading with Finance', issuer: 'Wharton Online' },
+  { title: 'Succeeding as a First-Time Manager', issuer: 'LinkedIn Learning' },
+  { title: 'Master Class on Essentials of Kaizen', issuer: 'WARD' },
+  { title: 'TEFL / TESOL Pedagogy & Applied Linguistics', issuer: '120-hour certificate' },
 ];
 
 export type IProfessionalExperience =
