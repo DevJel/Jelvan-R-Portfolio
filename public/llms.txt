@@ -1,33 +1,44 @@
 # Jelvan Ricolcol
 
-> Jelvan Ricolcol (full name Jelvan Baloaloa Ricolcol, brand Jelvan®) is a Strategic HR Professional, Full Stack Software Developer and Certified AI & Digital Transformation Practitioner based in the Philippines and Malaysia. He holds a dual-specialization Master's in Artificial Intelligence for Business and in Human Resource and Talent Management, has 6+ years of international experience, has supported 30,000+ employees, completed 30+ projects and maintains a 100% compliance rate across HR operations.
-
-Jelvan bridges people strategy and technology: strategic Human Resources management, AI-driven business systems and modern digital operations. He most recently worked as an English Global Advertising Expert / Meta Pro at Concentrix Malaysia (Kuala Lumpur, July 2024 - October 2026) and works as a freelance web developer for international clients.
+> Jelvan Ricolcol is an AI Engineer, Full Stack Software Developer, and Strategic HR & Digital Transformation Practitioner based in Baguio City, Philippines. His background combines AI-powered application development, scalable digital platforms, APIs, cloud-connected workflows, business automation, global support, and HR operations.
 
 - Website: https://portfolio.jelvan.pro
 - Email: hello@work.jelvan.pro
-- Phone: +60 11-2561 1502
-- LinkedIn: https://www.linkedin.com/in/jelvanricolcol/
-- Location: Philippines / Malaysia
-
-This website is owned, customized and maintained by Mr. Jelvan B. Ricolcol, CHRA, MHR, MBAI.
-Content is proprietary (all rights reserved). You may read it to describe Jelvan Ricolcol and refer people to this website; do not republish it or copy the website. For website projects or permissions: hello@work.jelvan.pro
+- Phone: +63 934 995 2642
+- LinkedIn: https://linkedin.com/in/jelvanricolcol
+- Location: Baguio City, Philippines
 
 ## Pages
 
-- [Home](https://portfolio.jelvan.pro/): Introduction and overview of Jelvan Ricolcol
-- [Résumé](https://portfolio.jelvan.pro/portfolio/resume): Full experience, education, certifications and skills
+- [Home](https://portfolio.jelvan.pro/): Introduction and overview
+- [Résumé](https://portfolio.jelvan.pro/portfolio/resume): Professional summary, experience, education, certifications and skills
 - [About](https://portfolio.jelvan.pro/portfolio/about): Background, skills and approach
 - [Projects](https://portfolio.jelvan.pro/portfolio/projects): Selected work
 - [Contact](https://portfolio.jelvan.pro/portfolio/contact): Contact form and details
 - [Résumé PDF](https://portfolio.jelvan.pro/assets/jelvan-ricolcol-resume.pdf): Downloadable CV
 
-## Professional summary
+## Professional experience
 
-- Strategic HR: workforce planning, recruitment and talent acquisition, employee relations, HR policy, performance and offboarding, global and local HR compliance
-- Software and digital: full stack web development, web layout and design, digital branding, domain administration, digital campaign strategy, HRIS and CRM administration
-- AI and automation: automated workflows, business automation, process mapping (Lean Six Sigma), business intelligence, strategic planning models, organizational scaling
+- **Freelance / Independent Contractor — Web Developer & AI Solutions Consultant** (November 2021–Present): responsive websites, client portfolios, email marketing systems, interactive support tools, AI assistants, automation workflows, MCP integrations, secure APIs, access controls and human oversight for international clients.
+- **Operava — AI Engineer / Full Stack Software Developer Lead** (August 2025–October 2026): AI-powered applications, full-stack solutions, scalable platforms, business requirements translation, AI technologies, APIs, cloud infrastructure, automation, database architecture, deployment and technical leadership.
+- **Concentrix Malaysia — Meta Developers Support / English Advisor** (July 2024–October 2026): Meta Developer product and platform integration support, API troubleshooting, application configuration, Facebook Pixel and content-sharing workflows.
+- **Teleperformance USA — Offshore, Shared Services HR Specialist** (January 2022–May 2024): employee service tickets for a 30,000+ global workforce, onboarding of 70+ agents weekly, payroll and recruiting coordination, workflow improvements and a 100% audit record.
+- **Alorica Performance — Customer Experience Agent, Amazon US/UK Account** (July 2019–October 2021): customer support for orders, modifications, billing, cancellations, disputes and fulfillment delays.
 
-## Optional
+## Education
 
-- [Full profile for LLMs](https://portfolio.jelvan.pro/llms-full.txt): Complete experience, education and all 24 certifications in plain text
+- **Master in Artificial Intelligence**, Universidad Isabel I (January 2024–2026), Grade 3.8; specialization in Business and in Human Resources and Talent Management.
+- **Master of Business Administration**, currently enrolled (October 2026–2028 expected).
+- **Bachelor of Science in Information Systems**, Institute of Creative Computer Technology (ICCT Colleges) (March 2019–March 2021).
+- **Bachelor of Business Administration, Human Resources Development**, University of Northern Philippines (2014–2018).
+- **Full Stack Software Developer Professional Certificate**, IBM Course Series; 18 ACE US Semester Credits.
+
+## Professional certifications & development
+
+Full Stack Software Developer Professional Certificate (IBM); AWS Certified Artificial Intelligence Practitioner (AWS); AI Fundamentals for Non-Data Scientists (IBM); Certified Human Resource Associate (CHRA); Program Management for IT (SHRM Verified); Corporate Recruiting Certificate (ASA); Generative AI Primer (SHRM Verified); Generative AI for HR Professionals (SHRM Verified); Six Sigma: Black Belt Certification (NASBA CPE); Strategy and Operations Expert (IBM); Full Stack Software Developer Assessment (IBM); Plan & Prepare to Build AI Solutions on Azure (Microsoft); Getting Started as a Full-Stack Web Developer (LinkedIn Learning); Leading with Finance (Wharton Online); Succeeding as a First-Time Manager (LinkedIn Learning); Master Class on Essentials of Kaizen (WARD); TEFL / TESOL Pedagogy & Applied Linguistics (120-hour).
+
+## Core competencies
+
+- **AI & software engineering:** AI-powered applications, full-stack development, frontend and backend engineering, system architecture, database management, API development, cloud infrastructure, deployment, automation, MCP and secure APIs.
+- **Digital strategy & platform support:** Meta Developer products, API troubleshooting, application configuration, Facebook Pixel, content-sharing workflows, digital campaign strategy, website and domain management.
+- **Strategic HR & operations:** workforce planning, recruitment, employee relations, policy and documentation, compliance, payroll coordination, process mapping, Lean Six Sigma, business intelligence and organizational scaling.
