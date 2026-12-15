@@ -36,7 +36,7 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   },
 
   'master-ai-multi-agent-workspace': {
-    cover: '/assets/portfolio/projects/01-master-ai-dashboard.webp',
+    cover: '/assets/multi_ai_agent_laptop_view.png',
     backgroundColor: '#fff7f0',
     description: 'An organizational AI enablement layer that can support HR, finance, procurement, customer service, IT and operations through specialist assistants, knowledge retrieval and governed workflow automation. People remain accountable for decisions and approve consequential actions.',
     purpose: 'Help organizations improve service delivery and productivity by connecting approved knowledge, departmental workflows and human-reviewed AI assistance.',
