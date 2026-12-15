@@ -23,15 +23,10 @@ import ProfessionalExperience from '../ProfessionalExperience/ProfessionalExperi
 import Navbar from '../Navbar/Navbar';
 import WithSparkles from '../WithSparkles/WithSparkles';
 
-const PHONE_DISPLAY = '+63 960 519 3602';
+const PHONE_DISPLAY = '+63 934 995 2642';
 const EMAIL = 'hello@work.jelvan.pro';
 const CV_PDF = '/assets/jelvan-ricolcol-resume.pdf';
 
-/**
- *Renders resume component
- *@function Resume
- *@returns {JSX.Element} - Rendered CardContent component
- */
 const Resume = (): JSX.Element => {
   return (
     <Styled.Container>
@@ -43,40 +38,23 @@ const Resume = (): JSX.Element => {
               <FiGlobe />
               portfolio.jelvan.pro
             </Styled.ContactLink>
-
             <Styled.ContactLink as="span">
               <FiMail />
               {EMAIL}
             </Styled.ContactLink>
-
             <Styled.ContactLink as="span">
               <FiPhoneOutgoing />
               {PHONE_DISPLAY}
             </Styled.ContactLink>
-            <p>Philippines / Malaysia</p>
+            <p>Baguio City, Philippines</p>
           </Styled.ContactInfo>
 
-          <TextList
-            variant={'withHeader'}
-            textBulletPoints={strategicHrSkills}
-            headerText={'Strategic HR'}
-          />
-
-          <TextList
-            variant={'withHeader'}
-            textBulletPoints={digitalStrategySkills}
-            headerText={'Digital Strategy & Branding Systems'}
-          />
-
-          <TextList
-            variant={'withHeader'}
-            textBulletPoints={aiAutomationSkills}
-            headerText={'AI & Automation'}
-          />
+          <TextList variant={'withHeader'} textBulletPoints={strategicHrSkills} headerText={'Strategic HR'} />
+          <TextList variant={'withHeader'} textBulletPoints={digitalStrategySkills} headerText={'Digital Strategy & Platform Support'} />
+          <TextList variant={'withHeader'} textBulletPoints={aiAutomationSkills} headerText={'AI & Software Engineering'} />
         </Styled.LeftColumn>
 
         <Styled.RightColumn>
-          {/*HEADER WITH NAME*/}
           <Styled.SummaryHeader>
             <Styled.Name>
               <Styled.NameSparkles>
@@ -86,11 +64,9 @@ const Resume = (): JSX.Element => {
               </Styled.NameSparkles>
             </Styled.Name>
             <Styled.Title>
-              Strategic HR Professional | Full Stack Software Developer |
-              Certified AI & Digital Transformation Practitioner
+              AI Engineer | Full Stack Software Developer | Strategic HR & Digital Transformation Practitioner
             </Styled.Title>
 
-            {/*SOCIAL MEDIA LINKS*/}
             <Styled.SocialLinksWrapper>
               <Styled.SocialMediaLink as="span">
                 <SiLinkedin className={'social-media-icon'} />
@@ -108,23 +84,18 @@ const Resume = (): JSX.Element => {
                 <FiPhoneOutgoing className={'social-media-icon'} />
                 {PHONE_DISPLAY}
               </Styled.SocialMediaLink>
-
-              <Styled.SocialMediaLink
-                href={CV_PDF}
-                download="Jelvan-Ricolcol-Resume.pdf"
-              >
+              <Styled.SocialMediaLink href={CV_PDF} download="Jelvan-Ricolcol-Resume.pdf">
                 <FiDownload className={'social-media-icon'} />
                 Download CV
               </Styled.SocialMediaLink>
             </Styled.SocialLinksWrapper>
 
             <Styled.HR />
-            {/*SUMMARY*/}
             <Styled.Summary>
               <Styled.ResumeHeader>Profile Summary</Styled.ResumeHeader>
               <PortfolioParagraph
                 margin={'0'}
-                paragraphText={`A results-driven HR Generalist and Digital Transformation Specialist with a dual Master's background, dedicated to empowering organizations through strategic Human Resources Management, AI-driven Business Systems, and Modern Digital Operations. Proven ability to support over 30,000 employees internationally and deliver a 100% compliance rate across HR operations, in help and coordination with leaders and offshore teams globally. Expertise in bridging the gap between people strategy and technology implementation to enhance efficiency and organizational scaling.`}
+                paragraphText={`AI Engineer, Full Stack Software Developer Lead, and strategic HR professional with experience building AI-powered applications, scalable digital platforms, APIs, cloud-connected workflows, and business automation solutions. Background combines technical delivery with global support, HR operations, and digital transformation, translating business requirements into secure, functional systems and practical operational improvements.`}
                 withDarkColor={true}
                 variant={'medium'}
                 withAnimatedPresence={false}
@@ -132,7 +103,6 @@ const Resume = (): JSX.Element => {
             </Styled.Summary>
           </Styled.SummaryHeader>
 
-          {/*KEY HIGHLIGHTS*/}
           <Styled.ResumeHeader>Key Highlights</Styled.ResumeHeader>
           <Styled.Projects>
             {keyHighlights.map((highlight) => (
@@ -142,28 +112,19 @@ const Resume = (): JSX.Element => {
             ))}
           </Styled.Projects>
 
-          {/*EXPERIENCE*/}
-
           <Styled.ResumeHeader>Professional Experience</Styled.ResumeHeader>
           <PortfolioParagraph
             margin={'0'}
-            paragraphText={
-              'HR operations, digital advertising, web development and customer experience roles across Malaysia, the Philippines, the USA and remote global teams.'
-            }
+            paragraphText={'Experience across AI engineering, full-stack software development, Meta developer platform support, global shared-services HR, and customer experience.'}
             withDarkColor={true}
             variant={'medium'}
             withAnimatedPresence={false}
           />
-
           {professionalExperience.map((experience, id) => (
             <ProfessionalExperience key={id} {...experience} />
           ))}
 
-          {/* EDUCATION */}
-          <Styled.ResumeHeader>
-            Education & Professional Development
-          </Styled.ResumeHeader>
-
+          <Styled.ResumeHeader>Education & Professional Development</Styled.ResumeHeader>
           {education.map((item) => (
             <Styled.EducationDetails key={item.school}>
               <h4>
@@ -181,8 +142,7 @@ const Resume = (): JSX.Element => {
             </Styled.EducationDetails>
           ))}
 
-          {/* CERTIFICATIONS */}
-          <Styled.ResumeHeader>Professional Certifications</Styled.ResumeHeader>
+          <Styled.ResumeHeader>Professional Certifications & Development</Styled.ResumeHeader>
           <Styled.Projects>
             {certifications.map((certification) => (
               <p key={certification.title}>
@@ -191,14 +151,11 @@ const Resume = (): JSX.Element => {
             ))}
           </Styled.Projects>
 
-          {/* CLOSING NOTE - always the last block on the page */}
           <Styled.ClosingNote>
             <Styled.HR />
             <Styled.Projects>
               <p>
-                For strategic client advisory cases, continuous workspace
-                operations and professional portfolios, or any verification
-                or documentation needed, email me at <strong>{EMAIL}</strong>
+                For professional inquiries, project discussions, or verification and documentation requests, email me at <strong>{EMAIL}</strong>.
               </p>
             </Styled.Projects>
           </Styled.ClosingNote>
