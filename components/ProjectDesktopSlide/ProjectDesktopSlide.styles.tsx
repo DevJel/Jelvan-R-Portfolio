@@ -115,7 +115,7 @@ export const SampleLink = styled.a`
   border: 1px solid #171717;
   border-radius: 999px;
   background: #171717;
-  color: #17181d;
+  color: #ffffff;
   font-size: .92rem;
   font-weight: 750;
   letter-spacing: .015em;

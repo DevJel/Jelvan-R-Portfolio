@@ -5,17 +5,17 @@ import Image from 'next/legacy/image';
 import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
 
 const projectRoutes: Array<{ match: string; slug: string }> = [
+  { match: 'internal email', slug: 'leadmaster-email-campaign-platform' },
   { match: 'master ai', slug: 'master-ai-multi-agent-workspace' },
   { match: 'proctorava', slug: 'proctorava-learning-management-system' },
   { match: 'knowledge center', slug: 'knowledge-center-system' },
-  { match: 'internal email', slug: 'internal-email-system' },
   { match: 'hr information', slug: 'hr-information-system' },
   { match: 'bolekpad', slug: 'bolekpad-personal-workspace' },
   { match: 'printing', slug: 'online-printing-store' },
   { match: 'devai', slug: 'developers-playground-devai' },
 ];
 
-const getProjectRoute = (title: string): string => {
+export const getProjectRoute = (title: string): string => {
   const normalized = title.toLowerCase();
   const project = projectRoutes.find(({ match }) => normalized.includes(match));
   return '/projects/' + (project?.slug ?? normalized.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));

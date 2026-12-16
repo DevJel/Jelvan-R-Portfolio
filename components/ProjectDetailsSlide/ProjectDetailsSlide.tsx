@@ -51,9 +51,7 @@ const ProjectDetailsSlide = ({
           <Styled.LeftColumn>
             <Styled.LevitatingWrapper>
               <Styled.Figure>
-                {[1, 2, 3, 4].map((id) => (
-                  <img key={id} src={projectMobileImg} alt={projectName} />
-                ))}
+                <img src={projectMobileImg} alt={`${projectName} mobile preview`} />
               </Styled.Figure>
             </Styled.LevitatingWrapper>
           </Styled.LeftColumn>

@@ -56,7 +56,7 @@ The homepage offers two presentations of the same professional portfolio. The vi
 | View | Entry experience | Content |
 | --- | --- | --- |
 | **Folder View** | Standalone desktop-inspired desk with five interactive folders. | Projects; Profile; Skills & Expertise; Developer Lab; Contact & Links. Folder cards link to the corresponding portfolio routes and resources. |
-| **Standard View** | Original Next.js portfolio experience with its existing navigation and page layouts. | Professional landing page, About, Projects, Contact, Résumé, developer tools, SVG library, repository explorer and articles. |
+| **Standard View** | Original Next.js portfolio experience with its existing navigation and page layouts. | Professional landing page, About, Projects, Contact, Résumé, developer tools, SVG library, repository directory and articles. |
 
 The two views intentionally retain different visual designs. Folder View is a content-oriented alternative, not a replacement or redesign of the Standard View. The source content map is maintained in [PORTFOLIO-CONTENT-MAP.md](./PORTFOLIO-CONTENT-MAP.md). The standalone folder artifact and its design notes are in [Jelvan Folder Portfolio Design](./Jelvan%20Folder%20Portfolio%20Design/README.md).
 
@@ -72,7 +72,7 @@ The eight projects below are the same entries used by the Standard View project 
 | **Master AI — Multi-Agent Workspace** | Specialist assistants, knowledge retrieval and human-reviewed workflow automation for HR, finance, procurement, customer service, IT and operations. | Private product showcase; operational code and organization-specific configuration are not published. [Project guide](https://portfolio.jelvan.pro/projects/master-ai-multi-agent-workspace) |
 | **LEARNING MANAGEMENT SYSTEM — PROCTORAVA** | Applicant and learner registration, email OTP, phone-based identity verification, assessment delivery, proctoring signals and restricted recruitment review. | Private product showcase; production availability and provider integrations require independent verification. [Project guide](https://portfolio.jelvan.pro/projects/proctorava-learning-management-system) |
 | **Knowledge Center System** | Policies, SOPs, process maps, learning paths, technical references, onboarding materials and operational playbooks. | Public repository and live sample: [Knowledge Center](https://app-bible.jelvan.pro/) · [GitHub](https://github.com/DevJel/knowledge-center-system) |
-| **Internal Email System** | Internal announcements, recruitment correspondence, employee lifecycle notifications, customer communications and controlled outreach. | Private application showcase; provider configuration and sending credentials are not published. [Project guide](https://portfolio.jelvan.pro/projects/internal-email-system) |
+| **Internal Email System** | Internal announcements, recruitment correspondence, employee lifecycle notifications, customer communications and controlled outreach. | Private application showcase; provider configuration and sending credentials are not published. [Project guide](https://portfolio.jelvan.pro/projects/leadmaster-email-campaign-platform) |
 | **HR Information System** | End-to-end employee lifecycle: workforce planning, recruitment, assessment, pre-employment, onboarding, records, time, leave, performance, learning, employee relations and offboarding. | Public prototype repository; not approved for real employee or payroll records without production security and compliance review. [GitHub](https://github.com/DevJel/jelhr-system) · [Project guide](https://portfolio.jelvan.pro/projects/hr-information-system) |
 | **BOLEKpad — Personal Workspace** | Notes, documents, attachments, team knowledge, task coordination, calendars and AI-assisted productivity. | Private application showcase; private source and account data are not published. [Project guide](https://portfolio.jelvan.pro/projects/bolekpad-personal-workspace) |
 | **Online Printing Store** | Digital commerce concept for print catalogues, product configuration, quotations, artwork proofing, checkout, production and delivery. | Concept guide; source repository and production stack have not been verified. [Project guide](https://portfolio.jelvan.pro/projects/online-printing-store) |
@@ -90,7 +90,7 @@ The project collection demonstrates connected organizational capabilities rather
 
 ### 2.2 Project implementation guides
 
-Every featured project has a static guide under `/projects/[slug]`. Each guide describes project scope, maturity, architecture opportunities, a safe source-folder map, local setup, deployment pathways and engineering/security practices. Private application code is not republished; private projects use sanitized reference structures. The Online Printing Store is explicitly marked as a concept until its source and stack are verified.
+Every featured project has a static guide under `/projects/[slug]`. Each guide describes project scope, maturity, architecture opportunities, local setup, deployment pathways and engineering/security practices. Project guides do not embed a source-folder browser or private application code. The Online Printing Store is explicitly marked as a concept until its source and stack are verified.
 
 ---
 
@@ -297,13 +297,13 @@ The project uses Next.js Pages Router conventions. Page components are located i
 | `/` | Homepage with remembered Standard View / Folder View selector; Standard View is the first-visit default |
 | `/portfolio/about` | About and professional profile |
 | `/portfolio/projects` | Selected projects and transformation capabilities |\n| `/portfolio/articles` | Articles and technical writing |
-| `/projects/[slug]` | Static implementation guide for each selected project, including source-folder map, setup, deployment pathways and best practices |
+| `/projects/[slug]` | Static implementation guide for each selected project, including scope, setup, deployment pathways and best practices |
 | `/portfolio/contact` | Contact page |
 | `/portfolio/resume` | Résumé |
 | `/tools` | Browser-based developer tools |
 | `/svg-library` | SVG resource library |
 
-Project guide routes are generated at build time with `getStaticPaths` and `getStaticProps`; the supported slugs are `master-ai-multi-agent-workspace`, `proctorava-learning-management-system`, `knowledge-center-system`, `internal-email-system`, `hr-information-system`, `bolekpad-personal-workspace`, `online-printing-store` and `developers-playground-devai`. Keep the project-card slug generation and the static route list in sync when adding or renaming a project.
+Project guide routes are generated at build time with `getStaticPaths` and `getStaticProps`; the supported slugs are `leadmaster-email-campaign-platform`, `master-ai-multi-agent-workspace`, `proctorava-learning-management-system`, `knowledge-center-system`, `hr-information-system`, `bolekpad-personal-workspace`, `online-printing-store` and `developers-playground-devai`. Keep the project-card links and the static route list in sync when adding or renaming a project.
 
 The static export is configured in `next.config.mjs`. Next.js generates HTML and assets into `out/`; Cloudflare Pages serves that output.
 
@@ -333,29 +333,23 @@ The page renderer is:
 
 `components/HighlightedProjects/HighlightedProjects.tsx`
 
-The individual project-cover presentation is:
-
-`components/ProjectDesktopSlide/ProjectDesktopSlide.tsx`
-
 ### 7.1 Data-to-interface flow
 
 ```mermaid
 flowchart TD
     D["HighlightedProjects.config.tsx\nProject data"]
     P["pages/projects.tsx"]
-    H["HighlightedProjects.tsx\nMaps project entries"]
-    W["WaveDivider\nSection transitions"]
-    S["ProjectDesktopSlide.tsx\nProject title, summary, image, tech"]
-    V["Visitor views project showcase"]
+    H["HighlightedProjects.tsx\nResponsive horizontal gallery"]
+    C["Project card\nCover image, title, summary, guide link"]
+    V["Visitor scrolls or swipes through projects"]
 
     P --> H
     D --> H
-    H --> W
-    W --> S
-    S --> V
+    H --> C
+    C --> V
 ```
 
-Each project entry provides its own cover artwork, title, route and background color. The Standard View presents a large responsive 16:9 cover image with the project title and a single View Project action. Long descriptions, feature lists and technology details are intentionally kept on the dedicated project guide rather than repeated beneath each cover. The intersection observer delays cover rendering until it approaches the viewport.
+Each project entry provides its own cover artwork, title, description and guide route. The Standard View presents consistent white cards with responsive 16:9 artwork, black typography and controls, minimal orange accents, and horizontal scroll controls. Long descriptions, feature lists and technology details remain on the dedicated project guide.
 
 The seven dashboard masters live in `public/assets/portfolio/projects/` as SVG source artwork; PROCTORAVA uses its dedicated desktop and mobile preview artwork. Each includes a generic macOS-style browser frame and a project-specific, brand-neutral application interface. The published showcase uses WebP files generated from those masters, plus dedicated PROCTORAVA desktop/mobile artwork:
 
@@ -367,7 +361,7 @@ The seven dashboard masters live in `public/assets/portfolio/projects/` as SVG s
 - `06-printing-store-dashboard.webp`
 - `07-devai-dashboard.webp`
 
-The generated previews are referenced by both the highlighted-project carousel and the repository explorer/detail pages. They contain no product wordmarks or company branding; project names remain in the surrounding page content.
+The generated previews are referenced by the highlighted-project carousel and project guide pages. They contain no product wordmarks or company branding; project names remain in the surrounding page content.
 
 The main navigation is maintained in `components/NavigationMenu/NavigationMenu.config.ts`. In Standard View, the view selector is placed at the bottom of the expanded navigation menu. In Folder View, the same selector remains a compact floating control. The menu supports keyboard dismissal, outside-click dismissal, and a labelled toggle control.
 
@@ -969,7 +963,7 @@ Folder View is a visual alternative, not a separate or unrelated portfolio. Its 
 | Projects | Seven featured project guides: Master AI, Knowledge Center System, Internal Email System, HR Information System, BOLEKpad, Online Printing Store and Developers Playground / DevAI. |
 | Profile | Résumé, professional experience, education and professional development. |
 | Skills & Expertise | Strategic HR, digital strategy and branding, AI and automation, cloud and engineering, and process operations. |
-| Developer Lab | Developer Toolkit, SVG Library, technical articles, repository explorer and project guides. |
+| Developer Lab | Developer Toolkit, SVG Library, technical articles, repository directory and project guides. |
 | Contact & Links | Contact form, professional email, LinkedIn, GitHub and résumé download. |
 
 Folder file previews use descriptions aligned with the Standard View. Where a destination URL is provided, **Open** opens that destination; **Download** opens the configured résumé PDF; and **Share** uses the browser share sheet when available, with a copy-link fallback. Actions without a configured destination remain illustrative prototype actions. The folder interface does not become a real cloud file manager or backend document store.

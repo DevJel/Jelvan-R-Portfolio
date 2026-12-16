@@ -71,10 +71,10 @@ Open `index.html` in a modern browser. The document includes its bundled interfa
 
 The main view displays five folders. Their visual treatment and artwork remain individually configured in the bundled interface:
 
-1. **Projects** — seven featured systems and project guides; light aurora treatment.
+1. **Projects** — eight featured systems and project guides; light aurora treatment.
 2. **Profile** — résumé, professional experience, education and certifications; light verdant treatment.
 3. **Skills & Expertise** — strategic HR, digital strategy, AI, automation, cloud and engineering capabilities; dark glacier treatment with the existing contextual menu.
-4. **Developer Lab** — browser-based developer tools, SVG Library, technical articles, repository explorer and project guides; light ember treatment.
+4. **Developer Lab** — browser-based developer tools, SVG Library, technical articles, repository directory and project guides; light ember treatment.
 5. **Contact & Links** — contact form, email, LinkedIn, GitHub and résumé download; dark dusk treatment.
 
 Folder labels and card data mirror the main portfolio's current content. The two views intentionally keep separate visual systems: the Folder View does not copy the Standard View's page layout or styling.
@@ -527,7 +527,7 @@ Do not copy private client information, private source code, credentials, person
 ### Verification checklist
 
 - [ ] All five folder categories and labels are correct.
-- [ ] All seven project entries and guide destinations are present.
+- [ ] All eight project entries and guide destinations are present.
 - [ ] Résumé, About, Tools, SVG Library, Projects and Contact destinations resolve.
 - [ ] Email, LinkedIn and GitHub links are correct.
 - [ ] Open, Download and Share behavior is checked in a supported browser.

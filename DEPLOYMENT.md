@@ -145,8 +145,8 @@ Use a fine-grained token with **Metadata: read-only** access to all repositories
 
 - [ ] Homepage loads at `https://portfolio.jelvan.pro/`.\n- [ ] Folder View loads from `https://jelvan-folder-portfolio-design.pages.dev/` and is displayed by the homepage selector.\n- [ ] Standard View and Folder View retain their distinct designs and the selector works in both.
 - [ ] About, Projects, Contact and Resume routes load directly.
-- [ ] All seven project detail routes load and their dashboard artwork is present.
-- [ ] Repository explorer links and file previews behave as documented.
+- [ ] All eight project detail routes load and their dashboard artwork is present.
+- [ ] Project cards scroll horizontally in both directions and guide links open the correct project.
 - [ ] Developer tools and SVG Library load; search, filters, copy and download actions work.
 - [ ] Mobile navigation and carousel controls work at phone widths.
 - [ ] Contact form validates input, shows a success state only after server confirmation, and plays its confirmation sound only after success.
@@ -161,7 +161,7 @@ Use Cloudflare Pages → `jelvan-r-portfolio` → Deployments to inspect product
 ## Security and operational rules
 
 - Never place API tokens, SMTP credentials, private keys, or secret values in source files, documentation, screenshots, or client-side bundles.
-- Do not expose private repositories or internal source folders through the public repository explorer. The All repositories section may list private repositories by name and description only.
-- Treat repository previews as public content; redact secrets and organization-specific data before adding sample files.
+- Project guides do not embed source-folder or file previews. The All repositories section may list private repositories by name and description only.
+- Treat portfolio artwork and repository metadata as public content; redact secrets and organization-specific data before publishing.
 - Keep a clear distinction between illustrative dashboard artwork and real production screenshots or live data.
 - Verify the exact commit, deployment status, custom domain and contact service after every release.

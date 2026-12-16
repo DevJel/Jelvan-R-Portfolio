@@ -42,47 +42,19 @@ export const LevitatingWrapper = styled.div`
 
 export const Figure = styled.figure`
   position: relative;
-  width: 300px;
-  height: 580px;
-  transform: rotate(-30deg) skew(25deg) scale(0.8);
-  transition: 0.5s;
+  width: min(70vw, 320px);
+  margin: 0;
 
   img {
-    position: absolute;
-    left: -50px;
+    display: block;
     width: 100%;
-    transition: 0.5s;
-    filter: drop-shadow(-8px 5px 10px rgba(244, 129, 32, 0.28));
-  }
-
-  :hover img:nth-child(4) {
-    transform: translate(160px, -160px);
-    opacity: 1;
-  }
-
-  :hover img:nth-child(3) {
-    transform: translate(120px, -120px);
-    opacity: 0.8;
-  }
-
-  :hover img:nth-child(2) {
-    transform: translate(80px, -80px);
-    opacity: 0.6;
-  }
-
-  :hover img:nth-child(1) {
-    transform: translate(40px, -40px);
-    opacity: 0.4;
+    height: auto;
+    max-height: min(60vh, 640px);
+    object-fit: contain;
   }
 
   @media ${({ theme }) => theme.media.phone} {
-    width: 200px;
-    height: 480px;
-    transform: rotate(-35deg) skew(25deg) scale(0.65);
-    img {
-      left: -10px;
-      top: 50px;
-    }
+    width: min(62vw, 260px);
   }
 `;
 

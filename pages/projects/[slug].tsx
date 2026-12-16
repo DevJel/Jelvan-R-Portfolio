@@ -4,7 +4,6 @@ import Link from 'next/link';
 import PortfolioLayout from '../../components/PortfolioLayout/PortfolioLayout';
 import { PAGES } from '../../utils/seo';
 import Navbar from '../../components/Navbar/Navbar';
-import ProjectRepositoryExplorer from '../../components/ProjectRepositoryExplorer/ProjectRepositoryExplorer';
 import { getProjectRepositories } from '../../components/ProjectRepositoryExplorer/projectRepositoryData';
 import type { ProjectRepository } from '../../components/ProjectRepositoryExplorer/projectRepositoryData';
 import { projectShowcaseBySlug } from '../../components/ProjectRepositoryExplorer/projectShowcase';
@@ -320,11 +319,6 @@ const ProjectDetailPage: NextPage<{
             </div>
           </section>
         )}
-
-        <section className="project-detail-section">
-          <span className="project-detail-eyebrow">SOURCE CODE & STRUCTURE</span>
-          <ProjectRepositoryExplorer repositories={repositories} projectTitle={project.title} />
-        </section>
 
         <section className="project-detail-section">
           <ProjectAgentCommand

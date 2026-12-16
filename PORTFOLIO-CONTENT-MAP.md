@@ -38,7 +38,7 @@ All URLs below use the public portfolio origin, `https://portfolio.jelvan.pro`, 
 | --- | --- | --- |
 | Master AI — Multi-Agent Workspace | `/projects/master-ai-multi-agent-workspace` | Specialist assistants, knowledge retrieval, governed workflows and human approval. Private product showcase; no internal source or organization configuration is published. |
 | Knowledge Center System | `/projects/knowledge-center-system` | Policies, SOPs, process maps, learning paths, references and onboarding knowledge. Public sample: `https://app-bible.jelvan.pro/`. |
-| Internal Email System | `/projects/internal-email-system` | Internal communications, recruitment, employee notifications, customer correspondence and responsible sending. Private application showcase. |
+| Internal Email System | `/projects/leadmaster-email-campaign-platform` | Internal communications, recruitment, employee notifications, customer correspondence and responsible sending. Private application showcase. |
 | HR Information System | `/projects/hr-information-system` | Workforce planning through recruitment, onboarding, employee records, time, leave, performance, employee relations and offboarding. Public prototype; not approved for real employee or payroll records without production review. |
 | BOLEKpad — Personal Workspace | `/projects/bolekpad-personal-workspace` | Notes, documents, attachments, team knowledge, task coordination and AI-assisted productivity. Private application showcase. |
 | Online Printing Store | `/projects/online-printing-store` | Print catalogue, configuration, quotation, proofing, checkout, production and delivery. Concept guide; source repository and production stack are not verified. |
@@ -71,8 +71,8 @@ All URLs below use the public portfolio origin, `https://portfolio.jelvan.pro`, 
 | Developer Toolkit | `/tools` | HTML preview, JSON, text comparison, encoding, security identifiers, debugging, CSS, SEO and deployment utilities. |
 | SVG Library | `/svg-library` | Searchable SVG resources and supported preview/copy/download actions. |
 | Technical Articles | `/portfolio/articles` | Articles and technical learning content. |
-| GitHub Repositories | `/projects` | Repository explorer. Public repository details and limited private metadata are subject to the access rules documented in the application. |
-| Project Guides | `/projects` | Seven static project guides with maturity, architecture opportunities, setup, deployment and security guidance. |
+| GitHub Repositories | `/projects` | Searchable repository directory. Public repository details and limited private metadata are subject to the access rules documented in the application. |
+| Project Guides | `/projects` | Eight static project guides with maturity, architecture opportunities, setup, deployment and security guidance. |
 
 ### 5. Contact & Links
 
