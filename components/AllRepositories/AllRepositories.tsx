@@ -207,8 +207,8 @@ export default AllRepositories;
 const Section = styled.section`
   background: #ffffff;
   padding: clamp(4rem, 7vw, 7rem) 0;
-  color: #172b4d;
-  border-top: 1px solid #f0e5d9;
+  color: #171717;
+  border-top: 1px solid #ededed;
 `;
 const Container = styled.div`
   max-width: 1320px;
@@ -223,7 +223,7 @@ const Header = styled.div`
   margin-bottom: 1.8rem;
   @media (max-width: 820px) { align-items: flex-start; flex-direction: column; gap: 1.2rem; }
   .eyebrow {
-    color: #d96514;
+    color: #b95d17;
     font-size: 0.8rem;
     letter-spacing: 0.19em;
     font-weight: 700;
@@ -239,9 +239,9 @@ const Stats = styled.div`
   div {
     min-width: 84px;
     padding: .8rem 1rem;
-    border: 1px solid #f0e5d9;
+    border: 1px solid #e8e8e8;
     border-radius: 16px;
-    background: #fffaf4;
+    background: #ffffff;
     display: flex;
     flex-direction: column;
     gap: .15rem;
@@ -259,11 +259,11 @@ const Segmented = styled.div`
   display: inline-flex;
   padding: 4px;
   border-radius: 999px;
-  background: #fff1e3;
+  background: #f4f4f4;
   button {
     border: 0;
     background: transparent;
-    color: #172b4d;
+    color: #171717;
     font: inherit;
     font-size: .875rem;
     font-weight: 700;
@@ -272,19 +272,19 @@ const Segmented = styled.div`
     cursor: pointer;
     min-height: 40px;
   }
-  button[aria-pressed='true'] { background: #172b4d; color: #ffffff; }
+  button[aria-pressed='true'] { background: #171717; color: #ffffff; }
   button:focus-visible { outline: 3px solid #f48120; outline-offset: 2px; }
 `;
 const fieldStyles = `
   border: 1px solid rgba(18, 19, 22, 0.16);
   border-radius: 999px;
   background: #ffffff;
-  color: #172b4d;
+  color: #171717;
   font: inherit;
   font-size: .9rem;
   padding: .6rem 1rem;
   min-height: 44px;
-  &:focus-visible { outline: 3px solid #f48120; outline-offset: 2px; }
+  &:focus-visible { outline: 2px solid #f48120; outline-offset: 2px; }
 `;
 const Select = styled.select`
   ${fieldStyles}
@@ -308,11 +308,11 @@ const Card = styled.li<{ $private: boolean }>`
   gap: .6rem;
   padding: 1.25rem;
   border-radius: 20px;
-  border: 1px solid ${({ $private }) => ($private ? 'rgba(18, 19, 22, 0.1)' : '#f2dfcf')};
-  background: ${({ $private }) => ($private ? '#fafafa' : '#fffaf4')};
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
   min-width: 0;
   transition: transform .2s ease, box-shadow .2s ease;
-  &:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(96, 54, 17, 0.1); }
+  &:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08); }
   @media (prefers-reduced-motion: reduce) { transition: none; &:hover { transform: none; } }
   h3 {
     margin: 0;
@@ -337,8 +337,8 @@ const Badge = styled.span<{ $private?: boolean; $muted?: boolean }>`
   text-transform: uppercase;
   padding: .25rem .55rem;
   border-radius: 999px;
-  background: ${({ $private, $muted }) => ($muted ? '#eef0f3' : $private ? '#172b4d' : '#ffe0bb')};
-  color: ${({ $private, $muted }) => ($muted ? '#545c6a' : $private ? '#ffffff' : '#7a2f0a')};
+  background: ${({ $private, $muted }) => ($muted ? '#f0f0f0' : $private ? '#171717' : '#f5f5f5')};
+  color: ${({ $private, $muted }) => ($muted ? '#545454' : $private ? '#ffffff' : '#333333')};
 `;
 const OwnerLabel = styled.span`
   margin-left: auto;
@@ -357,7 +357,7 @@ const Links = styled.div`
   display: flex;
   gap: 1rem;
   a {
-    color: #d96514;
+    color: #b95d17;
     font-weight: 700;
     font-size: .875rem;
     text-decoration: none;
@@ -368,7 +368,7 @@ const Empty = styled.p`
   padding: 2rem;
   text-align: center;
   color: #5d6574;
-  border: 1px dashed #f0e5d9;
+  border: 1px dashed #d8d8d8;
   border-radius: 20px;
 `;
 const Footnote = styled.p`
