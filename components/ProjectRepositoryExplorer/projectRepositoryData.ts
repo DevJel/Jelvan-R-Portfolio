@@ -319,7 +319,7 @@ const jelsKitchenwaresFiles: Record<string, string> = {
     '# Product browsing',
     '',
     'discover → review product details → compare options → continue to live storefront',
-    ''
+    '',
     '',
     'Keep product details, pricing and availability consistent with the live storefront.'
   ].join('\n'),
