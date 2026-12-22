@@ -2,54 +2,44 @@ import styled, { css } from 'styled-components';
 import { slideTop } from '../../design-system/reusableCss';
 
 export const Container = styled.div`
-  /* styling */
-  height: 2rem;
+  height: 2.5rem;
   width: auto;
   background: transparent;
   border: 0;
   outline: 0;
-  cursor: pointer;
   position: relative;
   display: flex;
   align-items: center;
+  isolation: isolate;
+  z-index: ${({ theme }) => theme.zIndex.navigation + 2};
 
   .hamburger {
-    z-index: ${({ theme }) => theme.zIndex.navigation + 1};
     position: relative;
     width: 20px;
-    height: 4px;
+    height: 3px;
     background: ${({ theme }) => theme.portfolio.text.dark};
     transition: 0.3s;
     box-shadow: 0 2px 5px rgba(244, 129, 32, 0.15);
   }
 
-  .hamburger:before {
-    top: -12px;
-  }
-
+  .hamburger:before,
   .hamburger:after {
-    top: 12px;
-  }
-
-  .icon-one {
-    cursor: pointer;
-  }
-
-  .hamburger-one:before,
-  .hamburger-one:after {
     position: absolute;
     right: 0;
     content: '';
     width: 30px;
-    height: 4px;
+    height: 3px;
     background: ${({ theme }) => theme.portfolio.primaryColor.light};
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
     transition: 0.3s;
   }
 
+  .hamburger:before { top: -9px; }
+  .hamburger:after { top: 9px; }
+
   .icon-one.active-one .hamburger-one {
-    background: rgba(0, 0, 0, 0);
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0);
+    background: transparent;
+    box-shadow: none;
   }
 
   .icon-one.active-one .hamburger-one:before {
@@ -60,29 +50,37 @@ export const Container = styled.div`
   .icon-one.active-one .hamburger-one:after {
     top: 0;
     transform: rotate(135deg);
-    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
   }
 `;
 
-interface Props {
-  isOpen: boolean;
-}
+export const ToggleButton = styled.button`
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  outline-offset: 5px;
+  cursor: pointer;
+  position: relative;
+  z-index: ${({ theme }) => theme.zIndex.navigation + 4};
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  touch-action: manipulation;
+  pointer-events: auto;
+`;
+
+interface Props { isOpen: boolean; }
 
 const slideOutAnimation = css`
   animation: out 0.3s ease-in both;
-
   @keyframes out {
-    0% {
-      transform: scale(1);
-      transform-origin: 100% 0%;
-      opacity: 1;
-    }
-
-    100% {
-      transform: scale(0);
-      transform-origin: 100% 0%;
-      opacity: 0;
-    }
+    0% { transform: scale(1); transform-origin: 100% 0%; opacity: 1; }
+    100% { transform: scale(0); transform-origin: 100% 0%; opacity: 0; }
   }
 `;
 
@@ -94,59 +92,60 @@ const isOpenStyle = css`
 
 const isClosedStyle = css`
   visibility: hidden;
-  transition: visibility 0.5s,
-    opacity 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53);
   opacity: 0;
   pointer-events: none;
+  transition: visibility 0.35s, opacity 0.35s ease;
 `;
 
 export const Menu = styled.nav<Props>`
-  z-index: ${({ theme }) => theme.zIndex.navigation};
+  z-index: ${({ theme }) => theme.zIndex.navigation + 1};
   position: absolute;
-  top: -2rem;
-  right: -2rem;
+  top: -1rem;
+  right: -1rem;
   ${({ isOpen }) => (isOpen ? isOpenStyle : isClosedStyle)};
   display: flex;
   flex-direction: column;
-  min-width: 350px;
-
-  padding: 4rem;
+  width: min(350px, calc(100vw - 2rem));
+  min-width: 0;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4.5rem 2rem 2rem;
   background-image: ${({ theme }) => theme.gradients.lightGrayGradient};
   box-shadow: 0 10px 30px rgba(244, 129, 32, 0.15);
   border: 1px solid rgba(244, 129, 32, 0.2);
+  border-radius: 0.75rem;
+  transform-origin: 100% 0%;
+  animation: ${({ isOpen }) => isOpen ? 'scale-in-tr 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both' : 'none'};
 
-  animation: scale-in-tr 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
   @keyframes scale-in-tr {
-    0% {
-      transform: scale(0);
-      transform-origin: 100% 0%;
-      opacity: 0;
-    }
-    100% {
-      transform: scale(1);
-      transform-origin: 100% 0%;
-      opacity: 1;
-    }
+    0% { transform: scale(0.96); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
   }
-
-  ${({ isOpen }) => isOpen === false && slideOutAnimation};
 
   .router-list,
   .social-media {
     animation: ${slideTop} 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-    animation-delay: 0.3s;
+    animation-delay: 0.15s;
   }
 
   @media ${({ theme }) => theme.media.phone} {
-    width: 100vw;
+    width: min(350px, calc(100vw - 1.5rem));
+    right: -0.5rem;
+    padding: 4.5rem 1.5rem 1.5rem;
   }
 `;
 
 export const NavLink = styled.a`
+  display: inline-flex;
+  position: relative;
+  z-index: 1;
   font-size: 1.25rem;
   color: ${({ theme }) => theme.portfolio.text.dark};
+  cursor: pointer;
+  pointer-events: auto;
 
-  :hover {
+  &:hover {
     transition: color 0.3s ease;
     color: ${({ theme }) => theme.portfolio.primaryColor.light};
   }
@@ -178,7 +177,6 @@ export const SocialMediaContactsList = styled.ul`
   flex-direction: column;
   gap: 0.5rem;
 `;
-
 
 export const MenuFooter = styled.div`
   display: flex;
