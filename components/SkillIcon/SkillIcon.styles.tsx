@@ -8,6 +8,7 @@ interface Props {
   isHovering: boolean;
 }
 
+/** Plain technology/service marks: no individual tile, border or card treatment. */
 export const Container = styled.figure<Props>`
   display: flex;
   align-items: center;
@@ -15,26 +16,42 @@ export const Container = styled.figure<Props>`
   flex-direction: column;
   position: relative;
   width: 5.25rem;
-  min-height: 6rem;
+  min-height: 5.25rem;
   margin: .35rem;
-  padding: .5rem .3rem;
-  border: 1px solid rgba(23,23,23,.08);
-  border-radius: .85rem;
-  background: rgba(255,255,255,.78);
-  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-  &:hover, &:focus-within { transform: translateY(-3px); border-color: rgba(244,129,32,.55); box-shadow: 0 8px 20px rgba(23,23,23,.09); }
-  .icon-img { max-width: 3.1rem; max-height: 3.1rem; object-fit: contain; }
+  padding: .2rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transition: transform .2s ease;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-2px);
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .icon-img {
+    max-width: 3.1rem;
+    max-height: 3.1rem;
+    object-fit: contain;
+  }
 
   :hover,
   :focus-within {
     .icon-img {
-      filter: brightness(130%);
+      filter: brightness(1.12);
     }
   }
 
   @media ${({ theme }) => theme.media.tablet} {
-    width: 2rem;
-    margin: 0 5px;
+    width: 4.25rem;
+    min-height: 4.75rem;
+    margin: .2rem;
+    padding: .15rem;
+
     img {
       height: 3rem;
       width: auto;
@@ -46,7 +63,7 @@ export const IconLink = styled.a`
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 0.4rem;
+  border-radius: 0;
   outline-offset: 4px;
 
   &:focus-visible {
