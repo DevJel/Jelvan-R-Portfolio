@@ -45,6 +45,9 @@ const ProjectDetailPage: NextPage<{
                 src={showcase.cover}
                 alt={project.title + " project cover"}
                 className="project-detail-hero__cover"
+                width={2400}
+                height={1350}
+                loading="eager"
                 fetchPriority="high"
                 decoding="async"
               />
