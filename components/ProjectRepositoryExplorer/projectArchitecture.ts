@@ -8,40 +8,8 @@ export type ProjectArchitecture = {
 /** Mermaid case-study diagrams for each project detail route. */
 export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   'leadmaster-email-campaign-platform': {
-    systemContext: `flowchart TB
-  subgraph Users["Operators"]
-    Admin[Campaign operator]
-    Reviewer[Content reviewer]
-  end
-  subgraph App["LeadMASTER"]
-    UI[Campaign UI]
-    API[Workers API]
-    Q[Cloudflare Queues]
-    DO[Durable Objects pacing]
-    D1[(D1 campaigns & events)]
-  end
-  subgraph External["Delivery"]
-    SES[Amazon SES SMTP]
-    Events[SES event notifications]
-  end
-  Admin --> UI --> API
-  Reviewer --> UI
-  API --> D1
-  API --> Q --> DO --> SES
-  Events --> API --> D1`,
-    sequence: `sequenceDiagram
-  participant Op as Operator
-  participant UI as Campaign UI
-  participant API as Workers API
-  participant Q as Queue
-  participant SES as SES SMTP
-  Op->>UI: Compose and validate recipients
-  UI->>API: Submit campaign review
-  API->>API: Normalize and idempotency key
-  API->>Q: Enqueue paced batches
-  Q->>SES: SMTP send
-  SES-->>API: Delivery bounce complaint
-  API-->>UI: Recipient-level status`,
+    systemContext: `flowchart TB\n  subgraph Users[\"Operators\"]\n    Admin[Campaign operator]\n    Reviewer[Content reviewer]\n  end\n  subgraph App[\"LeadMASTER\"]\n    UI[Campaign UI]\n    API[Workers API]\n    Q[Cloudflare Queues]\n    DO[Durable Objects pacing]\n    D1[(D1 campaigns & events)]\n  end\n  subgraph External[\"Delivery\"]\n    SES[Amazon SES SMTP]\n    Events[SES event notifications]\n  end\n  Admin --> UI --> API\n  Reviewer --> UI\n  API --> D1\n  API --> Q --> DO --> SES\n  Events --> API --> D1`,
+    sequence: `sequenceDiagram\n  participant Op as Operator\n  participant UI as Campaign UI\n  participant API as Workers API\n  participant Q as Queue\n  participant SES as SES SMTP\n  Op->>UI: Compose and validate recipients\n  UI->>API: Submit campaign review\n  API->>API: Normalize and idempotency key\n  API->>Q: Enqueue paced batches\n  Q->>SES: SMTP send\n  SES-->>API: Delivery bounce complaint\n  API-->>UI: Recipient-level status`,
     notes: [
       'SMTP is the only outbound transport.',
       'Recipient validation happens before queue submission.',
@@ -50,109 +18,18 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   },
 
   'master-ai-multi-agent-workspace': {
-    systemContext: `flowchart LR
-  subgraph People["Human accountability"]
-    User[Employee specialist]
-    Approver[Human approver]
-  end
-  subgraph Workspace["Master AI workspace"]
-    Router[Request router]
-    HR[HR agent]
-    Fin[Finance agent]
-    IT[IT agent]
-    CS[Customer service agent]
-    Memory[(Approved knowledge D1)]
-    Policy[Policy and tool gates]
-  end
-  subgraph Side["Integrations"]
-    Mail[SES notifications]
-    Tickets[Workflow tickets]
-  end
-  User --> Router
-  Router --> HR
-  Router --> Fin
-  Router --> IT
-  Router --> CS
-  HR --> Memory
-  Fin --> Memory
-  IT --> Memory
-  CS --> Memory
-  HR --> Policy
-  Fin --> Policy
-  IT --> Policy
-  CS --> Policy
-  Policy -->|needs approval| Approver
-  Approver -->|approved action| Tickets
-  Policy --> Mail`,
-    sequence: `sequenceDiagram
-  participant U as User
-  participant R as Router
-  participant A as Specialist agent
-  participant K as Knowledge store
-  participant P as Policy gate
-  participant H as Human approver
-  U->>R: Ask task or open case
-  R->>A: Route to specialist
-  A->>K: Retrieve approved sources
-  A->>P: Propose draft or action
-  alt Consequential action
-    P->>H: Request confirmation
-    H-->>P: Approve or reject
-  end
-  P-->>U: Response with citations`,
-    dataFlow: `flowchart TB
-  In[User prompt and context] --> Guard[AuthZ and rate limits]
-  Guard --> Retrieve[Retrieve approved docs]
-  Retrieve --> Draft[Model draft]
-  Draft --> Review{Human review required?}
-  Review -->|yes| Human[Approver checkpoint]
-  Review -->|no| Reply[Safe response]
-  Human --> Reply
-  Reply --> Audit[Audit event log]`,
+    systemContext: `flowchart TB\n  subgraph CEO[\"CEO Command\"]\n    Browser[CEO browser]\n    Access[Cloudflare Access]\n    Dash[Dashboard Worker]\n  end\n  subgraph MCP[\"IM THE CEO MCP\"]\n    Core[MCP Worker]\n    Policy[Policy stack and charters]\n    Reports[Report review GM + WQC]\n    Comp[Compliance tools]\n    Mem[(Executive database)]\n  end\n  subgraph Agents[\"Department agents\"]\n    HR[HR agent]\n    Fin[Finance agent]\n    Ops[Operations agents]\n  end\n  Browser --> Access --> Dash --> Core\n  Core --> Policy\n  Core --> Reports\n  Core --> Comp\n  Core --> Mem\n  Agents --> Core\n  Core -->|human approval required| Dash`,
+    sequence: `sequenceDiagram\n  participant CEO as CEO\n  participant D as Dashboard\n  participant M as MCP\n  participant GM as General Manager\n  participant WQC as Work Quality Checker\n  CEO->>D: Open executive view\n  D->>M: Authenticated projection request\n  M-->>D: Approved reports and open items\n  Note over GM,WQC: Dual review same version and hash\n  GM->>M: Approve report\n  WQC->>M: Approve report\n  M-->>D: Report becomes CEO-visible`,
+    dataFlow: `flowchart TB\n  Agent[Department agent draft] --> Review[GM and WQC review]\n  Review -->|both approve same hash| Publish[MCP marks approved]\n  Review -->|mismatch or reject| Hold[Keep pending]\n  Publish --> Dash[CEO Command views]\n  Hold --> Dash`,
     notes: [
-      'Specialist agents stay scoped to department tasks.',
-      'Consequential actions require human confirmation.',
-      'Model credentials and tools remain server-side only.',
+      'Dashboard is presentation; MCP is authoritative.',
+      'Report publication requires dual GM and WQC approval of the same version hash.',
+      'Do not claim production readiness while Access or database readiness fails.',
     ],
   },
 
   'proctorava-learning-management-system': {
-    systemContext: `flowchart TB
-  subgraph Candidate["Candidate journey"]
-    Reg[Registration]
-    OTP[Email OTP]
-    IDV[Identity liveness]
-    Assess[Timed assessment]
-  end
-  subgraph Admin["Recruitment admin"]
-    Config[Assessment config]
-    Review[Session review]
-    Outcome[Outcome decision]
-  end
-  subgraph Platform["PROCTORAVA"]
-    Portal[Applicant portal]
-    AdminUI[Admin portal]
-    Fn[Workers functions]
-    DB[(D1 sessions and audit)]
-  end
-  Reg --> Portal --> OTP --> IDV --> Assess
-  Config --> AdminUI --> Review --> Outcome
-  Portal --> Fn --> DB
-  AdminUI --> Fn
-  Assess --> Fn`,
-    sequence: `sequenceDiagram
-  participant C as Candidate
-  participant P as Portal
-  participant F as Functions
-  participant A as Admin
-  C->>P: Register and profile
-  P->>F: Send email OTP
-  C->>P: Verify OTP
-  C->>P: Identity checks
-  C->>P: Start monitored assessment
-  P->>F: Session events
-  A->>F: Review signals
-  F-->>A: Outcome record`,
+    systemContext: `flowchart TB\n  subgraph Candidate[\"Candidate journey\"]\n    Reg[Registration]\n    OTP[Email OTP]\n    IDV[Identity liveness]\n    Assess[Timed assessment]\n  end\n  subgraph Admin[\"Recruitment admin\"]\n    Config[Assessment config]\n    Review[Session review]\n    Outcome[Outcome decision]\n  end\n  subgraph Platform[\"PROCTORAVA\"]\n    Portal[Applicant portal]\n    AdminUI[Admin portal]\n    Fn[Workers functions]\n    DB[(D1 sessions and audit)]\n  end\n  Reg --> Portal --> OTP --> IDV --> Assess\n  Config --> AdminUI --> Review --> Outcome\n  Portal --> Fn --> DB\n  AdminUI --> Fn\n  Assess --> Fn`,
     notes: [
       'Identity images and assessment answers stay restricted.',
       'Browser signals are review indicators not automatic proof.',
@@ -161,18 +38,7 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   },
 
   'knowledge-center-system': {
-    systemContext: `flowchart LR
-  Author[Content author] --> Repo[Markdown HTML chapters]
-  Repo --> Build[Static build]
-  Build --> Pages[Cloudflare Pages]
-  Learner[Learner employee] --> Pages
-  Pages --> Topics[Topic pages]
-  Topics --> Refs[Vendor references]`,
-    dataFlow: `flowchart TB
-  Nav[Topic navigation] --> Chapter[Chapter content]
-  Chapter --> Example[Code samples]
-  Chapter --> Diagram[Process diagrams]
-  Chapter --> Link[External official docs]`,
+    systemContext: `flowchart LR\n  Author[Content author] --> Repo[Markdown HTML chapters]\n  Repo --> Build[Static build]\n  Build --> Pages[Cloudflare Pages]\n  Learner[Learner employee] --> Pages\n  Pages --> Topics[Topic pages]\n  Topics --> Refs[Vendor references]`,
     notes: [
       'Chapters are independently linkable.',
       'Prefer dated version-aware guidance.',
@@ -181,69 +47,26 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   },
 
   'hr-information-system': {
-    systemContext: `flowchart TB
-  subgraph Lifecycle["Employee lifecycle"]
-    Plan[Plan]
-    Attract[Attract]
-    Select[Select]
-    Onboard[Onboard]
-    Employ[Employ]
-    Develop[Develop]
-    Offboard[Offboard]
-  end
-  subgraph Core["HRIS core"]
-    ESS[Employee self-service]
-    Admin[HR administration]
-    DB[(People records)]
-    Audit[Audit trail]
-  end
-  Plan --> Attract --> Select --> Onboard --> Employ --> Develop --> Offboard
-  ESS --> DB
-  Admin --> DB --> Audit`,
-    sequence: `sequenceDiagram
-  participant M as Manager
-  participant HR as HR admin
-  participant E as Employee
-  participant S as HRIS
-  M->>S: Create requisition
-  HR->>S: Publish and screen
-  HR->>S: Offer and checks
-  E->>S: Onboarding tasks
-  E->>S: Self-service leave
-  HR->>S: Performance and offboarding`,
+    systemContext: `flowchart TB\n  subgraph Client[\"Bolek HRIS SPA\"]\n    Landing[Marketing landing]\n    Login[Passkey GitHub CF Access OTP]\n    App[Directory leave travel payroll]\n  end\n  subgraph Origin[\"Node origin\"]\n    API[Express HR API]\n    Auth[Auth and sessions]\n    DB[(SQLite WAL)]\n    Mail[SMTP or SES mailer]\n  end\n  subgraph Edge[\"Cloudflare\"]\n    Pages[Pages + Functions proxy]\n  end\n  Landing --> Pages\n  Login --> Pages --> API\n  App --> Pages --> API\n  API --> Auth --> DB\n  API --> Mail`,
     notes: [
-      'Treat prototype modules as non-production until reviewed.',
-      'Separate employee and administrator authorization paths.',
-      'Coordinate payroll only through controlled interfaces.',
+      'Pages deploy success is not proof the origin API is healthy.',
+      'Passkeys, GitHub OAuth and Cloudflare Access are supported auth paths.',
+      'Keep real employee data out of public demos.',
     ],
   },
 
   'bolekpad-personal-workspace': {
-    systemContext: `flowchart LR
-  User[Knowledge worker] --> WS[BOLEKpad workspace]
-  WS --> Notes[Notes and docs]
-  WS --> Tasks[Tasks]
-  WS --> Cal[Calendar]
-  WS --> AI[Optional AI assist]
-  WS --> Store[(Workspace data)]
-  AI --> Policy[Org policy retention]`,
+    systemContext: `flowchart TB\n  U[Browser] --> Pages[Cloudflare Pages]\n  Pages --> UI[Workspace UI]\n  UI --> API[Pages Functions API]\n  API --> Auth[Allowlist sessions]\n  API --> DB[(D1 production or preview)]\n  API --> AI[Workers AI]\n  API --> SES[Amazon SES SMTP]\n  API --> Board[Projects columns tasks]\n  API --> CRM[Contacts]\n  API --> Cal[Calendar]`,
+    sequence: `sequenceDiagram\n  participant U as User\n  participant API as Pages Function\n  participant AI as Workers AI\n  participant DB as D1\n  U->>API: Ask assistant\n  API->>DB: Load workspace context\n  API->>AI: Prompt with context\n  AI-->>API: Answer and pending action\n  API-->>U: Confirm or cancel\n  U->>API: Confirm\n  API->>DB: Claim and apply mutation`,
     notes: [
-      'Configurable digital workplace pattern.',
-      'Pair with organizational identity and retention policy.',
-      'Keep AI features optional and reviewable.',
+      'Production: https://bolek-pad.pages.dev',
+      'AI mutations require explicit confirmation and ownership checks.',
+      'Preview D1 must stay separate from production.',
     ],
   },
 
   'online-printing-store': {
-    systemContext: `flowchart TB
-  Buyer[Customer] --> Catalog[Catalogue configuration]
-  Catalog --> Quote[Quotation]
-  Quote --> Pay[Checkout payment]
-  Pay --> Prod[Production scheduling]
-  Prod --> Ship[Fulfilment tracking]
-  Ship --> Support[After-sales support]
-  Catalog --> Admin[Store operations]
-  Admin --> Prod`,
+    systemContext: `flowchart TB\n  Buyer[Customer] --> Catalog[Catalogue configuration]\n  Catalog --> Quote[Quotation]\n  Quote --> Pay[Checkout payment]\n  Pay --> Prod[Production scheduling]\n  Prod --> Ship[Fulfilment tracking]\n  Ship --> Support[After-sales support]`,
     notes: [
       'Reference commerce architecture for print services.',
       'Verify payment and inventory integrations before production claims.',
@@ -251,25 +74,7 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   },
 
   'developers-playground-devai': {
-    systemContext: `flowchart LR
-  Dev[Developer] --> UI[DevAI workspace]
-  UI --> Chat[Coding assistant]
-  UI --> Files[Project resources]
-  UI --> Connectors[Connectors]
-  Chat --> Guard[Server-side model proxy]
-  Guard --> Models[Model provider]
-  UI --> Media[Media tools]`,
-    sequence: `sequenceDiagram
-  participant D as Developer
-  participant U as Workspace UI
-  participant P as Server proxy
-  participant M as Model API
-  D->>U: Ask coding task
-  U->>P: Authenticated request
-  P->>M: Model call with limits
-  M-->>P: Completion
-  P-->>U: Safe response
-  U-->>D: Suggested edit`,
+    systemContext: `flowchart LR\n  Dev[Developer] --> UI[DevAI workspace]\n  UI --> Chat[Coding assistant]\n  UI --> Files[Project resources]\n  Chat --> Guard[Server-side model proxy]\n  Guard --> Models[Model provider]`,
     notes: [
       'Privileged model calls stay on the server.',
       'Rate limits and auth protect shared playgrounds.',
