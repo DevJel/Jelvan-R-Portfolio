@@ -1,0 +1,13 @@
+flowchart TB
+  Employee[Employee / HR user] --> Web[React HRIS client]
+  HRAdmin[HR administrator] --> Web
+  Web --> Auth[Authentication and session]
+  Auth --> Proxy[Cloudflare Pages proxy]
+  Proxy --> API[Node / Express HR API]
+  API --> AuthZ[Server-side authorization]
+  AuthZ --> Domain[Directory / leave / travel / payroll]
+  Domain --> DB[(SQLite database)]
+  API --> Mailer[Transactional mailer]
+  Mailer --> SMTP[SMTP / AWS SES]
+  Web --> Public[Public landing and login]
+  Public --> Proxy
