@@ -152,7 +152,7 @@ The following entries are portfolio navigation cards embedded in the design. The
 
 | Folder | Portfolio entries |
 | --- | --- |
-| Projects | Master AI — Multi-Agent Workspace; Knowledge Center System; Internal Email System; HR Information System; BOLEKpad — Personal Workspace; Online Printing Store; Developers Playground — DevAI |
+| Projects | Master AI — Multi-Agent Workspace; Knowledge Center System; Internal Email System; HR Information System; BOLEKpad — Personal Workspace; Jels Kitchenwares; Developers Playground — DevAI |
 | Profile | Professional Profile; Professional Résumé; Professional Experience; Education & Development; Certifications |
 | Skills & Expertise | Strategic HR; Digital Strategy & Branding; AI & Automation; Cloud & Engineering; Process & Operations |
 | Developer Lab | Developer Toolkit; SVG Library; Technical Articles; GitHub Repositories; Project Guides |
