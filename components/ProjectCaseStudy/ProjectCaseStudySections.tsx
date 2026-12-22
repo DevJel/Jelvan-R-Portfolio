@@ -1,6 +1,7 @@
 import React from 'react';
 import dynamic from 'next/dynamic';
 import type { ProjectArchitecture } from '../ProjectRepositoryExplorer/projectArchitecture';
+import type { ProjectEngineeringCaseStudy } from './projectEngineeringCaseStudies';
 
 const MermaidDiagram = dynamic(
   () => import('../MermaidDiagram/MermaidDiagram'),
@@ -20,9 +21,10 @@ type Props = {
   project: ProjectLike;
   showcase: ShowcaseLike;
   architecture?: ProjectArchitecture;
+  engineeringCaseStudy: ProjectEngineeringCaseStudy;
 };
 
-const ProjectCaseStudySections = ({ project, showcase, architecture }: Props): JSX.Element => (
+const ProjectCaseStudySections = ({ project, showcase, architecture, engineeringCaseStudy }: Props): JSX.Element => (
   <>
     <section className="project-detail-section">
       <span className="project-detail-eyebrow">PURPOSE</span>
@@ -44,7 +46,7 @@ const ProjectCaseStudySections = ({ project, showcase, architecture }: Props): J
         <article className="project-detail-card">
           <span className="project-detail-number">01</span>
           <h3>Context</h3>
-          <p>{project.summary}</p>
+          <p>{engineeringCaseStudy.problem}</p>
         </article>
         <article className="project-detail-card">
           <span className="project-detail-number">02</span>
@@ -58,7 +60,27 @@ const ProjectCaseStudySections = ({ project, showcase, architecture }: Props): J
         <article className="project-detail-card">
           <span className="project-detail-number">03</span>
           <h3>Documentation posture</h3>
-          <p>{project.maturity}</p>
+          <p>{engineeringCaseStudy.outcome}</p>
+        </article>
+      </div>
+      <div className="project-detail-subsection">
+        <h3>Key engineering decisions</h3>
+        <ul className="project-detail-list">
+          {engineeringCaseStudy.engineeringDecisions.map((item) => <li key={item}>{item}</li>)}
+        </ul>
+      </div>
+      <div className="project-detail-feature-grid project-detail-feature-grid--two">
+        <article className="project-detail-card">
+          <h3>Security and reliability controls</h3>
+          <ul className="project-detail-list">
+            {engineeringCaseStudy.securityAndReliability.map((item) => <li key={item}>{item}</li>)}
+          </ul>
+        </article>
+        <article className="project-detail-card">
+          <h3>Validation and acceptance checks</h3>
+          <ul className="project-detail-list">
+            {engineeringCaseStudy.validation.map((item) => <li key={item}>{item}</li>)}
+          </ul>
         </article>
       </div>
     </section>
