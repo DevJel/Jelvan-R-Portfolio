@@ -10,6 +10,7 @@ import { projectShowcaseBySlug } from '../../components/ProjectRepositoryExplore
 import { projectArchitectureBySlug } from '../../components/ProjectRepositoryExplorer/projectArchitecture';
 import ProjectAgentCommand from '../../components/ProjectAgentCommand/ProjectAgentCommand';
 import ProjectCaseStudySections from '../../components/ProjectCaseStudy/ProjectCaseStudySections';
+import { projectEngineeringCaseStudies } from '../../components/ProjectCaseStudy/projectEngineeringCaseStudies';
 import { projects, type Project } from '../../components/ProjectRepositoryExplorer/projectCatalog';
 
 const commonPlatforms = [
@@ -23,6 +24,7 @@ const ProjectDetailPage: NextPage<{
 }> = ({ project, repositories }) => {
   const showcase = projectShowcaseBySlug[project.slug];
   const architecture = projectArchitectureBySlug[project.slug];
+  const engineeringCaseStudy = projectEngineeringCaseStudies[project.slug];
   const seo = {
     ...PAGES.projects,
     title: project.title + ' | Projects | Jelvan Ricolcol',
@@ -34,7 +36,7 @@ const ProjectDetailPage: NextPage<{
     <PortfolioLayout seo={seo}>
       <Navbar isLogoExpanded={true} />
       <main className="project-detail-shell" style={{ backgroundColor: showcase?.backgroundColor || '#ffffff' }}>
-        <Link href="/projects" className="project-detail-back">← Back to all projects</Link>
+        <Link href="/projects" className="project-detail-button project-detail-button--secondary">← Back to all projects</Link>
 
         <header className="project-detail-hero">
           <div className="project-detail-hero__content">
@@ -65,7 +67,7 @@ const ProjectDetailPage: NextPage<{
               <div className="project-detail-actions">
                 {project.links.map((link) => (
                   <a
-                    className="project-detail-action"
+                    className="project-detail-button project-detail-button--primary"
                     key={link.url}
                     href={link.url}
                     target="_blank"
@@ -79,7 +81,18 @@ const ProjectDetailPage: NextPage<{
           </div>
         </header>
 
-        <section className="project-detail-section">
+        <nav className="project-detail-toc" aria-label="Project detail sections">
+          <a href="#overview">Overview</a>
+          <a href="#purpose">Purpose</a>
+          <a href="#case-study">Engineering case study</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#features">Features</a>
+          <a href="#setup">Setup</a>
+          <a href="#delivery">Deployment</a>
+          <a href="#source">Repository</a>
+        </nav>
+
+        <section id="overview" className="project-detail-section">
           <span className="project-detail-eyebrow">OVERVIEW</span>
           <h2>Project overview</h2>
           <p className="project-detail-intro">{showcase?.description || project.summary}</p>
@@ -92,10 +105,11 @@ const ProjectDetailPage: NextPage<{
           project={project}
           showcase={showcase || { purpose: project.summary }}
           architecture={architecture}
+          engineeringCaseStudy={engineeringCaseStudy}
         />
 
         {showcase?.features && (
-          <section className="project-detail-section">
+          <section id="features" className="project-detail-section">
             <span className="project-detail-eyebrow">CAPABILITIES</span>
             <h2>Key features</h2>
             <div className="project-detail-feature-grid">
@@ -110,7 +124,7 @@ const ProjectDetailPage: NextPage<{
         )}
 
         {showcase?.advantages && (
-          <section className="project-detail-section">
+          <section id="advantages" className="project-detail-section">
             <span className="project-detail-eyebrow">VALUE</span>
             <h2>Advantages</h2>
             <div className="project-detail-feature-grid">
@@ -125,7 +139,7 @@ const ProjectDetailPage: NextPage<{
         )}
 
         {project.systems && (
-          <section className="project-detail-section">
+          <section id="modules" className="project-detail-section">
             <span className="project-detail-eyebrow">SOLUTION SCOPE</span>
             <h2>Related organizational systems and modules</h2>
             <div className="project-detail-system-grid">
@@ -139,7 +153,7 @@ const ProjectDetailPage: NextPage<{
           </section>
         )}
 
-        <section className="project-detail-section">
+        <section id="workspace-tools" className="project-detail-section">
           <ProjectAgentCommand
             projectTitle={project.title}
             repositoryUrl={repositories[0]?.repoUrl}
@@ -147,7 +161,7 @@ const ProjectDetailPage: NextPage<{
           />
         </section>
 
-        <section className="project-detail-section">
+        <section id="setup" className="project-detail-section">
           <span className="project-detail-eyebrow">DEVELOPMENT</span>
           <h2>Local installation and preparation</h2>
           <ol className="project-detail-list">
@@ -155,7 +169,7 @@ const ProjectDetailPage: NextPage<{
           </ol>
         </section>
 
-        <section className="project-detail-section">
+        <section id="delivery" className="project-detail-section">
           <span className="project-detail-eyebrow">DELIVERY</span>
           <h2>Deployment options</h2>
           <div className="project-detail-platform-grid">
@@ -170,7 +184,7 @@ const ProjectDetailPage: NextPage<{
           </div>
         </section>
 
-        <section className="project-detail-section">
+        <section id="practices" className="project-detail-section">
           <span className="project-detail-eyebrow">ENGINEERING PRACTICE</span>
           <h2>Best practices</h2>
           <ul className="project-detail-list">
@@ -178,7 +192,7 @@ const ProjectDetailPage: NextPage<{
           </ul>
         </section>
 
-        <section className="project-detail-section">
+        <section id="source" className="project-detail-section">
           <span className="project-detail-eyebrow">SOURCE FOLDERS</span>
           <h2>Repository guidance</h2>
           <div className="project-detail-feature-grid">
@@ -193,8 +207,8 @@ const ProjectDetailPage: NextPage<{
         </section>
 
         <footer className="project-detail-footer">
-          <Link href="/projects">← All selected projects</Link>
-          <Link href="/portfolio/contact">Discuss a project →</Link>
+          <Link href="/projects" className="project-detail-button project-detail-button--secondary">← All selected projects</Link>
+          <Link href="/portfolio/contact" className="project-detail-button project-detail-button--primary">Discuss a project →</Link>
         </footer>
       </main>
     </PortfolioLayout>
