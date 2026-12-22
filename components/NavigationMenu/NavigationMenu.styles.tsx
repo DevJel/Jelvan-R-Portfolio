@@ -173,11 +173,22 @@ export const NavLink = styled.a`
 `;
 
 export const RouterLinksList = styled.ul`
+  list-style: none;
+  padding: 0;
+  margin-left: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.35rem;
   margin-top: 0.25rem;
+
+  > li {
+    list-style: none;
+  }
+
+  > li::marker {
+    content: '';
+  }
 `;
 
 export const SocialMediaWrapper = styled.div`
