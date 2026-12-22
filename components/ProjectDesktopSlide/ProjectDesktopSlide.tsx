@@ -14,7 +14,8 @@ const projectRoutes: Array<{ match: string; slug: string }> = [
   { match: 'bolek hris', slug: 'hr-information-system' },
   { match: 'bolekpad', slug: 'bolekpad-personal-workspace' },
   { match: 'bolek pad', slug: 'bolekpad-personal-workspace' },
-  { match: 'printing', slug: 'online-printing-store' },
+  { match: 'jels kitchenwares', slug: 'jels-kitchenwares' },
+  { match: 'kitchenwares', slug: 'jels-kitchenwares' },
   { match: 'devai', slug: 'developers-playground-devai' },
 ];
 
