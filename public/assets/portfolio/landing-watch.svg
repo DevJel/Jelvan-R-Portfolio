@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" fill="none">
+  <!-- transparent canvas -->
+  <!-- band top -->
+  <rect x="145" y="18" width="110" height="70" rx="18" fill="#1a1a1a"/>
+  <rect x="155" y="28" width="90" height="50" rx="12" fill="#0d0d0d"/>
+  <!-- band bottom -->
+  <rect x="145" y="432" width="110" height="70" rx="18" fill="#1a1a1a"/>
+  <rect x="155" y="442" width="90" height="50" rx="12" fill="#0d0d0d"/>
+  <!-- case -->
+  <rect x="95" y="95" width="210" height="330" rx="52" fill="#111111"/>
+  <rect x="108" y="108" width="184" height="304" rx="42" fill="#000000"/>
+  <!-- screen -->
+  <rect x="118" y="118" width="164" height="284" rx="34" fill="#0a0a0a"/>
+  <!-- time -->
+  <text x="200" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#f5f5f5">14:37</text>
+  <!-- orange app tile -->
+  <rect x="155" y="200" width="90" height="90" rx="22" fill="#f48120"/>
+  <!-- briefcase icon -->
+  <rect x="178" y="230" width="44" height="32" rx="5" fill="#ffffff"/>
+  <rect x="190" y="222" width="20" height="12" rx="3" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <rect x="175" y="244" width="50" height="4" rx="2" fill="#f48120"/>
+  <!-- label -->
+  <circle cx="160" cy="320" r="4" fill="#f48120"/>
+  <text x="172" y="325" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#e8e8e8">My Works</text>
+  <!-- side button -->
+  <rect x="302" y="180" width="8" height="36" rx="3" fill="#2a2a2a"/>
+  <rect x="302" y="230" width="6" height="50" rx="2" fill="#2a2a2a"/>
+</svg>

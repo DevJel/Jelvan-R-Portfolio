@@ -2,32 +2,28 @@ import styled, { css } from 'styled-components';
 import { slideTop } from '../../design-system/reusableCss';
 
 export const Container = styled.div`
-  /* Keep the complete menu control inside a predictable, tappable area. */
-  width: 64px;
-  height: 64px;
-  min-width: 64px;
-  min-height: 64px;
-  background: transparent;
-  border: 0;
-  outline: 0;
   position: relative;
+  z-index: ${({ theme }) => theme.zIndex.navigation + 30};
   display: flex;
   align-items: center;
   justify-content: center;
-  isolation: isolate;
-  z-index: ${({ theme }) => theme.zIndex.navigation + 20};
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
   overflow: visible;
   pointer-events: auto;
+  isolation: isolate;
 
   .hamburger {
     position: relative;
     display: block;
-    width: 32px;
+    width: 28px;
     height: 3px;
     border-radius: 3px;
     background: ${({ theme }) => theme.portfolio.text.dark};
     transition: background 0.2s ease, transform 0.2s ease;
-    box-shadow: 0 2px 5px rgba(244, 129, 32, 0.15);
+    pointer-events: none;
   }
 
   .hamburger:before,
@@ -35,16 +31,16 @@ export const Container = styled.div`
     position: absolute;
     right: 0;
     content: '';
-    width: 32px;
+    width: 28px;
     height: 3px;
     border-radius: 3px;
     background: ${({ theme }) => theme.portfolio.primaryColor.light};
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
     transition: top 0.2s ease, transform 0.2s ease;
+    pointer-events: none;
   }
 
-  .hamburger:before { top: -9px; }
-  .hamburger:after { top: 9px; }
+  .hamburger:before { top: -8px; }
+  .hamburger:after { top: 8px; }
 
   .icon-one.active-one .hamburger-one {
     background: transparent;
@@ -67,26 +63,34 @@ export const ToggleButton = styled.button`
   -webkit-appearance: none;
   box-sizing: border-box;
   border: 0;
-  padding: 0;
   margin: 0;
-  background: transparent;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   outline-offset: 3px;
   cursor: pointer;
   position: relative;
-  z-index: ${({ theme }) => theme.zIndex.navigation + 24};
-  display: flex;
+  z-index: ${({ theme }) => theme.zIndex.navigation + 40};
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 64px;
-  height: 64px;
-  min-width: 64px;
-  min-height: 64px;
-  flex: 0 0 64px;
-  border-radius: 12px;
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  flex: 0 0 56px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   user-select: none;
-  pointer-events: auto;
+  pointer-events: auto !important;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.92);
+  }
 
   &:focus-visible {
     outline: 2px solid ${({ theme }) => theme.portfolio.primaryColor.light};
@@ -94,19 +98,11 @@ export const ToggleButton = styled.button`
   }
 
   &:active {
-    background: rgba(128, 128, 128, 0.08);
+    transform: scale(0.97);
   }
 `;
 
 interface Props { isOpen: boolean; }
-
-const slideOutAnimation = css`
-  animation: out 0.3s ease-in both;
-  @keyframes out {
-    0% { transform: scale(1); transform-origin: 100% 0%; opacity: 1; }
-    100% { transform: scale(0); transform-origin: 100% 0%; opacity: 0; }
-  }
-`;
 
 const isOpenStyle = css`
   visibility: visible;
@@ -122,25 +118,25 @@ const isClosedStyle = css`
 `;
 
 export const Menu = styled.nav<Props>`
-  z-index: ${({ theme }) => theme.zIndex.navigation + 1};
+  z-index: ${({ theme }) => theme.zIndex.navigation + 35};
   position: absolute;
-  top: -1rem;
-  right: -1rem;
+  top: calc(100% + 0.5rem);
+  right: 0;
   ${({ isOpen }) => (isOpen ? isOpenStyle : isClosedStyle)}
   display: flex;
   flex-direction: column;
   width: min(350px, calc(100vw - 2rem));
   min-width: 0;
-  max-height: calc(100dvh - 2rem);
+  max-height: calc(100dvh - 5rem);
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 4.5rem 2rem 2rem;
-  background-image: ${({ theme }) => theme.gradients.lightGrayGradient};
-  box-shadow: 0 10px 30px rgba(244, 129, 32, 0.15);
-  border: 1px solid rgba(244, 129, 32, 0.2);
-  border-radius: 0.75rem;
+  padding: 1.5rem 1.5rem 1.5rem;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
   transform-origin: 100% 0%;
-  animation: ${({ isOpen }) => isOpen ? 'scale-in-tr 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both' : 'none'};
+  animation: ${({ isOpen }) => isOpen ? 'scale-in-tr 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94) both' : 'none'};
 
   @keyframes scale-in-tr {
     0% { transform: scale(0.96); opacity: 0; }
@@ -149,14 +145,13 @@ export const Menu = styled.nav<Props>`
 
   .router-list,
   .social-media {
-    animation: ${slideTop} 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-    animation-delay: 0.15s;
+    animation: ${slideTop} 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+    animation-delay: 0.08s;
   }
 
   @media ${({ theme }) => theme.media.phone} {
-    width: min(350px, calc(100vw - 1.5rem));
-    right: -0.5rem;
-    padding: 4.5rem 1.5rem 1.5rem;
+    width: min(320px, calc(100vw - 1.25rem));
+    right: -0.25rem;
   }
 `;
 
@@ -164,13 +159,15 @@ export const NavLink = styled.a`
   display: inline-flex;
   position: relative;
   z-index: 1;
-  font-size: 1.25rem;
+  min-height: 44px;
+  align-items: center;
+  font-size: 1.15rem;
   color: ${({ theme }) => theme.portfolio.text.dark};
   cursor: pointer;
   pointer-events: auto;
 
   &:hover {
-    transition: color 0.3s ease;
+    transition: color 0.2s ease;
     color: ${({ theme }) => theme.portfolio.primaryColor.light};
   }
 `;
@@ -179,18 +176,18 @@ export const RouterLinksList = styled.ul`
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.25rem;
-  margin-top: 1rem;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
 `;
 
 export const SocialMediaWrapper = styled.div`
   display: flex;
   justify-content: flex-end;
-  margin-top: 1rem;
+  margin-top: 1.25rem;
 
   h4 {
     writing-mode: vertical-rl;
-    font-size: 2.5rem;
+    font-size: 1.75rem;
     color: ${({ theme }) => theme.portfolio.primaryColor.light};
   }
 `;
@@ -209,8 +206,8 @@ export const MenuFooter = styled.div`
   width: 100%;
   align-items: flex-end;
   justify-content: flex-end;
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid rgba(244, 129, 32, 0.2);
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
   pointer-events: auto;
 `;
