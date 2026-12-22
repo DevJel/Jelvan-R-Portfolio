@@ -139,13 +139,13 @@ const HighlightedProjects = ({ withNavbar = true }: Props): JSX.Element => {
         >
           {highlightedProjects.map((project, index) => (
             <Styled.ProjectCard key={project.projectTitle} data-project-card>
-              <Styled.ImageWrapper>
+              <Styled.ImageWrapper style={{ backgroundColor: project.slideBgColor }}>
                 {project.projectArt ?? (
                   <Image
                     src={project.projectImg}
                     alt={`${project.projectTitle} project preview`}
                     layout="fill"
-                    objectFit="cover"
+                    objectFit="contain"
                     quality={95}
                     sizes="(max-width: 700px) 88vw, (max-width: 1100px) 70vw, 58vw"
                     priority={index === 0}
