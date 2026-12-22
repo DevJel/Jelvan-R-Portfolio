@@ -155,24 +155,24 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
       'Responsive desktop, tablet and mobile layouts'
     ]
   },
-  'online-printing-store': {
-    cover: '/assets/portfolio/projects/06-printing-store-dashboard.webp',
+  'jels-kitchenwares': {
+    cover: '/assets/portfolio/projects/06-printing-store-dashboard.svg',
     backgroundColor: '#ffffff',
-    description: 'A digital commerce and service-ordering system that can support organizations offering physical products or print services, from catalogue discovery and configuration to quotation, payment, production, delivery and after-sales support.',
-    purpose: 'Digitize customer-facing order journeys and connect sales, inventory, production, finance and delivery operations through traceable order records.',
-    languages: ['Not verified — source repository not linked'],
+    description: 'A responsive kitchenware storefront showcasing glass cookware with clear product information, visual merchandising and a mobile-friendly shopping experience.',
+    purpose: 'Make kitchenware products easy to discover and compare while connecting the portfolio showcase to the live storefront.',
+    languages: ['Responsive storefront', 'E-commerce', 'Product presentation'],
     features: [
-      'Print product catalogue concept',
-      'Product and finish selection flow',
-      'Artwork or design submission concept',
-      'Order details and quantity capture',
-      'Request confirmation and order-status concept'
+      'Glass cookware product catalogue',
+      'Product discovery and information',
+      'Visual product merchandising',
+      'Responsive desktop and mobile browsing',
+      'Direct link to the live storefront'
     ],
     advantages: [
-      'Makes product options easier to compare',
-      'Reduces incomplete order enquiries',
-      'Creates a clearer customer request journey',
-      'Can be extended with payment and order tracking integrations'
+      'Makes cookware products easier to discover',
+      'Keeps product information clear and accessible',
+      'Supports a consistent shopping experience',
+      'Connects visitors to the live Jels Kitchenwares storefront'
     ]
   },
   'developers-playground-devai': {
