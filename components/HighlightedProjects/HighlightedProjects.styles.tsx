@@ -132,6 +132,12 @@ const watchAnimation = css`
 
 export const FloatingImgContainer = styled.figure<FloatingImgContainerProps>`
   position: relative;
+  background: transparent;
+
+  img {
+    background: transparent;
+  }
+
   ${({ variant }) => variant === 'laptop' && laptopAnimation};
   ${({ variant }) => variant === 'phone' && phoneAnimation};
   ${({ variant }) => variant === 'watch' && watchAnimation};
