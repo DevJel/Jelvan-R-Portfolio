@@ -10,8 +10,8 @@ export type ProjectShowcaseMeta = {
 
 export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   'leadmaster-email-campaign-platform': {
-    cover: '/assets/portfolio/projects/internal-email-system-leadmaster-desktop.svg',
-    backgroundColor: '#ffffff',
+    cover: '/assets/Meta_AI_01_LeadMASTER_GrayBlack_Transparent_6K_v2_20261222_185819.webp',
+    backgroundColor: '#ECEDEF',
     description: 'An integrated internal email and campaign operations system for announcements, recruitment and service correspondence, contact management, HTML email composition, validated bulk recipients, paced AWS SES SMTP delivery and recipient-level delivery tracking.',
     purpose: 'Bring internal communications and controlled email campaigns into one workspace, with validated recipients, reviewed content, paced SMTP dispatch and traceable delivery outcomes.',
     languages: ['JavaScript (ES modules)', 'SQL', 'HTML', 'CSS', 'JSON', 'Markdown'],
@@ -36,8 +36,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   },
 
   'master-ai-multi-agent-workspace': {
-    cover: '/assets/multi_ai_agent_laptop_view.png',
-    backgroundColor: '#fff7f0',
+    cover: '/assets/Meta_AI_02_CEO_Command_NavyGold_Transparent_6K_20261222_185640.webp',
+    backgroundColor: '#111827',
     description: 'CEO Command pairs a private executive dashboard with IM THE CEO MCP — multi-agent department governance, dual report review, compliance tooling, email-review workflows and CEO-private memory. Agents draft and route work; humans approve consequential actions.',
     purpose: 'Provide a governed executive surface for verified organization data, department agent outputs, approvals, compliance items and email review cases, with the MCP as the authoritative boundary.',
     languages: ['TypeScript', 'JavaScript', 'SQL', 'YAML', 'Markdown', 'JSON'],
@@ -60,8 +60,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'proctorava-learning-management-system': {
-    cover: '/assets/portfolio/projects/desktopview-proctorava.png',
-    backgroundColor: '#ffffff',
+    cover: '/assets/Meta_AI_03_PROCTORAVA_TealEmerald_Transparent_6K_20261222_185636.webp',
+    backgroundColor: '#E7F4F0',
     description: 'PROCTORAVA is a learning and assessment management platform focused on secure candidate and learner assessment journeys, combining registration, profile completion, identity verification, assessment delivery and proctoring workflows.',
     purpose: 'Provide a consistent, auditable assessment journey from registration and identity checks through assessment completion and authorized review, while protecting candidate privacy and restricting sensitive verification data.',
     languages: ['TypeScript', 'JavaScript', 'HTML', 'CSS', 'SQL', 'JSON'],
@@ -85,8 +85,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'knowledge-center-system': {
-    cover: '/assets/portfolio/projects/02-knowledge-center-dashboard.webp',
-    backgroundColor: '#ffffff',
+    cover: '/assets/Meta_AI_04_KnowledgeCenter_AmberCream_Transparent_6K_20261222_185631.webp',
+    backgroundColor: '#FFF3D9',
     description: 'An organizational knowledge and learning platform for policies, SOPs, process maps, role-based learning paths, technical references, onboarding materials and operational playbooks.',
     purpose: 'Give employees and managers one trusted place to find current policies, procedures, training and operational knowledge, reducing repeated questions and inconsistent practices.',
     languages: ['HTML', 'CSS', 'JavaScript', 'Python', 'Markdown', 'JSON'],
@@ -107,8 +107,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   },
 
   'hr-information-system': {
-    cover: '/assets/portfolio/projects/04-hris-dashboard.webp',
-    backgroundColor: '#ffffff',
+    cover: '/assets/Meta_AI_05_BolekHRIS_BlueCyan_Transparent_6K_20261222_185627.webp',
+    backgroundColor: '#EAF5FF',
     description: 'Bolek HRIS is a production-oriented Human Resource Information System with SQLite persistence, WebAuthn passkeys, GitHub and Cloudflare Access authentication, employee directory bulk workflows, leave and travel, payroll calculations, attendance snapshots and SMTP / AWS SES transactional email.',
     purpose: 'Give people operations one governed system for directory, leave, travel, payroll snapshots and authenticated HR workflows with real persistence when the origin is configured.',
     languages: ['TypeScript', 'TSX / React', 'JavaScript', 'SQL', 'HTML', 'CSS'],
@@ -132,8 +132,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'bolekpad-personal-workspace': {
-    cover: '/assets/portfolio/projects/05-bolekpad-dashboard.webp',
-    backgroundColor: '#fff7f0',
+    cover: '/assets/Meta_AI_06_BolekPad_OrangeCoral_Transparent_6K_20261222_185624.webp',
+    backgroundColor: '#FFF0E9',
     description: 'BolekPad is a multi-user project workspace with Kanban boards, list view, task collaboration, CRM contacts, calendar events, account preferences and a private AI assistant on Cloudflare Pages Functions, D1, Workers AI and Amazon SES SMTP.',
     purpose: 'Give teams one responsive workspace for projects, tasks, contacts and calendar work, with explicit confirmation on destructive and AI-proposed changes.',
     languages: ['JavaScript', 'HTML', 'CSS', 'SQL', 'JSON'],
@@ -156,8 +156,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'jels-kitchenwares': {
-    cover: '/assets/portfolio/projects/06-printing-store-dashboard.svg',
-    backgroundColor: '#ffffff',
+    cover: '/assets/Meta_AI_07_JelsKitchenwares_SageCream_Transparent_6K_20261222_185619.webp',
+    backgroundColor: '#F0F3E8',
     description: 'A responsive kitchenware storefront showcasing glass cookware with clear product information, visual merchandising and a mobile-friendly shopping experience.',
     purpose: 'Make kitchenware products easy to discover and compare while connecting the portfolio showcase to the live storefront.',
     languages: ['Responsive storefront', 'E-commerce', 'Product presentation'],
@@ -176,8 +176,8 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'developers-playground-devai': {
-    cover: '/assets/portfolio/projects/07-devai-dashboard.webp',
-    backgroundColor: '#fff7f0',
+    cover: '/assets/Meta_AI_08_DevAI_VioletPurple_Transparent_6K_20261222_185612.webp',
+    backgroundColor: '#F1ECFF',
     description: 'An AI-assisted developer workspace designed to combine conversational coding support, project resources, connectors, media handling and development workflow tools in one browser-based environment.',
     purpose: 'Help technology teams standardize development workflows, improve delivery visibility and safely adopt AI-assisted engineering with approval gates, access controls and usage monitoring.',
     languages: ['JavaScript', 'TypeScript', 'HTML', 'CSS', 'SQL', 'Markdown', 'Shell'],
