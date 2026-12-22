@@ -26,7 +26,7 @@ type Props = {
 
 const ProjectCaseStudySections = ({ project, showcase, architecture, engineeringCaseStudy }: Props): JSX.Element => (
   <>
-    <section className="project-detail-section">
+    <section id="purpose" className="project-detail-section">
       <span className="project-detail-eyebrow">PURPOSE</span>
       <h2>Why this project exists</h2>
       <div className="project-detail-card">
@@ -34,9 +34,9 @@ const ProjectCaseStudySections = ({ project, showcase, architecture, engineering
       </div>
     </section>
 
-    <section className="project-detail-section">
-      <span className="project-detail-eyebrow">CASE STUDY</span>
-      <h2>Problem, approach and outcome</h2>
+    <section id="case-study" className="project-detail-section">
+      <span className="project-detail-eyebrow">ENGINEERING CASE STUDY</span>
+      <h2>Problem, design approach and outcome</h2>
       <p className="project-detail-intro">
         This page is a documentation-style case study: context, system logic, implementation
         guidance and operating constraints. It is written for engineers, operators and
@@ -51,11 +51,7 @@ const ProjectCaseStudySections = ({ project, showcase, architecture, engineering
         <article className="project-detail-card">
           <span className="project-detail-number">02</span>
           <h3>Approach</h3>
-          <p>
-            Build around explicit modules, reviewed configuration and platform-native services
-            rather than a single opaque monolith. Keep secrets, private records and production
-            endpoints out of the public portfolio surface.
-          </p>
+          <p>{engineeringCaseStudy.designApproach}</p>
         </article>
         <article className="project-detail-card">
           <span className="project-detail-number">03</span>
@@ -86,7 +82,7 @@ const ProjectCaseStudySections = ({ project, showcase, architecture, engineering
     </section>
 
     {architecture ? (
-      <section className="project-detail-section">
+      <section id="architecture" className="project-detail-section">
         <span className="project-detail-eyebrow">SYSTEM LOGIC</span>
         <h2>Architecture and application flow</h2>
         <p className="project-detail-intro">
