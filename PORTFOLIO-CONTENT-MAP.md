@@ -50,7 +50,7 @@ All URLs below use the public portfolio origin, `https://portfolio.jelvan.pro`, 
 | --- | --- | --- |
 | Professional Profile | `/portfolio/about` | Strategic HR professional, full-stack software developer and AI/digital transformation practitioner. |
 | Professional Résumé | `/portfolio/resume` | Professional summary, key highlights, experience, education and certifications. |
-| Professional Experience | `/portfolio/resume` | Freelance web development and AI consulting, AI engineering and full-stack development at Operava, Meta Developer platform support at Concentrix Malaysia, shared-services HR at Teleperformance USA, and customer experience at Alorica. |
+| Professional Experience | `/portfolio/resume` | Freelance web development and AI consulting, AI engineering and full-stack development, Meta Developer platform support at Concentrix Malaysia, shared-services HR at Teleperformance USA, and customer experience at Alorica. |
 | Education & Development | `/portfolio/resume` | Master in Artificial Intelligence (Business and HR/Talent Management specializations), MBA studies, BS Information Systems, BBA in Human Resources Development, and IBM Full Stack Software Developer Professional Certificate. |
 | Certifications | `/portfolio/resume` | Software development, AI, HR, recruiting, Lean Six Sigma, leadership and customer service credentials. |
 
