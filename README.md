@@ -75,7 +75,7 @@ The eight projects below are the same entries used by the Standard View project 
 | **Internal Email System** | Internal announcements, recruitment correspondence, employee lifecycle notifications, customer communications and controlled outreach. | Private application showcase; provider configuration and sending credentials are not published. [Project guide](https://portfolio.jelvan.pro/projects/leadmaster-email-campaign-platform) |
 | **HR Information System** | End-to-end employee lifecycle: workforce planning, recruitment, assessment, pre-employment, onboarding, records, time, leave, performance, learning, employee relations and offboarding. | Public prototype repository; not approved for real employee or payroll records without production security and compliance review. [GitHub](https://github.com/DevJel/jelhr-system) · [Project guide](https://portfolio.jelvan.pro/projects/hr-information-system) |
 | **BOLEKpad — Personal Workspace** | Notes, documents, attachments, team knowledge, task coordination, calendars and AI-assisted productivity. | Private application showcase; private source and account data are not published. [Project guide](https://portfolio.jelvan.pro/projects/bolekpad-personal-workspace) |
-| **Jels Kitchenwares** | Responsive kitchenware storefront showcasing glass cookware, product information and a mobile-friendly shopping experience. | Concept guide; source repository and production stack have not been verified. [Project guide](https://portfolio.jelvan.pro/projects/jels-kitchenwares) |
+| **Jels Kitchenwares** | Responsive kitchenware storefront showcasing glass cookware, product information and a mobile-friendly shopping experience. | Live storefront: [Jels Kitchenwares](https://jels-kitchenwares.pages.dev/). [Project guide](https://portfolio.jelvan.pro/projects/jels-kitchenwares) |
 | **Developers Playground — DevAI** | AI-assisted coding support, project resources, connectors, media handling and development workflow tools. | Development showcase; live integrations and feature availability require independent verification. [Project guide](https://portfolio.jelvan.pro/projects/developers-playground-devai) |
 
 ### 2.1 Organizational digital transformation approach
@@ -90,7 +90,7 @@ The project collection demonstrates connected organizational capabilities rather
 
 ### 2.2 Project implementation guides
 
-Every featured project has a static guide under `/projects/[slug]`. Each guide describes project scope, maturity, architecture opportunities, local setup, deployment pathways and engineering/security practices. Project guides do not embed a source-folder browser or private application code. The Online Printing Store is explicitly marked as a concept until its source and stack are verified.
+Every featured project has a static guide under `/projects/[slug]`. Each guide describes project scope, maturity, architecture opportunities, local setup, deployment pathways and engineering/security practices. Project guides do not embed a source-folder browser or private application code. Jels Kitchenwares is linked to its live storefront; the portfolio project guide describes the presentation and browsing experience.
 
 ---
 
@@ -303,7 +303,7 @@ The project uses Next.js Pages Router conventions. Page components are located i
 | `/tools` | Browser-based developer tools |
 | `/svg-library` | SVG resource library |
 
-Project guide routes are generated at build time with `getStaticPaths` and `getStaticProps`; the supported slugs are `leadmaster-email-campaign-platform`, `master-ai-multi-agent-workspace`, `proctorava-learning-management-system`, `knowledge-center-system`, `hr-information-system`, `bolekpad-personal-workspace`, `online-printing-store` and `developers-playground-devai`. Keep the project-card links and the static route list in sync when adding or renaming a project.
+Project guide routes are generated at build time with `getStaticPaths` and `getStaticProps`; the supported slugs are `leadmaster-email-campaign-platform`, `master-ai-multi-agent-workspace`, `proctorava-learning-management-system`, `knowledge-center-system`, `hr-information-system`, `bolekpad-personal-workspace`, `jels-kitchenwares` and `developers-playground-devai`. Keep the project-card links and the static route list in sync when adding or renaming a project.
 
 The static export is configured in `next.config.mjs`. Next.js generates HTML and assets into `out/`; Cloudflare Pages serves that output.
 
