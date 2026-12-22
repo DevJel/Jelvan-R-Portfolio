@@ -21,7 +21,7 @@ The seven featured project previews share one visual system. They are individual
 | Internal Email System | Campaign and deliverability operations | Teal |
 | HR Information System | People operations and employee lifecycle | Green |
 | BOLEKpad | Personal/team productivity workspace | Orange |
-| Online Printing Store | Orders, artwork and production | Rose |
+| Jels Kitchenwares | Glass cookware storefront and product discovery | Rose |
 | Developers Playground / DevAI | Developer command center and build activity | Emerald |
 
 ## Asset mapping
