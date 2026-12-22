@@ -61,7 +61,7 @@ const masterFiles: Record<string, string> = {
     'prepared as a draft and returned for a person to review before an external action.'
   ].join('\n'),
   'docs/diagrams/overview.mmd': [
-    'flowchart TD',
+    'flowchart LR',
     '  A[User request] --> B[Access and policy checks]',
     '  B --> C[Coordinator]',
     '  C --> D[Specialist assistant]',
@@ -123,7 +123,7 @@ const emailFiles: Record<string, string> = {
     'Demo mode uses a mock adapter and synthetic contacts.'
   ].join('\n'),
   'outreach/docs/diagrams/delivery-flow.mmd': [
-    'flowchart TD',
+    'flowchart LR',
     '  A[Draft message] --> B[Validate audience]',
     '  B --> C[Check consent and suppression]',
     '  C --> D[Review and approve]',
@@ -242,7 +242,7 @@ const devaiFiles: Record<string, string> = {
     'deployment and external actions require an authorized approval.'
   ].join('\n'),
   'docs/diagrams/approval-flow.mmd': [
-    'flowchart TD',
+    'flowchart LR',
     '  A[Developer request] --> B[Authenticate and authorize]',
     '  B --> C[Select approved tool]',
     '  C --> D[Run in isolated context]',
@@ -306,31 +306,31 @@ const jelsKitchenwaresFiles: Record<string, string> = {
     'Administrative tools manage catalogue data, pricing, production stages and customer support.'
   ].join('\n'),
   'docs/diagrams/order-lifecycle.mmd': [
-    'flowchart TD',
-    '  A[Product catalogue] --> B[Configure print options]',
-    '  B --> C[Upload artwork]',
-    '  C --> D[Proof and quotation]',
-    '  D --> E[Checkout and payment]',
-    '  E --> F[Production queue]',
-    '  F --> G[Quality check]',
-    '  G --> H[Dispatch and tracking]'
+    'flowchart LR',
+    '  A[Shopper] --> B[Jels Kitchenwares storefront]',
+    '  B --> C[Glass cookware catalogue]',
+    '  C --> D[Product information]',
+    '  D --> E[Responsive browsing]',
+    '  E --> F[Continue to live storefront]',
+    ''
+    ''
   ].join('\n'),
   'services/storefront/product-browsing.md': [
     '# Product browsing',
     '',
-    'draft → awaiting-artwork → proof-review → awaiting-payment → queued → in-production →',
-    'quality-check → dispatched → completed',
+    'discover → review product details → compare options → continue to live storefront',
+    ''
     '',
-    'Every transition should be validated server-side and recorded with an audit event.'
+    'Keep product details, pricing and availability consistent with the live storefront.'
   ].join('\n'),
   'services/storefront/product-content.md': [
     '# Product content consistency',
     '',
-    '- Allow only documented file types and enforce size limits.',
-    '- Validate file signatures instead of trusting browser MIME values.',
-    '- Store uploads privately and use short-lived access links.',
-    '- Keep proof versions separate from customer originals.',
-    '- Require an authorized review before production.'
+    '- Keep product names and descriptions consistent with the live storefront.',
+    '- Verify current pricing and availability on the storefront.',
+    '- Use accurate product imagery and accessible alt text.',
+    '- Keep the portfolio showcase linked to the canonical storefront.',
+    ''
   ].join('\n'),
   'database/example-schema.sql': [
     '-- Concept schema only; not a production migration.',
