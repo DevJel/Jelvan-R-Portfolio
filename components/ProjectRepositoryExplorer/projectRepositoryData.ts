@@ -4664,15 +4664,15 @@ const repositoriesByProject: Record<string, ProjectRepository[]> = {
       privateTreeSnapshots['Dev-Jel-Works/Bolekpad']
     )
   ],
-  'online-printing-store': [
+  'jels-kitchenwares': [
     {
       id: 'printing-blueprint',
       label: 'Reference blueprint',
       branch: 'reference',
       visibility: 'concept',
-      note: 'Blueprint explorer only. No verified GitHub source repository is linked to this project yet. These are proposed example folders and reference files, not existing implementation files.',
-      treeLabel: 'Concept architecture',
-      treeSource: 'blueprint',
+      note: 'Storefront showcase notes for Jels Kitchenwares. This portfolio guide is not the source repository of the deployed storefront.',
+      treeLabel: 'Storefront overview',
+      treeSource: 'showcase',
       tree: makeTree([
         ...Object.keys(jelsKitchenwaresFiles),
         'apps/storefront/README.md',
