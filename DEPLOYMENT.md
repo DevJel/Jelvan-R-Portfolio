@@ -127,7 +127,7 @@ These commands deploy only the mail relay and contact API Worker. They do not pu
 
 The Projects page has an **All repositories** section. It loads the live list from the same contact Worker at `portfolio.jelvan.pro/api/repos*`, and falls back to a built-in snapshot (`components/AllRepositories/allRepositoriesFallback.ts`) if the endpoint is unavailable.
 
-- Accounts included: `DevJel`, `Dev-Jel-Works`, `Operava-Global`. Archived repositories are left out.
+- Accounts included: `DevJel` and `Dev-Jel-Works`. Operava business repositories and any repository metadata containing the Operava name are excluded. Archived repositories are left out.
 - Public repositories return name, description, GitHub link, language, stars and last update.
 - Private repositories return **name and description only**: no link, code, language or dates.
 - Responses are cached at the edge for one hour.
@@ -139,7 +139,7 @@ npx wrangler secret put GITHUB_TOKEN
 npm run deploy
 ```
 
-Use a fine-grained token with **Metadata: read-only** access to all repositories of the three accounts and nothing else. Without the secret, the Worker lists public repositories only and the page adds the private names from the built-in snapshot.
+Use a fine-grained token with **Metadata: read-only** access to repositories in the two portfolio development accounts and nothing else. Without the secret, the Worker lists public repositories only and the page adds the private names from the built-in snapshot.
 
 ## Post-deployment smoke test
 
