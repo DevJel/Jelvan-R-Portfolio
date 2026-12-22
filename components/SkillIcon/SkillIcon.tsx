@@ -8,7 +8,7 @@ export interface Props {
   iconSize: { height: number; width: number };
 }
 
-/** Official learning references for technology logos shown in the About skills cards. */
+/** Official documentation destinations for technology logos shown in About. */
 const SKILL_REFERENCES: Record<string, string> = {
   JavaScript: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
   TypeScript: 'https://www.typescriptlang.org/docs/',
@@ -30,7 +30,7 @@ const SKILL_REFERENCES: Record<string, string> = {
   Cloudflare: 'https://developers.cloudflare.com/',
 };
 
-/** A logo links to official platform documentation whenever a reference is available. */
+/** Keep the language label clean; the logo links to official documentation when available. */
 const Component = ({ iconSrc, text, iconSize }: Props): JSX.Element => {
   const [isHovering, setIsHovering] = useState(false);
   const referenceUrl = SKILL_REFERENCES[text];
@@ -76,7 +76,7 @@ const Component = ({ iconSrc, text, iconSize }: Props): JSX.Element => {
               rel="noopener noreferrer"
               aria-label={`Learn how ${text} works (official documentation)`}
             >
-              {text} · Official docs ↗
+              {text}
             </Styled.ReferenceTextLink>
           ) : (
             text
