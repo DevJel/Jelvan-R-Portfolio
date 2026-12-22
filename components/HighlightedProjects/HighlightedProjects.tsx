@@ -100,16 +100,14 @@ const HighlightedProjects = ({ withNavbar = true }: Props): JSX.Element => {
             className={'watch-wrapper'}
           >
             <Styled.FloatingImgContainer variant={'watch'}>
-              <Image
-                src={'/assets/portfolio/landing-watch.png?v=20261222-alpha-ui-2'}
-                layout={'fixed'}
-                quality={95}
-                height={200}
+              {/* Native img keeps true alpha for the transparent watch SVG. */}
+              <img
+                src={'/assets/portfolio/landing-watch.svg?v=20261222-transparent-3'}
                 width={200}
-                objectFit={'contain'}
+                height={200}
                 alt={'Smartwatch showing a portfolio project'}
-                priority
                 className={'watch'}
+                style={{ width: 200, height: 200, objectFit: 'contain', background: 'transparent' }}
               />
             </Styled.FloatingImgContainer>
           </Styled.ImageContainer>

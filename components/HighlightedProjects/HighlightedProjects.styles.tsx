@@ -113,9 +113,9 @@ export const ImageContainer = styled.div<ImgContainerProps>`
 
   .watch {
     transform: rotate(-2deg) skew(2deg) scale(0.9);
-    /* Force the watch preview to visually lose its white matte on the white hero. */
-    background: transparent;
-    mix-blend-mode: multiply;
+    background: transparent !important;
+    mix-blend-mode: normal;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.18));
   }
 `;
 
@@ -211,7 +211,7 @@ export const GalleryControls = styled.div`
 
   button:hover {
     border-color: #171717;
-    background: #171717;
+    background: #333333;
     color: #ffffff;
   }
 
