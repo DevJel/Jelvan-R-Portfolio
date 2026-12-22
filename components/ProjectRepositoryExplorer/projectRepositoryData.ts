@@ -290,19 +290,19 @@ const devaiFiles: Record<string, string> = {
   ].join('\n')
 };
 
-const printingFiles: Record<string, string> = {
+const jelsKitchenwaresFiles: Record<string, string> = {
   'README.md': [
-    '# Online Printing Store — reference blueprint',
+    '# Jels Kitchenwares — storefront showcase',
     '',
-    'No verified source repository is currently linked to this portfolio project.',
-    'This explorer is a proposed reference structure for a print-commerce journey, not a claim',
-    'that these files or modules already exist in a deployed application.'
+    'Live storefront: https://jels-kitchenwares.pages.dev/',
+    'This portfolio entry documents the Jels Kitchenwares storefront and product browsing experience; it does not claim',
+    'that the portfolio's reference notes are the source code of the deployed storefront.'
   ].join('\n'),
   'docs/architecture.md': [
-    '# Reference architecture',
+    '# Storefront overview',
     '',
-    'A customer configures a product, submits artwork, receives a proof or quotation, checks out',
-    'through a hosted payment provider and follows an order through production and delivery.',
+    'Shoppers browse glass cookware, review product details and continue to the live storefront for current product and purchasing information. The portfolio showcase',
+    'is a presentation layer and does not independently process orders or payments.',
     'Administrative tools manage catalogue data, pricing, production stages and customer support.'
   ].join('\n'),
   'docs/diagrams/order-lifecycle.mmd': [
@@ -315,16 +315,16 @@ const printingFiles: Record<string, string> = {
     '  F --> G[Quality check]',
     '  G --> H[Dispatch and tracking]'
   ].join('\n'),
-  'services/orders/order-state.md': [
-    '# Example order states',
+  'services/storefront/product-browsing.md': [
+    '# Product browsing',
     '',
     'draft → awaiting-artwork → proof-review → awaiting-payment → queued → in-production →',
     'quality-check → dispatched → completed',
     '',
     'Every transition should be validated server-side and recorded with an audit event.'
   ].join('\n'),
-  'services/uploads/artwork-validation.md': [
-    '# Artwork upload controls',
+  'services/storefront/product-content.md': [
+    '# Product content consistency',
     '',
     '- Allow only documented file types and enforce size limits.',
     '- Validate file signatures instead of trusting browser MIME values.',
@@ -4674,13 +4674,13 @@ const repositoriesByProject: Record<string, ProjectRepository[]> = {
       treeLabel: 'Concept architecture',
       treeSource: 'blueprint',
       tree: makeTree([
-        ...Object.keys(printingFiles),
+        ...Object.keys(jelsKitchenwaresFiles),
         'apps/storefront/README.md',
         'apps/admin/README.md',
         'tests/checkout-scenarios.md',
         'docs/screenshots/README.md'
       ]),
-      showcaseFiles: printingFiles
+      showcaseFiles: jelsKitchenwaresFiles
     }
   ],
   'developers-playground-devai': [
