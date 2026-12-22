@@ -295,9 +295,9 @@ interface ExecutionContextLike {
 }
 
 // Only repositories under these owners are ever returned.
-const REPO_OWNERS = ['DevJel', 'Dev-Jel-Works', 'Operava-Global'];
+const REPO_OWNERS = ['DevJel', 'Dev-Jel-Works'];
 const REPOS_CACHE_SECONDS = 3600;
-const REPOS_CACHE_KEY = 'https://portfolio.jelvan.pro/__cache/api/repos/v1';
+const REPOS_CACHE_KEY = 'https://portfolio.jelvan.pro/__cache/api/repos/v2';
 const MAX_DESCRIPTION = 180;
 
 type GitHubRepo = {
@@ -412,14 +412,13 @@ async function loadRepos(env: Env): Promise<{ repos: PortfolioRepo[]; includesPr
     const lists = await Promise.all([
       githubPages('/users/DevJel/repos?type=owner&sort=pushed'),
       githubPages('/orgs/Dev-Jel-Works/repos?type=public&sort=pushed'),
-      githubPages('/orgs/Operava-Global/repos?type=public&sort=pushed'),
     ]);
     raw = lists.flat().filter((repo) => !repo.private);
   }
 
   const seen = new Set<string>();
   const repos = raw
-    .filter((repo) => allowed.has(repo.owner.login.toLowerCase()) && !repo.archived)
+    .filter((repo) => allowed.has(repo.owner.login.toLowerCase()) && !repo.archived && !/operava/i.test([repo.name, repo.description ?? '', repo.homepage ?? ''].join(' ')))
     .filter((repo) => {
       const key = repo.full_name.toLowerCase();
       if (seen.has(key)) return false;
