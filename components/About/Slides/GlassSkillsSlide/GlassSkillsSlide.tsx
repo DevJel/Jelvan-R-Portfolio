@@ -38,7 +38,7 @@ const GlassSkillsSlide = ({
   cover,
 }: Props): JSX.Element => {
   return (
-    <Slide bgColor={bgColor} height={'100vh'} anchorID={anchorID}>
+    <Slide bgColor={bgColor} height={'auto'} anchorID={anchorID}>
       <Styled.ThirdSlide>
         <div className="skills-wrapper">
           {cover && (
