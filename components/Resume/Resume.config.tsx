@@ -55,20 +55,6 @@ export const professionalExperience: IProfessionalExperience[] = [
   },
   {
     variant: 'withResponsibilities',
-    company: 'Operava | Contract | Remote, Philippines',
-    companyImg: COMPANY_ICON,
-    role: 'AI Engineer / Full Stack Software Developer Lead',
-    shortSummary:
-      'Led the design and implementation of AI-powered applications, full-stack software solutions, and scalable digital platforms.',
-    timeFrame: 'August 2025 - October 2026',
-    responsibilities: [
-      { text: 'Translated business requirements into functional systems and led end-to-end software delivery.', iconUrl: CHECK },
-      { text: 'Integrated modern AI technologies, APIs, cloud infrastructure, and workflow automation.', iconUrl: CHECK },
-      { text: 'Worked across frontend and backend engineering, database architecture, API development, deployment, and technical leadership.', iconUrl: CHECK },
-    ],
-  },
-  {
-    variant: 'withResponsibilities',
     company: 'Concentrix Malaysia | Full-time | Hybrid, Malaysia',
     companyImg: COMPANY_ICON,
     role: 'Meta Developers Support / English Advisor',
