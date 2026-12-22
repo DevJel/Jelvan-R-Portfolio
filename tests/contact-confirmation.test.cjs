@@ -37,7 +37,7 @@ test('contact form mails an inquiry and BCCs only the visitor confirmation', asy
   assert.equal(messages[0].replyTo, 'visitor@example.com');
   assert.equal(messages[0].bcc, undefined, 'BCC belongs only to the visitor confirmation');
   assert.equal(messages[1].to, 'visitor@example.com');
-  assert.equal(messages[1].bcc, 'rjelvan@operavaglobal.com');
+  assert.equal(messages[1].bcc, undefined, 'portfolio confirmation has no business-domain BCC');
   assert.equal(messages[1].replyTo, 'hello@work.jelvan.pro');
   assert.match(messages[1].subject, /Thanks for reaching out/);
 });
