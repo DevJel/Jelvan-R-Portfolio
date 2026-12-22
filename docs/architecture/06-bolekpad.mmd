@@ -1,0 +1,16 @@
+flowchart TB
+  User[Workspace user] --> UI[Responsive BolekPad UI]
+  UI --> API[Cloudflare Pages Functions]
+  API --> Auth[Session and allowlist checks]
+  Auth --> Ownership[Workspace and record ownership]
+  Ownership --> DB[(D1 production or preview)]
+  API --> Boards[Projects and Kanban boards]
+  API --> Tasks[Tasks, comments and activity]
+  API --> CRM[Contacts]
+  API --> Calendar[Calendar events]
+  API --> AI[Workers AI assistant]
+  AI --> Proposal[Proposed action]
+  Proposal --> Confirm{User confirms?}
+  Confirm -->|Yes| Ownership
+  Confirm -->|No| Discard[Discard proposal]
+  API --> SES[Amazon SES SMTP notifications]
