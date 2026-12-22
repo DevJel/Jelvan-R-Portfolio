@@ -39,6 +39,17 @@ const ProjectDetailPage: NextPage<{
         <Link href="/projects" className="project-detail-button project-detail-button--secondary">← Back to all projects</Link>
 
         <header className="project-detail-hero">
+          {showcase?.cover && (
+            <div className="project-detail-hero__media" style={{ backgroundColor: showcase.backgroundColor }}>
+              <img
+                src={showcase.cover}
+                alt={project.title + " project cover"}
+                className="project-detail-hero__cover"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </div>
+          )}
           <div className="project-detail-hero__content">
             <span className="project-detail-eyebrow">
               PROJECT {project.number} / CASE STUDY & ENGINEERING GUIDE
