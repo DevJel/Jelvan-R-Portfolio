@@ -8,23 +8,17 @@ const MermaidDiagram = dynamic(
   { ssr: false }
 );
 
-type ProjectLike = {
-  summary: string;
-  maturity: string;
-};
-
 type ShowcaseLike = {
   purpose: string;
 };
 
 type Props = {
-  project: ProjectLike;
   showcase: ShowcaseLike;
   architecture?: ProjectArchitecture;
   engineeringCaseStudy: ProjectEngineeringCaseStudy;
 };
 
-const ProjectCaseStudySections = ({ project, showcase, architecture, engineeringCaseStudy }: Props): JSX.Element => (
+const ProjectCaseStudySections = ({ showcase, architecture, engineeringCaseStudy }: Props): JSX.Element => (
   <>
     <section id="purpose" className="project-detail-section">
       <span className="project-detail-eyebrow">PURPOSE</span>
