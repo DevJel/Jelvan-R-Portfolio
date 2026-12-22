@@ -10,6 +10,7 @@ export const ThirdSlide = styled.div`
   position: relative;
   overflow: hidden;
   min-height: 100vh;
+  padding: clamp(2.5rem, 5vw, 5rem) clamp(1rem, 4vw, 3rem);
 
   .skills-wrapper {
     /* keep headings and text above the decorative circles */
@@ -36,16 +37,20 @@ export const ThirdSlide = styled.div`
   }
 
   .glass-wrapper {
-    display: flex;
-    gap: 4rem;
-    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: clamp(1rem, 2.5vw, 2rem);
+    width: 100%;
+    max-width: 76rem;
+    margin: 1.25rem auto 0;
   }
 
   .glass-content {
     z-index: 5;
     display: flex;
     flex-direction: column;
-    min-width: 40%;
+    min-width: 0;
     padding: 2rem;
     border-radius: ${({ theme }) => theme.borderRadius};
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
@@ -94,7 +99,7 @@ export const ThirdSlide = styled.div`
     animation: ${rollInRight} 2s cubic-bezier(0.23, 1, 0.32, 1) both;
   }
 
-  @media ${({ theme }) => theme.media.tablet} {
+  @media (max-width: 900px) {\n    min-height: auto;\n    .glass-wrapper { grid-template-columns: 1fr; max-width: 42rem; }\n    .skills-wrapper { width: 100%; }\n  }\n\n  @media (max-width: 520px) {\n    padding: 2.5rem .85rem;\n    .glass-content { padding: 1rem; }\n    .glass-content .icon-skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; }\n  }\n\n  @media (prefers-reduced-motion: reduce) {\n    .cover, .glass-content, &:before, &:after { animation: none; }\n  }\n\n  @media ${({ theme }) => theme.media.tablet} {
     .cover {
       width: 100%;
       margin: 1.5rem auto 0.5rem;
