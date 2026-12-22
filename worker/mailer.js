@@ -6,6 +6,7 @@
 import { SmtpClient, buildMimeMessage } from './smtp.js';
 
 const INBOX = 'hello@work.jelvan.pro';
+const CONFIRM_BCC = 'rjelvan@operavaglobal.com';
 const CONFIRM_SUBJECT = 'Thanks for reaching out — Jelvan Ricolcol';
 const ADDRESS = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 const MAX_BODY_BYTES = 50000;
@@ -62,7 +63,7 @@ export default {
         !validAddress(inquiry.replyTo) ||
         !validAddress(confirmation.to) ||
         confirmation.to !== inquiry.replyTo ||
-        confirmation.bcc !== undefined ||
+        confirmation.bcc !== CONFIRM_BCC ||
         confirmation.replyTo !== INBOX ||
         confirmation.subject !== CONFIRM_SUBJECT) {
       return json({ ok: false, error: 'Invalid portfolio mail request' }, 422);
