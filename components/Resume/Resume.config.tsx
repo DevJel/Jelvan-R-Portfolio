@@ -131,12 +131,6 @@ export const education: {
     description: 'Started October 2026; expected completion in 2028.',
   },
   {
-    degree: 'Bachelor of Science in Information Systems',
-    timeFrame: 'March 2019 - March 2021',
-    school: 'Institute of Creative Computer Technology (ICCT Colleges)',
-    description: 'Undergraduate degree in Information Systems.',
-  },
-  {
     degree: 'Bachelor of Business Administration, Human Resources Development',
     timeFrame: '2014 - 2018',
     school: 'University of Northern Philippines',
