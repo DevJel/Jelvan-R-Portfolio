@@ -101,7 +101,7 @@ const HighlightedProjects = ({ withNavbar = true }: Props): JSX.Element => {
           >
             <Styled.FloatingImgContainer variant={'watch'}>
               <Image
-                src={'/assets/portfolio/landing-watch.png'}
+                src={'/assets/portfolio/landing-watch.png?v=20261222-transparent'}
                 layout={'fixed'}
                 quality={95}
                 height={200}
