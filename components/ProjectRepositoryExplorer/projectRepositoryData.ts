@@ -296,7 +296,7 @@ const jelsKitchenwaresFiles: Record<string, string> = {
     '',
     'Live storefront: https://jels-kitchenwares.pages.dev/',
     'This portfolio entry documents the Jels Kitchenwares storefront and product browsing experience; it does not claim',
-    'that the portfolio's reference notes are the source code of the deployed storefront.'
+    "that the portfolio's reference notes are the source code of the deployed storefront."
   ].join('\n'),
   'docs/architecture.md': [
     '# Storefront overview',
@@ -312,7 +312,7 @@ const jelsKitchenwaresFiles: Record<string, string> = {
     '  C --> D[Product information]',
     '  D --> E[Responsive browsing]',
     '  E --> F[Continue to live storefront]',
-    ''
+    '',
     ''
   ].join('\n'),
   'services/storefront/product-browsing.md': [
