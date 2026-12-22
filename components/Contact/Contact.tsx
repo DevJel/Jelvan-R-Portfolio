@@ -33,7 +33,7 @@ const Contact = ({ withNavbar = true }: Props): JSX.Element => {
         <Styled.FirstSlide>
           <SectionHeader variant={'large'} margin={'0'} color={'#17181d'}>
             Let`s build something{' '}
-            <WithSparkles color={'#f48120'}>cool!</WithSparkles>
+            <WithSparkles color={'#171717'}>cool!</WithSparkles>
           </SectionHeader>
           <ScrollHint />
         </Styled.FirstSlide>
@@ -43,7 +43,7 @@ const Contact = ({ withNavbar = true }: Props): JSX.Element => {
         dividerHeight={'150px'}
       />
       {/* Slide # 2*/}
-      <Slide bgColor={'#fff7f0'} height={`100vh`} anchorID={'contact-second-slide'}>
+      <Slide bgColor={'#ffffff'} height={`100vh`} anchorID={'contact-second-slide'}>
         <Styled.SecondSlide>
           <Styled.ColumnWrapper>
             <Styled.LeftColumn>
@@ -51,7 +51,7 @@ const Contact = ({ withNavbar = true }: Props): JSX.Element => {
                 variant={'small'}
                 headerText={`Send me a message!`}
                 margin={'0'}
-                color={'#f48120'}
+                color={'#171717'}
               />
               <PortfolioParagraph
                 margin={'0'}
@@ -77,7 +77,7 @@ const Contact = ({ withNavbar = true }: Props): JSX.Element => {
                 variant={'small'}
                 headerText={`Connect`}
                 margin={'0'}
-                color={'#f48120'}
+                color={'#171717'}
               />
             </Styled.RightColumn>
           </Styled.ColumnWrapper>
