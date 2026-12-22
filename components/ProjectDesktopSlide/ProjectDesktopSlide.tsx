@@ -50,13 +50,13 @@ const ProjectDesktopSlide = ({
     >
       {isOnScreen && (
         <Styled.CoverCard>
-          <Styled.ImageWrapper>
+          <Styled.ImageWrapper style={{ backgroundColor: slideBgColor }}>
             {projectArt ?? (
               <Image
                 src={projectImg}
                 alt={`${projectTitle} application cover`}
                 layout="fill"
-                objectFit="cover"
+                objectFit="contain"
                 quality={95}
                 sizes="(max-width: 700px) 94vw, 82vw"
               />
