@@ -31,7 +31,7 @@ The seven featured project previews share one visual system. They are individual
 3. `03-internal-email-dashboard.svg`
 4. `04-hris-dashboard.svg`
 5. `05-bolekpad-dashboard.svg`
-6. `06-printing-store-dashboard.svg`
+6. `06-jels-kitchenwares-dashboard.svg`
 7. `07-devai-dashboard.svg`
 
 The homepage carousel mapping is maintained in `components/HighlightedProjects/HighlightedProjects.config.tsx`. Project-detail hero mapping is maintained in `components/ProjectRepositoryExplorer/projectShowcase.ts`.
