@@ -334,7 +334,7 @@ const jelsKitchenwaresFiles: Record<string, string> = {
   ].join('\n'),
   'database/example-schema.sql': [
     '-- Concept schema only; not a production migration.',
-    'CREATE TABLE IF NOT EXISTS demo_orders (',
+    'CREATE TABLE IF NOT EXISTS demo_product_notes (',
     '  id TEXT PRIMARY KEY,',
     '  status TEXT NOT NULL DEFAULT "draft",',
     '  total_minor_units INTEGER NOT NULL DEFAULT 0,',
