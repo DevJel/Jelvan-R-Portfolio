@@ -1416,19 +1416,6 @@ const privateTreeSnapshots: Record<string, RepositoryTreeEntry[]> = {
       "type": "tree"
     },
     {
-      "type": "tree"
-    },
-    {
-      "type": "tree"
-    },
-    {
-      "type": "tree"
-    },
-    {
-      "type": "blob",
-      "size": 2371
-    },
-    {
       "path": "android-admin/build.gradle",
       "type": "blob",
       "size": 73
@@ -3585,10 +3572,6 @@ const privateTreeSnapshots: Record<string, RepositoryTreeEntry[]> = {
       "path": "scripts/create-assistant-db.sh",
       "type": "blob",
       "size": 2060
-    },
-    {
-      "type": "blob",
-      "size": 948
     },
     {
       "path": "scripts/migrate.sh",
