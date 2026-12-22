@@ -14,7 +14,7 @@ export type ProjectRepository = {
   repoUrl?: string;
   note: string;
   treeLabel: string;
-  treeSource: 'github' | 'fallback' | 'sanitized' | 'blueprint';
+  treeSource: 'github' | 'fallback' | 'sanitized' | 'blueprint' | 'showcase';
   tree: RepositoryTreeEntry[];
   previewPaths?: string[];
   showcaseFiles?: Record<string, string>;
