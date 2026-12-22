@@ -51,6 +51,8 @@ const Component = ({ iconSrc, text, iconSize }: Props): JSX.Element => {
       isHovering={isHovering}
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
+      onFocus={() => setIsHovering(true)}
+      onBlur={() => setIsHovering(false)}
     >
       {referenceUrl ? (
         <Styled.IconLink
