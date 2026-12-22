@@ -1,0 +1,17 @@
+flowchart TB
+  CEO[CEO] --> Access[Cloudflare Access]
+  Access --> Dashboard[CEO Command dashboard]
+  Dashboard --> MCP[IM THE CEO MCP]
+  MCP --> Policy[Policy and department charters]
+  MCP --> Tools[Scoped tools and integrations]
+  MCP --> Memory[(CEO-private memory and audit)]
+  Agent[Department agents] --> MCP
+  MCP --> Draft[Draft report or proposed action]
+  Draft --> GM[General Manager review]
+  Draft --> WQC[Work Quality Checker review]
+  GM --> Gate{Same version approved?}
+  WQC --> Gate
+  Gate -->|Yes| Publish[CEO-visible approved output]
+  Gate -->|No| Hold[Pending / revise / reject]
+  Publish --> Dashboard
+  Hold --> Dashboard
