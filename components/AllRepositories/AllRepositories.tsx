@@ -7,7 +7,6 @@ type Filter = 'all' | 'public' | 'private';
 const OWNER_LABELS: Record<string, string> = {
   DevJel: 'Personal',
   'Dev-Jel-Works': 'Dev Jel Works',
-  'Operava-Global': 'Operava Global',
 };
 
 const formatName = (name: string): string =>
