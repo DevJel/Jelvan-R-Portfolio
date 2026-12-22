@@ -1,0 +1,15 @@
+flowchart TB
+  Developer[Developer / guest] --> Workspace[DevAI workspace UI]
+  Workspace --> Access[Authentication and usage guard]
+  Access --> API[Server-side application API]
+  API --> Chat[AI conversation service]
+  API --> Resources[Project resources and files]
+  API --> Connectors[Permissioned connectors]
+  Chat --> Proxy[Model and tool proxy]
+  Proxy --> Providers[Configured model providers]
+  Connectors --> Scope[Scope and ownership checks]
+  Scope --> API
+  API --> Review[Proposed action review]
+  Review -->|Approved| Execute[Authorized execution]
+  Review -->|Rejected| Stop[No action]
+  Execute --> Audit[Usage and action audit]
