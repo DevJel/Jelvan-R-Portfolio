@@ -1,0 +1,14 @@
+flowchart TB
+  Operator[Campaign operator] --> Composer[Campaign composer]
+  Reviewer[Content reviewer] --> Composer
+  Composer --> Normalize[Normalize and deduplicate recipients]
+  Normalize --> Validate[Validate addresses and suppression rules]
+  Validate --> API[Cloudflare Workers API]
+  API --> CampaignDB[(Campaign and recipient records)]
+  API --> Queue[Cloudflare Queues]
+  Queue --> Pace[Rate-aware dispatch]
+  Pace --> SES[AWS SES SMTP]
+  SES --> Delivery[Delivery / bounce / complaint events]
+  Delivery --> EventsAPI[Event handler]
+  EventsAPI --> CampaignDB
+  CampaignDB --> Reports[Campaign and recipient status]
