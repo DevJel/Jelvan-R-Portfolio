@@ -12,14 +12,14 @@ import WithSparkles from '../../../WithSparkles/WithSparkles';
  */
 const SecondSlide = (): JSX.Element => {
   return (
-    <Slide bgColor={'#fff7f0'} height={'100vh'} anchorID={'second-slide'}>
+    <Slide bgColor={'#ffffff'} height={'100vh'} anchorID={'second-slide'}>
       <Styled.SecondSlide className="page second-page">
         <div className="left-column">
           <SectionHeader
             variant={'medium'}
             headerText={'People'}
             margin={'0'}
-            color={'#f48120'}
+            color={'#171717'}
           />
 
           <PortfolioParagraph
@@ -56,7 +56,7 @@ const SecondSlide = (): JSX.Element => {
             variant={'medium'}
             headerText={'Technology'}
             margin={'0'}
-            color={'#f48120'}
+            color={'#171717'}
           />
         </div>
       </Styled.SecondSlide>
