@@ -113,12 +113,7 @@ export const ImageContainer = styled.div<ImgContainerProps>`
 
   .watch {
     transform: rotate(-2deg) skew(2deg) scale(0.9);
-    /*
-     * The current landing-watch PNG contains white pixels in its canvas.
-     * Multiply blends those pixels into the white hero surface so the
-     * watch artwork reads without a visible rectangular white tile.
-     */
-    mix-blend-mode: multiply;
+    /* Render the PNG's native alpha channel; do not blend away its transparency. */
     background: transparent;
   }
 `;
