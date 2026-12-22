@@ -1416,11 +1416,9 @@ const privateTreeSnapshots: Record<string, RepositoryTreeEntry[]> = {
       "type": "tree"
     },
     {
-      "path": "android-admin/app/src/main/java/pro/operava",
       "type": "tree"
     },
     {
-      "path": "android-admin/app/src/main/java/pro/operava/emailleader",
       "type": "tree"
     },
     {
