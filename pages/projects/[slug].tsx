@@ -10,61 +10,11 @@ import { projectShowcaseBySlug } from '../../components/ProjectRepositoryExplore
 import { projectArchitectureBySlug } from '../../components/ProjectRepositoryExplorer/projectArchitecture';
 import ProjectAgentCommand from '../../components/ProjectAgentCommand/ProjectAgentCommand';
 import ProjectCaseStudySections from '../../components/ProjectCaseStudy/ProjectCaseStudySections';
-
-type Project = {
-  slug: string; number: string; title: string; summary: string; maturity: string; developer?: string;
-  stack: string[]; systems?: string[]; folders: { name: string; purpose: string; access: string }[];
-  setup: string[]; platforms: { name: string; steps: string[] }[];
-  practices: string[]; links: { label: string; url: string }[];
-};
-
-const projects: Project[] = [
-  {
-    slug: 'leadmaster-email-campaign-platform', number: '01', title: 'Internal Email System - LeadMASTER',
-    summary: 'An integrated internal email and campaign operations system for announcements, recruitment and service correspondence, contact management, HTML email composition, validated bulk recipients, paced AWS SES SMTP delivery and recipient-level delivery tracking.',
-    maturity: 'Live product showcase. Public portfolio content describes the internal email and campaign capabilities; private contacts, message content, sender credentials and operational configuration are excluded.',
-    stack: ['Cloudflare Workers', 'Cloudflare Queues', 'Durable Objects', 'D1 Database', 'AWS SES SMTP', 'JavaScript'],
-    systems: ['Internal announcements and employee lifecycle notifications','Recruitment, service and customer correspondence','Contact and lead organization','Reusable templates and HTML email composition and preview','Bulk recipient parsing and validation','Campaign review and queue submission','SMTP-only outbound email through AWS SES','Recipient-weighted sending limits and paced dispatch','Retry and dead-letter queue handling','SES delivery, bounce, complaint and delay event tracking','Campaign activity and recipient-level status reporting','Suppression, consent and responsible-sending controls'],
-    folders: [
-      { name: 'src/', purpose: 'Campaign preparation, recipient validation, queue coordination and SMTP transport modules.', access: 'Public repository — inspect source and deployment configuration before reuse' },
-      { name: 'workers/', purpose: 'Queue consumer and background processing entry points.', access: 'Public repository — environment bindings are account-specific' },
-      { name: 'migrations/', purpose: 'Versioned D1 schema for campaigns, message state and delivery events.', access: 'Public repository — never publish real recipient records' },
-      { name: 'docs/', purpose: 'Architecture, operational guidance, sending limits and deployment notes.', access: 'Public repository' },
-      { name: 'wrangler configuration', purpose: 'Worker bindings, queue configuration and non-secret environment settings.', access: 'Public repository — SMTP credentials remain protected secrets' }
-    ],
-    setup: ['Clone the public repository and inspect its README and package scripts.', 'Create isolated Cloudflare development resources and apply the documented D1 migrations.', 'Configure AWS SES SMTP credentials as protected Worker secrets; do not use SES API or alternate mail transports.', 'Verify the sender identity and event notification configuration in the intended SES region.', 'Test recipient validation, campaign review, idempotency, pacing, retries and delivery-event correlation with controlled test recipients.', 'Run the repository checks and verify queue backlog, bounce handling and suppression behavior before production use.'],
-    platforms: [
-      { name: 'Cloudflare Workers', steps: ['Connect the repository to the intended Cloudflare account.', 'Create separate development and production D1 databases and queues.', 'Configure the queue consumer, Durable Object bindings and deployment variables.', 'Store SES SMTP username and password only as Worker secrets.', 'Deploy a preview and test campaign validation, paced dispatch, retries and event correlation before promotion.'] },
-      { name: 'Amazon SES SMTP', steps: ['Verify the sender identity in the intended AWS region.', 'Create and store SES SMTP credentials securely.', 'Configure the application to use the regional SES SMTP endpoint only.', 'Configure SES event publishing for delivery, bounce, complaint and delay notifications.', 'Monitor sending quotas, reputation, suppression events and delivery outcomes.'] }
-    ],
-    practices: ['Use SMTP as the only outbound email transport for this application.', 'Validate and normalize recipients before queue submission.', 'Apply recipient-weighted rate limits and honor the configured SES sending quota.', 'Use idempotency keys and avoid automatically resending accepted or uncertain messages.', 'Honor unsubscribe and suppression records before sending.', 'Keep SMTP credentials and recipient data out of source control and public logs.', 'Monitor bounce and complaint rates and pause campaigns when reputation thresholds are exceeded.'],
-    links: [{ label: 'Open Internal Email System - LeadMASTER', url: 'https://leadmaster.jelvan.pro/' }, { label: 'Public source repository', url: 'https://github.com/DevJel/LeadMASTER' }]
-  },
-  {
-    slug: 'master-ai-multi-agent-workspace', number: '02', title: 'Master AI — Multi-Agent Workspace',
-    summary: 'A human-reviewed AI workspace pattern for coordinating specialist assistants, preparing drafts and organizing repeatable tasks.',
-    maturity: 'Private product showcase. Operational code, prompts, credentials, model routing and internal integrations are not published.',
-    stack: ['Cloudflare Workers', 'Workers AI', 'D1', 'Amazon SES SMTP', 'Turnstile', 'AI orchestration'],
-    systems: ['HR service desk and employee help assistant','Finance and procurement request triage','Customer support knowledge assistant','IT incident classification and routing','Policy and SOP retrieval with source citations','Workflow orchestration with approval checkpoints','Management reporting and operational insights'],
-    folders: [
-      { name: 'src/ or app/', purpose: 'Application entry points, interface and user workflows.', access: 'Private source — not downloadable here' },
-      { name: 'workers/ or functions/', purpose: 'Server-side request handling, model calls and policy enforcement.', access: 'Private source — sanitized example recommended' },
-      { name: 'database/ or migrations/', purpose: 'Versioned schema and migration scripts. Never include real user records.', access: 'Private source — schema examples only' },
-      { name: 'docs/', purpose: 'Architecture, prompt lifecycle, evaluation and operator runbooks.', access: 'Public-safe documentation can be shared' },
-      { name: '.env.example', purpose: 'Names and descriptions of required variables with blank placeholder values.', access: 'Template only; never real secrets' }
-    ],
-    setup: ['Use a supported Node.js LTS release and the package manager declared by the project.', 'Copy the example environment file to a local environment file and supply your own development credentials.', 'Create a development database and apply only reviewed migrations.', 'Run linting, type checks, unit tests and model-evaluation fixtures before starting the application.', 'Start with mock model responses; enable a real model provider only after server-side secrets and usage limits are configured.'],
-    platforms: [
-      { name: 'Cloudflare Workers', steps: ['Create a Worker in your own Cloudflare account.', 'Configure compatibility date, bindings and non-secret variables in wrangler configuration.', 'Create a separate D1 database for development and production; apply migrations to the intended database.', 'Store API keys with Worker secrets, not in source control.', 'Deploy a preview, test authentication, rate limits, model errors and logs, then promote to production.'] },
-      { name: 'Vercel', steps: ['Import the sanitized application repository and select the detected framework.', 'Set build and output settings from the project configuration.', 'Add environment variables separately for Preview and Production.', 'Use a protected server-side API route or external Worker for privileged model calls.', 'Deploy Preview, run smoke tests and promote only after review.'] }
-    ],
-    practices: ['Require human confirmation before external actions or irreversible changes.', 'Treat prompts, retrieved documents and tool outputs as untrusted input.', 'Use per-user authorization, rate limits, quotas and audit events.', 'Keep model credentials server-side and rotate them on a defined schedule.', 'Evaluate quality, refusal behavior, latency and cost using repeatable test sets.', 'Do not log secrets, private prompts or unnecessary personal data.'],
-    links: []
-  }
-];
+import { projects, type Project } from '../../components/ProjectRepositoryExplorer/projectCatalog';
 
 const commonPlatforms = [
-  { name: 'Docker (optional local)', steps: ['Review the repository Dockerfile if present.', 'Build only with synthetic configuration.', 'Do not bake secrets into images.'] }
+  { name: 'Netlify', steps: ['Import the repository and select the correct framework preset.', 'Set the build command and publish directory from the project configuration.', 'Add environment variables in the Netlify UI; never commit secrets.', 'Test the deploy preview, redirects, headers and forms before publishing.'] },
+  { name: 'Self-hosted / Docker', steps: ['Create a production build using the project documented command.', 'Build a minimal non-root container image and pin dependency versions.', 'Inject secrets at runtime through the hosting platform secret manager.', 'Terminate TLS at a trusted proxy, configure health checks and resource limits.', 'Set up backups, centralized logs, monitoring and a tested rollback process.'] }
 ];
 
 const ProjectDetailPage: NextPage<{
@@ -89,7 +39,7 @@ const ProjectDetailPage: NextPage<{
         <header className="project-detail-hero">
           <div className="project-detail-hero__content">
             <span className="project-detail-eyebrow">
-              PROJECT {project.number} / DETAIL & ENGINEERING GUIDE
+              PROJECT {project.number} / CASE STUDY & ENGINEERING GUIDE
             </span>
             <h1 className="project-detail-title">{project.title}</h1>
 
