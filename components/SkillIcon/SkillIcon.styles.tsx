@@ -13,7 +13,17 @@ export const Container = styled.figure<Props>`
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  width: 5rem;
+  position: relative;
+  width: 5.25rem;
+  min-height: 6rem;
+  margin: .35rem;
+  padding: .5rem .3rem;
+  border: 1px solid rgba(23,23,23,.08);
+  border-radius: .85rem;
+  background: rgba(255,255,255,.78);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  &:hover, &:focus-within { transform: translateY(-3px); border-color: rgba(244,129,32,.55); box-shadow: 0 8px 20px rgba(23,23,23,.09); }
+  .icon-img { max-width: 3.1rem; max-height: 3.1rem; object-fit: contain; }
 
   :hover,
   :focus-within {
@@ -77,14 +87,14 @@ const slideOutAnimation = css`
 `;
 
 export const IconText = styled.p<Props>`
-  ({ isHovering }) => (isHovering ? isHoveredStyles : isNotHoveredStyles);
+  ${({ isHovering }) => (isHovering ? isHoveredStyles : isNotHoveredStyles)}
   font-size: 0.85rem;
   line-height: 1.35;
   animation: ${slideBottom} 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
   color: inherit;
   text-decoration: none;
 
-  ({ isHovering }) => isHovering === false && slideOutAnimation;
+  ${({ isHovering }) => isHovering === false && slideOutAnimation}
 
   @media ${({ theme }) => theme.media.tablet} {
     font-size: 0.7rem;
