@@ -67,8 +67,10 @@ body {
   margin: 0 0 clamp(1.5rem, 3vw, 2.5rem);
   padding: clamp(1rem, 3vw, 2.25rem);
   overflow: hidden;
-  border: 1px solid rgba(17, 17, 17, .08);
-  border-radius: 18px;
+  border: 0;
+  border-radius: 0;
+  background: #ffffff;
+  box-shadow: none;
 }
 .project-detail-hero__cover {
   display: block;
@@ -78,12 +80,17 @@ body {
   height: auto;
   object-fit: contain;
   object-position: center;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 @media (max-width: 640px) {
   .project-detail-hero__media {
     min-height: 180px;
     padding: .75rem;
-    border-radius: 14px;
+    border-radius: 0;
+    border: 0;
   }
   .project-detail-hero__cover {
     max-height: 260px;
