@@ -38,21 +38,25 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   'master-ai-multi-agent-workspace': {
     cover: '/assets/multi_ai_agent_laptop_view.png',
     backgroundColor: '#fff7f0',
-    description: 'An organizational AI enablement layer that can support HR, finance, procurement, customer service, IT and operations through specialist assistants, knowledge retrieval and governed workflow automation. People remain accountable for decisions and approve consequential actions.',
-    purpose: 'Help organizations improve service delivery and productivity by connecting approved knowledge, departmental workflows and human-reviewed AI assistance.',
-    languages: ['JavaScript (ES modules)', 'SQL', 'HTML', 'CSS', 'JSON', 'Markdown'],
+    description: 'CEO Command pairs a private executive dashboard with IM THE CEO MCP — multi-agent department governance, dual report review, compliance tooling, email-review workflows and CEO-private memory. Agents draft and route work; humans approve consequential actions.',
+    purpose: 'Provide a governed executive surface for verified organization data, department agent outputs, approvals, compliance items and email review cases, with the MCP as the authoritative boundary.',
+    languages: ['TypeScript', 'JavaScript', 'SQL', 'YAML', 'Markdown', 'JSON'],
     features: [
-      'Specialist AI assistants for distinct task categories',
-      'Guided request and response workflows',
-      'Knowledge-supported drafting and summaries',
-      'Human review before consequential actions',
-      'Separate user experiences for different access needs'
+      'CEO Command executive dashboard modules',
+      'IM THE CEO MCP multi-agent department charters',
+      'GM and Work Quality Checker dual report review',
+      'Compliance reminders and high-risk decision gates',
+      'CEO email handler integration path',
+      'CEO-private memory and audit trail',
+      'Cloudflare Worker HTTP MCP transport',
+      'Human approval before consequential actions'
     ],
     advantages: [
-      'Reduces repetitive preparation work',
-      'Creates a consistent place to work with AI',
-      'Keeps human approval and accountability visible',
-      'Can be adapted to different team workflows'
+      'Separates presentation (dashboard) from authority (MCP)',
+      'Scopes specialist agents to department operating models',
+      'Enforces dual review before report publication',
+      'Surfaces compliance and high-risk decisions to the CEO',
+      'Avoids claiming readiness when backends are incomplete'
     ]
   },
   'proctorava-learning-management-system': {
@@ -105,50 +109,50 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
   'hr-information-system': {
     cover: '/assets/portfolio/projects/04-hris-dashboard.webp',
     backgroundColor: '#ffffff',
-    description: 'A modular Human Resources Information System designed around the complete employee lifecycle: workforce planning, requisition, recruitment, candidate assessment, pre-employment checks, offers, onboarding, employee records, time and attendance, leave, performance, learning, employee relations, compensation and benefits integrations, offboarding and alumni records. The current repository is a prototype foundation; production readiness must be assessed module by module.',
-    purpose: 'Help HR teams and managers operate a connected, auditable employee journey from the first workforce request through the final day and controlled records retention, with clear ownership and employee self-service.',
-    languages: ['JavaScript', 'HTML', 'CSS', 'SQL', 'Python', 'Markdown'],
+    description: 'Bolek HRIS is a production-oriented Human Resource Information System with SQLite persistence, WebAuthn passkeys, GitHub and Cloudflare Access authentication, employee directory bulk workflows, leave and travel, payroll calculations, attendance snapshots and SMTP / AWS SES transactional email.',
+    purpose: 'Give people operations one governed system for directory, leave, travel, payroll snapshots and authenticated HR workflows with real persistence when the origin is configured.',
+    languages: ['TypeScript', 'TSX / React', 'JavaScript', 'SQL', 'HTML', 'CSS'],
     features: [
-      'Workforce planning, position control and headcount requests',
-      'Job requisitions, careers pages, applicant tracking and interview scorecards',
-      'Candidate consent, screening and pre-employment document collection',
-      'Offer approval, e-signature and preboarding task orchestration',
-      'Onboarding plans, policy acknowledgements, equipment and account provisioning',
-      'Employee master data, org chart, document vault and employee self-service',
-      'Time, attendance, leave, shifts and payroll/benefits integrations',
-      'Performance reviews, goals, learning, skills and succession planning',
-      'Employee relations cases, grievances and confidential case permissions',
-      'Offboarding approvals, exit checklist, asset return, access revocation and final-pay coordination',
-      'Retention schedules, audit trails, role-based access and reporting',
-      'Cloudflare Pages Functions API and D1 schema foundation'
+      'Public marketing landing and walkthrough inquiry',
+      'WebAuthn passkeys, GitHub OAuth and Cloudflare Access',
+      'Work email OTP and secure sessions',
+      'Employee directory with bulk actions',
+      'CSV import/export and leave requests',
+      'Travel itineraries and approvals',
+      'Payroll calculations and attendance snapshots',
+      'SMTP or AWS SES v2 transactional email',
+      'Responsive liquid-glass navigation'
     ],
     advantages: [
-      'Connects the employee lifecycle instead of fragmenting HR administration',
-      'Makes approvals, ownership, deadlines and exceptions visible',
-      'Supports employee and manager self-service with role-based access',
-      'Creates a foundation for HR analytics and process improvement',
-      'Can integrate with finance, IT service management, identity and payroll systems'
+      'Replaces the earlier prototype HRIS with the Bolek product line',
+      'Stronger authentication including passkeys and Zero Trust',
+      'Documented deployment, bindings and secrets matrix',
+      'Clear public landing versus authenticated app boundary',
+      'Live Cloudflare Pages preview available'
     ]
   },
   'bolekpad-personal-workspace': {
     cover: '/assets/portfolio/projects/05-bolekpad-dashboard.webp',
     backgroundColor: '#fff7f0',
-    description: 'A configurable digital workplace concept for knowledge capture, team documentation, task coordination, calendars, document collaboration and AI-assisted productivity. It can support cross-functional teams when paired with organizational identity, retention and access policies.',
-    purpose: 'Give teams a shared, governed workspace for work instructions, project notes, operational handovers, meeting outcomes and everyday collaboration.',
-    languages: ['TypeScript', 'TSX / React', 'JavaScript', 'Dart', 'SQL', 'HTML', 'CSS'],
+    description: 'BolekPad is a multi-user project workspace with Kanban boards, list view, task collaboration, CRM contacts, calendar events, account preferences and a private AI assistant on Cloudflare Pages Functions, D1, Workers AI and Amazon SES SMTP.',
+    purpose: 'Give teams one responsive workspace for projects, tasks, contacts and calendar work, with explicit confirmation on destructive and AI-proposed changes.',
+    languages: ['JavaScript', 'HTML', 'CSS', 'SQL', 'JSON'],
     features: [
-      'Sticky notes and nested pages',
-      'Rich documents, slide decks and canvas',
-      'Calendar and scheduled reminders',
-      'File attachments and private storage',
-      'AI writing and workspace assistance',
-      'Email utilities and browser-based tools'
+      'Kanban drag-and-drop with configurable columns',
+      'Task details, labels, assignees and due dates',
+      'List view with filters and priority',
+      'Comments, activity timeline and notifications',
+      'CRM contacts with batch import',
+      'Workspace calendar events',
+      'Private AI assistant with confirm-before-apply actions',
+      'Allowlisted authentication and session cookies'
     ],
     advantages: [
-      'Reduces context switching between tools',
-      'Keeps related notes and work materials together',
-      'Supports persistent storage and file attachments',
-      'Offers modular tools in one responsive workspace'
+      'Latest BolekPad production release on Cloudflare Pages',
+      'Project-scoped boards rather than a notes-only concept',
+      'AI mutations require confirmation and ownership checks',
+      'Separate production and preview databases',
+      'Responsive desktop, tablet and mobile layouts'
     ]
   },
   'online-printing-store': {
