@@ -82,32 +82,20 @@ img {
 }
 .project-detail-back:hover { color: #e06d13; transform: translateX(-3px); }
 .project-detail-hero {
-  display: grid;
-  grid-template-columns: minmax(260px, .85fr) minmax(0, 1.15fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: center;
-  padding: clamp(1.4rem, 3.5vw, 3rem);
+  display: block;
+  padding: clamp(1.6rem, 3.8vw, 3.25rem);
   border: 1px solid #f0dfd0;
   border-radius: 28px;
   background: linear-gradient(135deg, #fff7f0 0%, #fff 72%);
   animation: portfolioDetailRise .75s cubic-bezier(.2,.7,.2,1) both;
 }
+.project-detail-hero__content {
+  max-width: 52rem;
+}
+/* No cover image on project detail routes — text-first, clear layout. */
 .project-detail-hero__media {
-  min-height: 280px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  border-radius: 22px;
-  background: radial-gradient(circle at 50% 45%, #fff 0%, #fff0e3 68%, #fce8d8 100%);
+  display: none !important;
 }
-.project-detail-hero__media img {
-  width: 100%;
-  max-height: 390px;
-  object-fit: contain;
-  transition: transform .6s cubic-bezier(.2,.7,.2,1);
-}
-.project-detail-hero__media:hover img { transform: translateY(-5px) scale(1.035); }
 .project-detail-eyebrow {
   display: inline-block;
   color: #c56519;
@@ -580,9 +568,8 @@ img {
 
 @media (max-width: 850px) {
   .project-detail-shell { padding: 6rem 1.25rem 3rem; }
-  .project-detail-hero { grid-template-columns: 1fr; gap: 1.2rem; }
-  .project-detail-hero__media { min-height: 210px; }
-  .project-detail-hero__media img { max-height: 280px; }
+  .project-detail-hero { padding: clamp(1.2rem, 4vw, 1.8rem); }
+  .project-detail-hero__media { display: none !important; }
   .repo-explorer__heading { align-items: flex-start; flex-direction: column; }
   .repo-explorer__summary { justify-content: flex-start; }
   .repo-explorer__layout { grid-template-columns: 1fr; }
@@ -602,7 +589,7 @@ img {
 }
 @media (prefers-reduced-motion: reduce) {
   .project-detail-hero, .project-detail-section, .repo-explorer { animation: none !important; }
-  .project-detail-hero__media img, .project-detail-card, .project-detail-back { transition: none !important; }
+  .project-detail-card, .project-detail-back { transition: none !important; }
 }
 
 
@@ -630,17 +617,6 @@ img {
 .project-detail-title {
   animation: portfolioProjectTrackingIn 1.2s cubic-bezier(.215,.61,.355,1) both;
 }
-.project-detail-hero__media {
-  transform: none;
-  transition: box-shadow .25s ease;
-}
-.project-detail-hero__media:hover {
-  transform: none;
-  box-shadow: 0 16px 36px rgba(32, 24, 18, .1);
-}
-.project-detail-hero__media img {
-  transition: transform 1s ease;
-}
 .project-detail-section {
   animation: portfolioProjectSlideTop .65s cubic-bezier(.25,.46,.45,.94) both;
 }
@@ -648,22 +624,11 @@ img {
 .project-detail-section:nth-of-type(3) { animation-delay: 180ms; }
 .project-detail-section:nth-of-type(4) { animation-delay: 260ms; }
 .project-detail-section:nth-of-type(5) { animation-delay: 340ms; }
-@media (max-width: 850px) {
-  .project-detail-hero__media,
-  .project-detail-hero__media:hover {
-    transform: none;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   .project-detail-hero,
   .project-detail-title,
   .project-detail-section {
     animation: none !important;
-  }
-  .project-detail-hero__media,
-  .project-detail-hero__media img {
-    transform: none !important;
-    transition: none !important;
   }
 }
 
@@ -698,6 +663,9 @@ a { text-decoration-color: currentColor; }
 a:hover { color: #555555; }
 
 /* Project detail routes: text-led, image-free hero and grayscale surfaces. */
+.project-detail-hero__media {
+  display: none !important;
+}
 .project-detail-shell {
   background: #ffffff !important;
   color: #111111 !important;
@@ -748,69 +716,14 @@ a:hover { color: #555555; }
   background: #ffffff !important;
   color: #222222 !important;
   border-color: #dddddd !important;
-  box-shadow: none !important;
 }
-.project-detail-section { border-color: #e5e5e5 !important; }
 .project-detail-action {
   background: #111111 !important;
-  color: #ffffff !important;
   border-color: #111111 !important;
-  box-shadow: none !important;
+  color: #ffffff !important;
 }
 .project-detail-action:hover {
-  background: #444444 !important;
-  color: #ffffff !important;
+  background: #333333 !important;
+  border-color: #333333 !important;
+  box-shadow: none !important;
 }
-.repo-explorer__tabs button.is-active,
-.repo-explorer__tree-row:hover,
-.repo-explorer__tree-row--file.is-selected {
-  background: #eeeeee !important;
-  color: #111111 !important;
-  border-color: #bbbbbb !important;
-}
-.repo-explorer__tree-row,
-.repo-explorer__tree-row svg,
-.repo-explorer__tree-row small,
-.repo-explorer__tree-toolbar > span,
-.repo-explorer__tree-footer {
-  color: #555555 !important;
-}
-.repo-explorer__viewer { background: #171717 !important; color: #f5f5f5 !important; }
-.repo-explorer__viewer-toolbar { background: #222222 !important; border-color: #444444 !important; }
-.repo-explorer__file-heading small,
-.repo-explorer__file-actions a { color: #f5f5f5 !important; }
-.repo-explorer__file-actions button { background: #333333 !important; border-color: #555555 !important; color: #ffffff !important; }
-.repo-explorer__code { color: #eeeeee !important; }
-.repo-explorer__line-number { color: #999999 !important; }
-.repo-explorer__file-status { color: #cccccc !important; }
-.repo-explorer__empty-state,
-.repo-explorer__empty-state svg,
-.repo-explorer__empty-state a { color: #eeeeee !important; }
-@media (max-width: 850px) {
-  .project-detail-hero { display: block; }
-  .project-detail-hero__content { max-width: none; }
-}
-
-
-/* Shared V3 pages: neutralize non-star accent treatments. */
-body :is(h1,h2,h3,h4,h5,h6) {
-  color: #111111 !important;
-  background-image: none !important;
-  -webkit-text-fill-color: currentColor !important;
-}
-body :is(a, button, [role="button"]) {
-  text-decoration-color: currentColor;
-}
-body :is(a, button):focus-visible,
-body [role="button"]:focus-visible {
-  outline-color: #111111 !important;
-}
-body [style*="#f48120"],
-body [style*="#F48120"],
-body [style*="244, 129, 32"] {
-  color: #111111 !important;
-  border-color: #111111 !important;
-}
-
-body :is(h1,h2,h3,h4,h5,h6) em { color: #111111 !important; }
-body svg { color: #111111 !important; }
