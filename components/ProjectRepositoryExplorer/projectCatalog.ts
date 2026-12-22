@@ -54,7 +54,7 @@ export const projects: Project[] = [
     setup: ['Use isolated development resources.', 'Never reuse live candidate data in development.'],
     platforms: [{ name: 'Cloudflare Pages and Workers', steps: ['Configure separate D1 databases for preview and production.'] }],
     practices: ['Separate applicant and administrator access.', 'Treat browser signals as review indicators only.'],
-    links: [{ label: 'Explore Jels Kitchenwares', url: 'https://jels-kitchenwares.pages.dev/' }]
+    links: []
   },
   {
     slug: 'knowledge-center-system', number: '04', title: 'Knowledge Center System',
