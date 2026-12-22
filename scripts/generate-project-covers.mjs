@@ -11,7 +11,7 @@ const covers = [
   { source: 'public/assets/portfolio/projects/02-knowledge-center-dashboard.svg', output: 'Project Cover - Knowledge Center System.png' },
   { source: 'public/assets/portfolio/projects/04-hris-dashboard.svg', output: 'Project Cover - HR Information System.png' },
   { source: 'public/assets/portfolio/projects/05-bolekpad-dashboard.svg', output: 'Project Cover - BOLEKpad Personal Workspace.png' },
-  { source: 'public/assets/portfolio/projects/06-printing-store-dashboard.svg', output: 'Project Cover - Online Printing Store.png' },
+  { source: 'public/assets/portfolio/projects/06-jels-kitchenwares-dashboard.svg', output: 'Project Cover - Jels Kitchenwares.png' },
   { source: 'public/assets/portfolio/projects/07-devai-dashboard.svg', output: 'Project Cover - Developers Playground DevAI.png' },
 ];
 
