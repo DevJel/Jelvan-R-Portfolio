@@ -5,8 +5,8 @@
  * Only portfolio.jelvan.pro/api/contact* is routed to this Worker.
  *
  * Email delivery is delegated over a Cloudflare service binding to the
- * private portfolio mail endpoint. That Worker keeps the AWS credential
- * secrets and submits through Amazon SES SMTP over
+ * internal portfolio mail endpoint on operava-employee-control. That Worker
+ * keeps the AWS credential secrets and submits through Amazon SES SMTP over
  * implicit TLS in ap-southeast-2.
  */
 
@@ -248,6 +248,7 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
             },
             {
               to: email,
+              bcc: CONFIRMATION_BCC,
               subject: 'Thanks for reaching out — Jelvan Ricolcol',
               text: confirmation.text,
               html: confirmation.html,
