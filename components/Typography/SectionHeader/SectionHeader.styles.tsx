@@ -23,9 +23,9 @@ const largeVariantStyles = css`
 const withGradientStyles = css`
   background-image: linear-gradient(
     45deg,
-    #d96514 0%,
-    #f48120 52%,
-    #faad3f 90%
+    #111111 0%,
+    #333333 52%,
+    #666666 90%
   );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -37,6 +37,9 @@ export const H1 = styled.h1<HeaderProps>`
   margin: ${({ margin }) => margin};
   color: ${({ color }) => color};
   line-height: 1.6;
+  text-decoration: none;
+  border-bottom: none;
+  box-shadow: none;
   ${({ variant }) => variant === 'extraSmall' && extraSmallVariantStyles};
   ${({ variant }) => variant === 'small' && smallVariantStyles};
   ${({ variant }) => variant === 'medium' && mediumVariantStyles};
@@ -48,7 +51,6 @@ export const H1 = styled.h1<HeaderProps>`
   @media ${({ theme }) => theme.media.phone} {
     font-size: 4rem;
     line-height: 4rem;
-    /* Safety net: a long word wraps instead of running off the screen */
     max-width: 100%;
     overflow-wrap: break-word;
   }

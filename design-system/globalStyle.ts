@@ -25,6 +25,21 @@ export const GlobalStyles = createGlobalStyle`
     color: ${({ theme }) => theme.primary.text};
   }
 
+  a {
+    text-decoration: none;
+  }
+
+  a:hover,
+  a:focus,
+  a:focus-visible {
+    text-decoration: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-decoration: none;
+    border-bottom: none;
+  }
+
   ::-webkit-scrollbar {
     width: 6px;
     height: 6px;
@@ -35,11 +50,11 @@ export const GlobalStyles = createGlobalStyle`
   }
 
   ::-webkit-scrollbar-thumb {
-    background: rgba(244, 129, 32, 0.45);
+    background: rgba(17, 17, 17, 0.35);
     border-radius: 3px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #f48120;
+    background: #111111;
   }
 `;

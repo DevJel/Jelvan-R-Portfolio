@@ -23,28 +23,35 @@ body {
     font-family: 'Segoe UI Variable';
 }
 
-/* Case-study layout: never reserve cover/media space on project detail pages */
+/* Case-study layout: text-first, black & white, no cover media */
 .project-detail-shell {
   width: min(1280px, 100%);
   margin: 0 auto;
   padding: 7rem 5vw 4rem;
-  color: #292a2f;
+  color: #111111;
   min-height: 100vh;
-  background: #fff;
+  background: #ffffff;
 }
 .project-detail-back {
   display: inline-flex;
   align-items: center;
   gap: .5rem;
   margin-bottom: 1.25rem;
-  color: #a9500c;
-  font-weight: 750;
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: none;
+}
+.project-detail-back:hover,
+.project-detail-back:focus {
+  text-decoration: none;
+  color: #000000;
 }
 .project-detail-hero {
   display: block !important;
   grid-template-columns: none !important;
   padding: clamp(1.6rem, 3.8vw, 3.25rem);
-  border: 1px solid #e8e8e8;
+  border: 1px solid #e5e5e5;
   border-radius: 24px;
   background: #ffffff;
 }
@@ -64,19 +71,24 @@ body {
 }
 .project-detail-eyebrow {
   display: inline-block;
-  color: #c56519;
+  color: #555555;
   font-size: .74rem;
-  font-weight: 850;
+  font-weight: 750;
   letter-spacing: .15em;
   text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: none;
 }
 .project-detail-title {
   margin: .8rem 0 1rem;
-  color: #24252a;
+  color: #0a0a0a;
   font-size: clamp(2.1rem, 5vw, 4.15rem);
   font-weight: 850;
   letter-spacing: -.045em;
   line-height: 1.02;
+  text-decoration: none;
+  border-bottom: none;
+  box-shadow: none;
 }
 .project-detail-tags, .project-detail-actions {
   display: flex;
@@ -88,44 +100,46 @@ body {
   align-items: center;
   min-height: 2rem;
   padding: .42rem .78rem;
-  border: 1px solid #e9e1da;
+  border: 1px solid #e0e0e0;
   border-radius: 999px;
-  background: #fff;
-  color: #4c4b4a;
+  background: #ffffff;
+  color: #333333;
   font-size: .8rem;
   font-weight: 650;
 }
 .project-detail-tag--orange {
-  border-color: #f4d0b2;
-  background: #fff0e3;
-  color: #8a4614;
+  border-color: #111111;
+  background: #111111;
+  color: #ffffff;
 }
 .project-detail-section {
   padding: 2.6rem 0;
-  border-bottom: 1px solid #eee7e1;
+  border-bottom: 1px solid #ececec;
   scroll-margin-top: 6rem;
 }
 .project-detail-section h2 {
   margin: 0 0 .9rem;
-  color: #28292e;
+  color: #0a0a0a;
   font-size: clamp(1.5rem, 3vw, 2.15rem);
   font-weight: 820;
+  text-decoration: none;
+  border-bottom: none;
 }
 .project-detail-intro {
   max-width: 900px;
   margin: 0 0 1.35rem;
-  color: #66615d;
+  color: #555555;
   font-size: 1rem;
   line-height: 1.7;
 }
 .project-detail-status {
   margin: 1.25rem 0;
   padding: 1rem 1.1rem;
-  border: 1px solid #f2dfcf;
-  border-left: 4px solid #f48120;
+  border: 1px solid #e5e5e5;
+  border-left: 4px solid #111111;
   border-radius: 12px;
-  background: rgba(255, 244, 233, .86);
-  color: #5d5148;
+  background: #f7f7f7;
+  color: #333333;
   font-size: .92rem;
   line-height: 1.6;
 }
@@ -139,26 +153,28 @@ body {
 .project-detail-card {
   min-width: 0;
   padding: 1.05rem 1.1rem;
-  border: 1px solid #eee2d8;
+  border: 1px solid #e8e8e8;
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 8px 26px rgba(35, 25, 18, .045);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .04);
 }
 .project-detail-card h3 {
   margin: 0 0 .55rem;
   color: #111111;
   font-size: 1rem;
   font-weight: 800;
+  text-decoration: none;
+  border-bottom: none;
 }
 .project-detail-card p, .project-detail-card li {
-  color: #5c5956;
+  color: #555555;
   font-size: .91rem;
   line-height: 1.6;
 }
 .project-detail-number {
   display: inline-block;
   margin-bottom: .55rem;
-  color: #d46d1a;
+  color: #777777;
   font-size: .74rem;
   font-weight: 850;
   letter-spacing: .1em;
@@ -174,20 +190,26 @@ body {
   justify-content: center;
   min-height: 2.8rem;
   padding: .7rem 1.05rem;
-  border: 1px solid #f48120;
+  border: 1px solid #111111;
   border-radius: 999px;
-  background: #f48120;
-  color: #202126;
+  background: #111111;
+  color: #ffffff;
   font-size: .9rem;
   font-weight: 800;
   text-decoration: none;
 }
+.project-detail-action:hover,
+.project-detail-action:focus {
+  text-decoration: none;
+  background: #000000;
+  border-color: #000000;
+}
 .project-detail-release {
   margin-top: 1.4rem;
   padding: 1.35rem;
-  border: 1px solid #f1dfcf;
+  border: 1px solid #e5e5e5;
   border-radius: 18px;
-  background: #fff8f2;
+  background: #fafafa;
 }
 .project-detail-footer {
   display: flex;
@@ -196,13 +218,21 @@ body {
   gap: 1rem;
   padding: 2rem 0 1rem;
 }
-.project-detail-footer a { color: #a9500c; font-weight: 800; }
+.project-detail-footer a {
+  color: #111111;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: none;
+}
+.project-detail-footer a:hover {
+  text-decoration: none;
+}
 
 /* Mermaid case-study diagrams */
 .project-mermaid {
   margin: 1.25rem 0 1.75rem;
   padding: 1.1rem 1.15rem 1.25rem;
-  border: 1px solid #e8e8e8;
+  border: 1px solid #e5e5e5;
   border-radius: 18px;
   background: #fafafa;
 }
@@ -211,6 +241,8 @@ body {
   color: #111111;
   font-size: 1rem;
   font-weight: 750;
+  text-decoration: none;
+  border-bottom: none;
 }
 .project-mermaid__canvas {
   min-height: 120px;

@@ -1,22 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 :root {
-  --color-orange-50: #fff3e8;
-  --color-orange-100: #ffe0bb;
-  --color-orange-200: #ffc98d;
-  --color-orange-300: #ffaf5f;
-  --color-orange-400: #f89143;
-  --color-orange-500: #f48120;
-  --color-orange-600: #d96514;
-  --color-orange-700: #b85314;
-  --color-orange-800: #7a2f0a;
-  --color-surface: #fffaf4;
-  --color-surface-strong: #fff1e3;
-  --color-surface-alt: #1b1b1d;
-  --color-text: #17181d;
-  --color-text-soft: #545c6a;
-  --color-line: rgba(18, 19, 22, 0.13);
-  --shadow-soft: 0 20px 60px rgba(96, 54, 17, 0.18);
+  /* Neutral black / white system (accent kept only as near-black) */
+  --color-orange-50: #f7f7f7;
+  --color-orange-100: #efefef;
+  --color-orange-200: #e2e2e2;
+  --color-orange-300: #cfcfcf;
+  --color-orange-400: #9a9a9a;
+  --color-orange-500: #171717;
+  --color-orange-600: #111111;
+  --color-orange-700: #0a0a0a;
+  --color-orange-800: #000000;
+  --color-surface: #ffffff;
+  --color-surface-strong: #f5f5f5;
+  --color-surface-alt: #111111;
+  --color-text: #111111;
+  --color-text-soft: #555555;
+  --color-line: rgba(17, 17, 17, 0.12);
+  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.08);
 }
 
 html {
@@ -26,15 +27,25 @@ html {
 body {
   margin: 0;
   font-family: 'Inter', sans-serif;
-  background:
-    radial-gradient(circle at top left, rgba(244, 129, 32, 0.22), transparent 28%),
-    linear-gradient(180deg, #fffaf5 0%, #fff4ea 100%);
+  background: #ffffff;
   color: var(--color-text);
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+a:hover,
+a:focus,
+a:focus-visible {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-decoration: none;
+  border-bottom: none;
+  box-shadow: none;
 }
 
 * {
