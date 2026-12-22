@@ -20,7 +20,6 @@
 ## Professional experience
 
 - **Freelance / Independent Contractor — Web Developer & AI Solutions Consultant** (November 2021–Present): responsive websites, client portfolios, email marketing systems, interactive support tools, AI assistants, automation workflows, MCP integrations, secure APIs, access controls and human oversight for international clients.
-- **Operava — AI Engineer / Full Stack Software Developer Lead** (August 2025–October 2026): AI-powered applications, full-stack solutions, scalable platforms, business requirements translation, AI technologies, APIs, cloud infrastructure, automation, database architecture, deployment and technical leadership.
 - **Concentrix Malaysia — Meta Developers Support / English Advisor** (July 2024–October 2026): Meta Developer product and platform integration support, API troubleshooting, application configuration, Facebook Pixel and content-sharing workflows.
 - **Teleperformance USA — Offshore, Shared Services HR Specialist** (January 2022–May 2024): employee service tickets for a 30,000+ global workforce, onboarding of 70+ agents weekly, payroll and recruiting coordination, workflow improvements and a 100% audit record.
 - **Alorica Performance — Customer Experience Agent, Amazon US/UK Account** (July 2019–October 2021): customer support for orders, modifications, billing, cancellations, disputes and fulfillment delays.
