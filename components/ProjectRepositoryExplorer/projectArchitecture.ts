@@ -65,11 +65,11 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
     ],
   },
 
-  'online-printing-store': {
+  'jels-kitchenwares': {
     systemContext: `flowchart TB\n  Buyer[Customer] --> Catalog[Catalogue configuration]\n  Catalog --> Quote[Quotation]\n  Quote --> Pay[Checkout payment]\n  Pay --> Prod[Production scheduling]\n  Prod --> Ship[Fulfilment tracking]\n  Ship --> Support[After-sales support]`,
     notes: [
-      'Reference commerce architecture for print services.',
-      'Verify payment and inventory integrations before production claims.',
+      'Portfolio project entry links to the live Jels Kitchenwares storefront.',
+      'Use the live storefront for current product, pricing and availability information.',
     ],
   },
 
