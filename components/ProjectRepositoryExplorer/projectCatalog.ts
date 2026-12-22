@@ -54,7 +54,7 @@ export const projects: Project[] = [
     setup: ['Use isolated development resources.', 'Never reuse live candidate data in development.'],
     platforms: [{ name: 'Cloudflare Pages and Workers', steps: ['Configure separate D1 databases for preview and production.'] }],
     practices: ['Separate applicant and administrator access.', 'Treat browser signals as review indicators only.'],
-    links: []
+    links: [{ label: 'Explore Jels Kitchenwares', url: 'https://jels-kitchenwares.pages.dev/' }]
   },
   {
     slug: 'knowledge-center-system', number: '04', title: 'Knowledge Center System',
@@ -109,16 +109,16 @@ export const projects: Project[] = [
     ]
   },
   {
-    slug: 'online-printing-store', number: '07', title: 'Online Printing Store',
-    summary: 'A digital commerce and service-ordering system for catalogue configuration, quotation, payment, production and fulfilment.',
-    maturity: 'Concept showcase. Source and production stack are not verified.',
-    stack: ['E-commerce concept', 'Order workflow'],
-    systems: ['Catalogue','Quotation','Checkout concept','Fulfilment concept'],
-    folders: [{ name: 'docs/', purpose: 'Reference architecture notes.', access: 'Recommended documentation structure' }],
-    setup: ['Treat as a reference architecture until a verified repository is linked.'],
-    platforms: [{ name: 'Vercel or Cloudflare', steps: ['Deploy a preview storefront with synthetic catalogue data only.'] }],
-    practices: ['Never claim production readiness without verified payment integrations.'],
-    links: []
+    slug: 'jels-kitchenwares', number: '07', title: 'Jels Kitchenwares',
+    summary: 'A responsive kitchenware storefront for discovering glass cookware, reviewing product information and browsing across desktop and mobile.',
+    maturity: 'Live storefront showcase. The linked storefront is the primary destination for product browsing.',
+    stack: ['Responsive storefront', 'E-commerce', 'Product presentation'],
+    systems: ['Glass cookware catalogue','Product information','Responsive shopping experience'],
+    folders: [{ name: 'showcase/', purpose: 'Jels Kitchenwares storefront preview and product presentation.', access: 'Public showcase' }],
+    setup: ['Use the live Jels Kitchenwares storefront as the product and visual reference.'],
+    platforms: [{ name: 'Cloudflare Pages', steps: ['Live storefront: https://jels-kitchenwares.pages.dev/.'] }],
+    practices: ['Keep product claims, prices and availability consistent with the live storefront.'],
+    links: [{ label: 'Explore Jels Kitchenwares', url: 'https://jels-kitchenwares.pages.dev/' }]
   },
   {
     slug: 'developers-playground-devai', number: '08', title: 'Developers Playground — DevAI',
