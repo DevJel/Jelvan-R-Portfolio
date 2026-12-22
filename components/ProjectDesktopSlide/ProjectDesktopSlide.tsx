@@ -1,11 +1,11 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import * as Styled from './ProjectDesktopSlide.styles';
-import Image from 'next/legacy/image';
-import Link from 'next/link';
 import { IHighlightedProject } from '../../types/portfolio';
+import Image from 'next/legacy/image';
+import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
 
-const PROJECT_ROUTES: { match: string; slug: string }[] = [
-  { match: 'leadmaster', slug: 'leadmaster-email-campaign-platform' },
+const projectRoutes: Array<{ match: string; slug: string }> = [
+  { match: 'internal email', slug: 'leadmaster-email-campaign-platform' },
   { match: 'master ai', slug: 'master-ai-multi-agent-workspace' },
   { match: 'ceo command', slug: 'master-ai-multi-agent-workspace' },
   { match: 'proctorava', slug: 'proctorava-learning-management-system' },
@@ -16,44 +16,62 @@ const PROJECT_ROUTES: { match: string; slug: string }[] = [
   { match: 'bolek pad', slug: 'bolekpad-personal-workspace' },
   { match: 'printing', slug: 'online-printing-store' },
   { match: 'devai', slug: 'developers-playground-devai' },
-  { match: 'playground', slug: 'developers-playground-devai' },
 ];
 
 export const getProjectRoute = (title: string): string => {
   const normalized = title.toLowerCase();
-  const hit = PROJECT_ROUTES.find((route) => normalized.includes(route.match));
-  return hit ? `/projects/${hit.slug}` : '/projects';
+  const project = projectRoutes.find(({ match }) => normalized.includes(match));
+  return '/projects/' + (project?.slug ?? normalized.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
 };
 
-interface Props extends IHighlightedProject {
-  isFirstSlide?: boolean;
-}
-
+/**
+ * A visual-first project cover. Each project uses its own supplied artwork,
+ * with the project title and a single route action beneath it. Descriptive
+ * project details remain available on the dedicated project guide page.
+ */
 const ProjectDesktopSlide = ({
-  projectImg,
-  projectTitle,
-  projectDescription,
-  isFirstSlide,
-}: Props): JSX.Element => {
+  projectImg, projectArt, projectTitle, slideBgColor, slideHeight,
+}: IHighlightedProject): JSX.Element => {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [isElementVisible] = useIntersectionObserver(containerRef, { threshold: 0.12 });
+  const [isOnScreen, setIsOnScreen] = useState(false);
+
+  useEffect(() => {
+    if (isElementVisible && !isOnScreen) setIsOnScreen(true);
+  }, [isElementVisible, isOnScreen]);
+
   return (
-    <Styled.Container>
-      <Styled.ImageWrapper>
-        <Image
-          src={projectImg}
-          alt={`${projectTitle} project preview`}
-          layout="fill"
-          objectFit="cover"
-          quality={90}
-          priority={Boolean(isFirstSlide)}
-        />
-      </Styled.ImageWrapper>
-      <Styled.Content>
-        <h3>{projectTitle}</h3>
-        <p>{projectDescription}</p>
-        <Link href={getProjectRoute(projectTitle)} passHref legacyBehavior>
-          <Styled.Cta>View project</Styled.Cta>
-        </Link>
-      </Styled.Content>
+    <Styled.Container
+      slideHeight={slideHeight}
+      slideBgColor={slideBgColor}
+      ref={containerRef}
+      aria-label={projectTitle}
+    >
+      {isOnScreen && (
+        <Styled.CoverCard>
+          <Styled.ImageWrapper>
+            {projectArt ?? (
+              <Image
+                src={projectImg}
+                alt={`${projectTitle} application cover`}
+                layout="fill"
+                objectFit="cover"
+                quality={95}
+                sizes="(max-width: 700px) 94vw, 82vw"
+              />
+            )}
+          </Styled.ImageWrapper>
+          <Styled.CoverFooter>
+            <Styled.ProjectTitle>{projectTitle}</Styled.ProjectTitle>
+            <Styled.SampleLink
+              href={getProjectRoute(projectTitle)}
+              aria-label={`Open ${projectTitle} project guide`}
+            >
+              View Project
+            </Styled.SampleLink>
+          </Styled.CoverFooter>
+        </Styled.CoverCard>
+      )}
     </Styled.Container>
   );
 };
