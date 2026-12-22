@@ -192,7 +192,7 @@ const PortfolioLandingPage: NextPage = () => {
           </>
         ) : (
           <StandardView>
-            <Navbar isLogoExpanded={true} menuFooter={viewSwitcher(true)} />
+            <Navbar isLogoExpanded={true} />
             <PortfolioLanding />
           </StandardView>
         )}
