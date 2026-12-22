@@ -1,0 +1,24 @@
+flowchart TB
+  Candidate[Candidate / learner] --> Register[Registration and profile]
+  Register --> OTP[Email OTP verification]
+  OTP --> Identity[Identity and liveness workflow]
+  Identity --> Ready[Instructions and readiness checks]
+  Ready --> Assessment[Timed assessment session]
+  Assessment --> Signals[Session signals and evidence]
+  Signals --> Review[Authorized reviewer]
+  Admin[Administrator] --> Config[Assessment configuration]
+  Config --> Assessment
+  Review --> Outcome[Review outcome and audit]
+  subgraph Platform[PROCTORAVA services]
+    Portal[Candidate portal]
+    AdminUI[Admin portal]
+    API[Server-side functions]
+    DB[(Restricted session and audit data)]
+  end
+  Register --> Portal
+  Admin --> AdminUI
+  Portal --> API
+  AdminUI --> API
+  Assessment --> API
+  API --> DB
+  Review --> API
