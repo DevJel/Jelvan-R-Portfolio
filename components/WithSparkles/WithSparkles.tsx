@@ -18,16 +18,16 @@ interface Props {
  *@param {string} color - specifies color of sparkles
  *@returns {JSX.Element} - Rendered WithSparkles component
  */
-const WithSparkles: FC<Props> = ({ children }): JSX.Element => {
+const WithSparkles: FC<Props> = ({ children, color = '#171717' }): JSX.Element => {
   const [sparkles, setSparkles] = useState<ISparkle[]>(() => {
-    return range(3, 3, 1).map(() => generateSparkle('#f48120'));
+    return range(3, 3, 1).map(() => generateSparkle(color));
   });
 
   const prefersReducedMotion = usePrefersReducedMotion();
 
   useRandomInterval(
     () => {
-      const sparkle = generateSparkle('#f48120');
+      const sparkle = generateSparkle(color);
       const now = Date.now();
 
       const nextSparkles = sparkles.filter((sparkle) => {

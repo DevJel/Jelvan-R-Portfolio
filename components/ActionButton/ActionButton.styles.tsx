@@ -27,7 +27,7 @@ const loadingButton = css`
         60deg,
         transparent,
         transparent 10px,
-        #d96514 10px,
+        #333333 10px,
         rgba(255, 255, 255, 0.35) 20px
       );
     animation: ${loadingKeyframes} 1s infinite linear;
@@ -84,6 +84,7 @@ export const BTN = styled.button<Props>`
   border: none;
   overflow: hidden;
   box-shadow: none;
+  text-decoration: none;
 
   &:active {
     transform: translateX(5px);
@@ -114,9 +115,9 @@ export const BTN = styled.button<Props>`
     height: 200px;
     background-image: linear-gradient(
       45deg,
-      #d96514 0%,
-      #f48120 52%,
-      #faad3f 90%
+      #111111 0%,
+      #333333 52%,
+      #666666 90%
     );
     border-color: transparent;
     border-radius: 50%;
