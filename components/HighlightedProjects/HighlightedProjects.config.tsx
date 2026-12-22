@@ -8,7 +8,7 @@ const LAPTOP_IMG = '/assets/portfolio/laptop-lms.png';
 export const useHighlightedProjectsData = (): { highlightedProjects: IHighlightedProject[] } => {
   const highlightedProjects: IHighlightedProject[] = [
     {
-      slideNumberImg:'/assets/portfolio/1.svg', projectImg:'/assets/project-covers/Project Cover - Internal Email System - LeadMASTER.png', projectTitle:'Internal Email System - LeadMASTER',
+      slideNumberImg:'/assets/portfolio/1.svg', projectImg:'/assets/Meta_AI_01_LeadMASTER_GrayBlack_Transparent_6K_v2_20261222_185819.webp', projectTitle:'Internal Email System - LeadMASTER',
       projectLinks:[{label:'Open LeadMASTER',url:'https://leadmaster.jelvan.pro/'},{label:'Public source repository',url:'https://github.com/DevJel/LeadMASTER'}],
       projectDescription:'An integrated internal email and campaign operations system for managing contacts, preparing individual messages and bulk campaigns, validating recipients, composing HTML email, and tracking delivery from queue submission through recipient outcomes. Outbound delivery uses AWS SES SMTP.',
       projectPurpose:'Bring internal communications and controlled email campaigns into one workspace, with validated recipients, reviewed content, paced SMTP dispatch and traceable delivery outcomes.',
@@ -16,10 +16,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Combines internal email workflows and campaign operations','Validates recipients before queue submission','Controls sending pace to protect sender reputation','Connects accepted messages with downstream delivery events','Makes communication activity and campaign outcomes easier to monitor'],
       slideHeight:'100vh', projectMobileImg:'/assets/portfolio/projects/internal-email-system-leadmaster-mobile.svg', projectMobilePreview:true,
       projectTechnologies:['Cloudflare Workers','Cloudflare Queues','Durable Objects','D1 Database','AWS SES SMTP','JavaScript'],
-      slideBgColor:'#ffffff', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
+      slideBgColor:'#ECEDEF', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/2.svg', projectImg:'/assets/project-covers/Project Cover - Master AI - Multi-Agent Workspace.png', projectTitle:'CEO Command — Dashboard & MCP',
+      slideNumberImg:'/assets/portfolio/2.svg', projectImg:'/assets/Meta_AI_02_CEO_Command_NavyGold_Transparent_6K_20261222_185640.webp', projectTitle:'CEO Command — Dashboard & MCP',
       projectLinks:[
         {label:'MCP source repository',url:'https://github.com/DevJel/IM_THE_CEO_MCP'},
         {label:'Dashboard source repository',url:'https://github.com/DevJel/CEO_DASHBOARD-'},
@@ -32,10 +32,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Separates presentation (dashboard) from authority (MCP)','Keeps specialist agents scoped to department charters','Enforces dual review on report publication','Makes compliance and high-risk decisions visible to the CEO','Avoids fabricating readiness when backends are incomplete'],
       slideHeight:'100vh', projectMobileImg:'/assets/multi-ai-agent-mobile-view.jpg', projectMobilePreview:true,
       projectTechnologies:['Cloudflare Workers','MCP','Turso','Workers AI','TypeScript','Amazon SES'],
-      slideBgColor:'#fff7f0', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>],
+      slideBgColor:'#111827', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/3.svg', projectImg:'/assets/project-covers/Project Cover - Proctorava Learning Management System.png', projectTitle:'LEARNING MANAGEMENT SYSTEM - PROCTORAVA', projectDeveloper:'Jelvan R · Developer',
+      slideNumberImg:'/assets/portfolio/3.svg', projectImg:'/assets/Meta_AI_03_PROCTORAVA_TealEmerald_Transparent_6K_20261222_185636.webp', projectTitle:'LEARNING MANAGEMENT SYSTEM - PROCTORAVA', projectDeveloper:'Jelvan R · Developer',
       projectLinks:[], projectLinkNote:'Private product showcase. Applicant records, identity documents, verification results, assessment content and proctoring data are not public.',
       projectDescription:'PROCTORAVA is a learning and assessment management platform focused on secure candidate and learner assessment journeys. It brings applicant registration, profile completion, identity verification, assessment delivery and proctoring controls into one guided experience for recruitment, education and workforce development.',
       projectPurpose:'Provide a consistent, auditable assessment journey from registration and identity checks through assessment completion and authorized review, while protecting candidate privacy and restricting sensitive verification data.',
@@ -43,10 +43,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Creates one guided journey instead of disconnected registration and assessment steps','Improves consistency of identity and readiness checks','Helps reviewers organize assessment sessions and evidence','Supports remote assessment with transparent candidate instructions','Separates applicant-facing workflows from restricted recruitment administration'],
       slideHeight:'100vh', projectMobileImg:'/assets/portfolio/projects/mobileview-proctorava.png', projectMobilePreview:true,
       projectTechnologies:['Cloudflare Pages','Cloudflare Workers','D1 Database','Amazon SES','Cloudflare Turnstile','Identity verification integration','Browser media and screen APIs'],
-      slideBgColor:'#ffffff', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
+      slideBgColor:'#E7F4F0', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/4.svg', projectImg:'/assets/project-covers/Project Cover - Knowledge Center System.png', projectTitle:'Knowledge Center System',
+      slideNumberImg:'/assets/portfolio/4.svg', projectImg:'/assets/Meta_AI_04_KnowledgeCenter_AmberCream_Transparent_6K_20261222_185631.webp', projectTitle:'Knowledge Center System',
       projectLinks:[{label:'Open Knowledge Center',url:'https://app-bible.jelvan.pro/'},{label:'Public source repository',url:'https://github.com/DevJel/knowledge-center-system'}],
       projectDescription:'An organizational knowledge and learning platform for policies, SOPs, process maps, role-based learning paths, technical references, onboarding materials and operational playbooks.',
       projectPurpose:'Give employees and managers one trusted place to find current policies, procedures, training and operational knowledge, reducing repeated questions and inconsistent practices.',
@@ -54,10 +54,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Makes technical knowledge easier to discover','Supports self-paced learning','Connects related topics into learning paths','Encourages verification against official sources'],
       slideHeight:'100vh', projectMobileImg:PHONE_IMG,
       projectTechnologies:['HTML','CSS','JavaScript','Cloudflare Pages','Markdown documentation'],
-      slideBgColor:'#ffffff', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>],
+      slideBgColor:'#FFF3D9', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/5.svg', projectImg:'/assets/project-covers/Project Cover - HR Information System.png', projectTitle:'Bolek HRIS',
+      slideNumberImg:'/assets/portfolio/5.svg', projectImg:'/assets/Meta_AI_05_BolekHRIS_BlueCyan_Transparent_6K_20261222_185627.webp', projectTitle:'Bolek HRIS',
       projectLinks:[
         {label:'Open Bolek HRIS preview',url:'https://bolek-hris.pages.dev'},
         {label:'Public source repository',url:'https://github.com/DevJel/Bolek-HRIS'},
@@ -69,10 +69,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Replaces the earlier prototype HRIS with a dedicated Bolek product line','Zero mock data in core HR records when the origin is configured','Stronger auth options including passkeys and Zero Trust','Clear separation of public landing and authenticated HR app','Documented bindings, secrets and deployment path'],
       slideHeight:'100vh', projectMobileImg:PHONE_IMG,
       projectTechnologies:['React 19','TypeScript','Vite','Tailwind CSS','Node.js','SQLite','WebAuthn','Cloudflare Pages'],
-      slideBgColor:'#ffffff', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiReact key="react" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>],
+      slideBgColor:'#EAF5FF', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiReact key="react" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/6.svg', projectImg:'/assets/project-covers/Project Cover - BOLEKpad Personal Workspace.png', projectTitle:'BolekPad — Project Workspace',
+      slideNumberImg:'/assets/portfolio/6.svg', projectImg:'/assets/Meta_AI_06_BolekPad_OrangeCoral_Transparent_6K_20261222_185624.webp', projectTitle:'BolekPad — Project Workspace',
       projectLinks:[{label:'Open BolekPad',url:'https://bolek-pad.pages.dev'}],
       projectLinkNote:'Live Cloudflare Pages production. Source repository is private; public description covers product capabilities only.',
       projectDescription:'BolekPad is a multi-user project workspace with Kanban boards, list view, task collaboration, CRM contacts, calendar events, account preferences and a private AI assistant. Built on Cloudflare Pages Functions, D1, Workers AI and Amazon SES SMTP.',
@@ -81,10 +81,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Latest BolekPad production release on Cloudflare Pages','Project-scoped boards instead of a generic notes concept','AI mutations require user confirmation and ownership checks','Production and preview D1 databases stay separate','Designed for desktop, tablet and mobile'],
       slideHeight:'100vh', projectMobileImg:PHONE_IMG,
       projectTechnologies:['Cloudflare Pages Functions','D1 Database','Workers AI','Amazon SES SMTP','HTML','CSS','JavaScript'],
-      slideBgColor:'#fff7f0', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
+      slideBgColor:'#FFF0E9', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiAmazonaws key="aws" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/7.svg', projectImg:'/assets/portfolio/projects/06-printing-store-dashboard.svg', projectTitle:'Jels Kitchenwares',
+      slideNumberImg:'/assets/portfolio/7.svg', projectImg:'/assets/Meta_AI_07_JelsKitchenwares_SageCream_Transparent_6K_20261222_185619.webp', projectTitle:'Jels Kitchenwares',
       projectLinks:[{label:'Explore Jels Kitchenwares',url:'https://jels-kitchenwares.pages.dev/'}], projectLinkNote:'Live storefront showcase. Product presentation and shopping experience are represented by the linked Jels Kitchenwares storefront.',
       projectDescription:'A responsive kitchenware storefront presenting glass cookware through product-focused browsing, clear product information and a streamlined shopping experience.',
       projectPurpose:'Present kitchenware products clearly, help shoppers explore the range, and provide a straightforward path from product discovery to purchase.',
@@ -92,10 +92,10 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Makes cookware products easier to discover','Keeps product information clear and accessible','Supports desktop and mobile shopping journeys','Connects the portfolio showcase to the live storefront'],
       slideHeight:'100vh', projectMobileImg:PHONE_IMG,
       projectTechnologies:['Responsive storefront','E-commerce','Product presentation','Glass cookware'],
-      slideBgColor:'#ffffff', technologyIcons:[<SiReact key="react" className="tech-icon"/>],
+      slideBgColor:'#F0F3E8', technologyIcons:[<SiReact key="react" className="tech-icon"/>],
     },
     {
-      slideNumberImg:'/assets/portfolio/8.svg', projectImg:'/assets/project-covers/Project Cover - Developers Playground DevAI.png', projectTitle:'Developers Playground | DevAI',
+      slideNumberImg:'/assets/portfolio/8.svg', projectImg:'/assets/Meta_AI_08_DevAI_VioletPurple_Transparent_6K_20261222_185612.webp', projectTitle:'Developers Playground | DevAI',
       projectLinks:[{label:'Open xCoder',url:'https://app.xcoder.jelvan.pro/'}],
       projectLinkNote:'Development status varies by feature. Live payment, email, model and connector integrations require independent verification.',
       projectDescription:'An AI-assisted developer workspace designed to combine conversational coding support, project resources, connectors, media handling and development workflow tools in one browser-based environment.',
@@ -104,7 +104,7 @@ export const useHighlightedProjectsData = (): { highlightedProjects: IHighlighte
       projectAdvantages:['Brings common developer utilities together','Supports AI-assisted exploration and drafting','Provides a structured place for integrations','Designed with review and access boundaries in mind'],
       slideHeight:'100vh', projectMobileImg:PHONE_IMG,
       projectTechnologies:['Cloudflare Workers','Workers AI','D1 Database','R2 Storage','Durable Objects','Turnstile','Amazon SES'],
-      slideBgColor:'#fff7f0', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiNextdotjs key="next" className="tech-icon"/>],
+      slideBgColor:'#F1ECFF', technologyIcons:[<SiCloudflare key="cf" className="tech-icon"/>,<SiTypescript key="ts" className="tech-icon"/>,<SiNextdotjs key="next" className="tech-icon"/>],
     },
   ];
   return { highlightedProjects };
