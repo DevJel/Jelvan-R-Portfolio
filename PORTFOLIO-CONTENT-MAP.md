@@ -41,7 +41,7 @@ All URLs below use the public portfolio origin, `https://portfolio.jelvan.pro`, 
 | Internal Email System | `/projects/leadmaster-email-campaign-platform` | Internal communications, recruitment, employee notifications, customer correspondence and responsible sending. Private application showcase. |
 | HR Information System | `/projects/hr-information-system` | Workforce planning through recruitment, onboarding, employee records, time, leave, performance, employee relations and offboarding. Public prototype; not approved for real employee or payroll records without production review. |
 | BOLEKpad — Personal Workspace | `/projects/bolekpad-personal-workspace` | Notes, documents, attachments, team knowledge, task coordination and AI-assisted productivity. Private application showcase. |
-| Online Printing Store | `/projects/online-printing-store` | Print catalogue, configuration, quotation, proofing, checkout, production and delivery. Concept guide; source repository and production stack are not verified. |
+| Jels Kitchenwares | `/projects/jels-kitchenwares` | Responsive storefront showcasing glass cookware, product information and a mobile-friendly shopping experience. Live storefront: https://jels-kitchenwares.pages.dev/ |
 | Developers Playground — DevAI | `/projects/developers-playground-devai` | AI-assisted coding, project resources, connectors, media handling and engineering workflows. Feature availability requires independent verification. |
 
 ### 2. Profile
