@@ -358,7 +358,7 @@ The seven dashboard masters live in `public/assets/portfolio/projects/` as SVG s
 - `03-internal-email-dashboard.webp`
 - `04-hris-dashboard.webp`
 - `05-bolekpad-dashboard.webp`
-- `06-printing-store-dashboard.webp`
+- `06-jels-kitchenwares-dashboard.webp`
 - `07-devai-dashboard.webp`
 
 The generated previews are referenced by the highlighted-project carousel and project guide pages. They contain no product wordmarks or company branding; project names remain in the surrounding page content.
@@ -960,7 +960,7 @@ Folder View is a visual alternative, not a separate or unrelated portfolio. Its 
 
 | Folder | Standard portfolio content |
 | --- | --- |
-| Projects | Seven featured project guides: Master AI, Knowledge Center System, Internal Email System, HR Information System, BOLEKpad, Online Printing Store and Developers Playground / DevAI. |
+| Projects | Seven featured project guides: Master AI, Knowledge Center System, Internal Email System, HR Information System, BOLEKpad, Jels Kitchenwares and Developers Playground / DevAI. |
 | Profile | Résumé, professional experience, education and professional development. |
 | Skills & Expertise | Strategic HR, digital strategy and branding, AI and automation, cloud and engineering, and process operations. |
 | Developer Lab | Developer Toolkit, SVG Library, technical articles, repository directory and project guides. |
