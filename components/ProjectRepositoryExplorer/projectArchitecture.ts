@@ -66,7 +66,7 @@ export const projectArchitectureBySlug: Record<string, ProjectArchitecture> = {
   },
 
   'jels-kitchenwares': {
-    systemContext: `flowchart TB\n  Buyer[Customer] --> Catalog[Catalogue configuration]\n  Catalog --> Quote[Quotation]\n  Quote --> Pay[Checkout payment]\n  Pay --> Prod[Production scheduling]\n  Prod --> Ship[Fulfilment tracking]\n  Ship --> Support[After-sales support]`,
+    systemContext: `flowchart LR\n  Shopper[Shopper] --> Storefront[Jels Kitchenwares storefront]\n  Storefront --> Catalogue[Glass cookware catalogue]\n  Catalogue --> Details[Product information]\n  Details --> Browse[Responsive browsing]\n  Browse --> Live[Continue to live storefront]`,
     notes: [
       'Portfolio project entry links to the live Jels Kitchenwares storefront.',
       'Use the live storefront for current product, pricing and availability information.',
