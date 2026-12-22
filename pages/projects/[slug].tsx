@@ -102,7 +102,6 @@ const ProjectDetailPage: NextPage<{
         </section>
 
         <ProjectCaseStudySections
-          project={project}
           showcase={showcase || { purpose: project.summary }}
           architecture={architecture}
           engineeringCaseStudy={engineeringCaseStudy}
