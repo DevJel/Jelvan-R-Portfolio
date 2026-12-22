@@ -113,8 +113,9 @@ export const ImageContainer = styled.div<ImgContainerProps>`
 
   .watch {
     transform: rotate(-2deg) skew(2deg) scale(0.9);
-    /* Render the PNG's native alpha channel; do not blend away its transparency. */
+    /* Force the watch preview to visually lose its white matte on the white hero. */
     background: transparent;
+    mix-blend-mode: multiply;
   }
 `;
 
