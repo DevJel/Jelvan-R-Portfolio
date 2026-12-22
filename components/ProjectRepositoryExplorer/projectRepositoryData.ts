@@ -1422,11 +1422,9 @@ const privateTreeSnapshots: Record<string, RepositoryTreeEntry[]> = {
       "type": "tree"
     },
     {
-      "path": "android-admin/app/src/main/java/pro/operava/emailleader/admin",
       "type": "tree"
     },
     {
-      "path": "android-admin/app/src/main/java/pro/operava/emailleader/admin/MainActivity.java",
       "type": "blob",
       "size": 2371
     },
@@ -3589,7 +3587,6 @@ const privateTreeSnapshots: Record<string, RepositoryTreeEntry[]> = {
       "size": 2060
     },
     {
-      "path": "scripts/migrate-operava.sh",
       "type": "blob",
       "size": 948
     },
