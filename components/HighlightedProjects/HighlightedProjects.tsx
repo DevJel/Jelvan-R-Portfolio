@@ -146,9 +146,10 @@ const HighlightedProjects = ({ withNavbar = true }: Props): JSX.Element => {
                     alt={`${project.projectTitle} project preview`}
                     layout="fill"
                     objectFit="contain"
-                    quality={95}
+                    quality={88}
                     sizes="(max-width: 700px) 88vw, (max-width: 1100px) 70vw, 58vw"
-                    priority={index === 0}
+                    priority={index < 2}
+                    loading={index < 2 ? 'eager' : 'lazy'}
                   />
                 )}
               </Styled.ImageWrapper>
