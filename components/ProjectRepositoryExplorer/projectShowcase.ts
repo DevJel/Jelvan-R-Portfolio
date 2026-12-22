@@ -156,7 +156,7 @@ export const projectShowcaseBySlug: Record<string, ProjectShowcaseMeta> = {
     ]
   },
   'jels-kitchenwares': {
-    cover: '/assets/portfolio/projects/06-printing-store-dashboard.webp',
+    cover: '/assets/portfolio/projects/06-printing-store-dashboard.svg',
     backgroundColor: '#ffffff',
     description: 'A responsive kitchenware storefront showcasing glass cookware with clear product information, visual merchandising and a mobile-friendly shopping experience.',
     purpose: 'Make kitchenware products easy to discover and compare while connecting the portfolio showcase to the live storefront.',
