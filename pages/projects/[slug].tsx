@@ -35,12 +35,12 @@ const ProjectDetailPage: NextPage<{
   return (
     <PortfolioLayout seo={seo}>
       <Navbar isLogoExpanded={true} />
-      <main className="project-detail-shell" style={{ backgroundColor: showcase?.backgroundColor || '#ffffff' }}>
+      <main className="project-detail-shell">
         <Link href="/projects" className="project-detail-button project-detail-button--secondary">← Back to all projects</Link>
 
         <header className="project-detail-hero">
           {showcase?.cover && (
-            <div className="project-detail-hero__media" style={{ backgroundColor: showcase.backgroundColor }}>
+            <div className="project-detail-hero__media">
               <img
                 src={showcase.cover}
                 alt={project.title + " project cover"}
